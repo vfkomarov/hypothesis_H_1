@@ -42,7 +42,7 @@ TeX_v3/
 │   ├── de_philosophia_ab_initio_en.tex   # Main file of the English edition (v3.0)
 │   └── sections/                         # Modular sections (00_intro_en .. 05_agenda_en)
 ├── rebuild.bat                           # Пакетний файл повної збірки UA + EN + Glossary
-└── build/                                # Артефакти компіляції (ігнорується git)
+└── build/                                # Зібрані PDF (проміжні артефакти компіляції ігноруються git)
 ```
 
 ## Збірка

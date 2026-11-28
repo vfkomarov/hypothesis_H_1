@@ -44,7 +44,8 @@
     ├── figures/                           # TikZ-діаграми (UA / EN) та self_centered.png
     ├── glossary/                          # Симетричні ядра словника (UA / EN, v0.5)
     ├── monograph_ua/                      # Українська редакція De philosophia ab initio
-    └── monograph_en/                      # English edition of De philosophia ab initio
+    ├── monograph_en/                      # English edition of De philosophia ab initio
+    └── build/                             # Зібрані PDF (UA + EN монографії та глосарії)
 ```
 
 ---

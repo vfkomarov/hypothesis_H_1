@@ -11,8 +11,10 @@
 !TeX_v3/
 !TeX_v3/**
 
-# Keep TeX_v3/build/ and LaTeX compilation intermediates ignored
-TeX_v3/build/
+# Keep TeX_v3/build/*.pdf tracked, while ignoring LaTeX compilation intermediates
+!TeX_v3/build/
+TeX_v3/build/*
+!TeX_v3/build/*.pdf
 *.aux
 *.bbl
 *.blg
