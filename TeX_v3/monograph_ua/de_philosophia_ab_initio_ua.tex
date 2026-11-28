@@ -1,0 +1,50 @@
+\documentclass[a4paper,11pt]{report}
+
+\input{common/preamble}
+\input{common/meta_ua}
+
+\title{De philosophia ab initio\\
+\large Холістична гіпотеза \Hone{}: \\ мета-архітектура інваріантного зерна \\ та нова систематична точка збірки міждисциплінарних знань}
+
+\hypersetup{
+  pdftitle={De philosophia ab initio (H1, v3.0)},
+  pdfauthor={В. Комаров (+ спектр LLM)}
+}
+
+\begin{document}
+
+\hypersetup{pageanchor=false}
+\pagenumbering{roman}
+\maketitle
+
+\begin{abstract}
+\noindent У праці \emph{De philosophia ab initio} викладено мета-рівневу архітектуру холістичної гіпотези \Hone{} (у робочому вимірі~--- Загальної теорії хаосу) на основі чотирьох невід'ємних складових інваріантного зерна ($\mathcal{I}_1$--$\mathcal{I}_4$) та його чотирьох рівноправних проєкцій~--- онтолого-топологічної, динаміко-фізичної, епістемологічної й еволюційно-когнітивної. Основний виклад витримано в абстрактній формі (дидактичні ілюстрації винесено у виноски): зафіксовано мета-статус функціоналу зв'язності $I(\cdot)$ на рівні <<чорної скриньки>>, розмежовано локалізовану самосвідомість (\en{self-awareness}) та унітарну свідомість (\en{consciousness}), окреслено асимптотичні межі внутрішньої формалізації та втрату прогностичної сили гіпотетичною <<чистою>> фінальною теорією.
+\end{abstract}
+
+\clearpage
+\hypersetup{pageanchor=true}
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\input{monograph_ua/sections/00_intro_ua}
+\input{monograph_ua/sections/01_ontology_ua}
+\input{monograph_ua/sections/02_physics_ua}
+\input{monograph_ua/sections/03_epistemology_ua}
+\input{monograph_ua/sections/04_evolution_ua}
+\input{monograph_ua/sections/05_agenda_ua}
+
+\appendix
+\renewcommand{\theHchapter}{App\arabic{chapter}}
+\chapter{Ядро словника \Hone{}}
+\label{app:glossary}
+\input{glossary/entries_core_ua}
+
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{\bibname}
+\bibliographystyle{unsrt}
+\bibliography{bib/references}
+
+\end{document}

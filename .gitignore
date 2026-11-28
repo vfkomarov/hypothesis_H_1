@@ -1,0 +1,24 @@
+# Ignore everything at the repository root by default so legacy drafts,
+# raw archives, and local scratch files are never pushed to the remote.
+/*
+
+# Allow only repository metadata, conceptual docs, and Edition 3 (TeX_v3)
+!.gitignore
+!.gitattributes
+!README.md
+!docs/
+!docs/**
+!TeX_v3/
+!TeX_v3/**
+
+# Keep TeX_v3/build/ and LaTeX compilation intermediates ignored
+TeX_v3/build/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

@@ -1,0 +1,76 @@
+% TikZ-схема: Архітектура центро-інваріантної проєкції інваріантного зерна
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  box/.style={
+    rectangle, rounded corners=3pt, draw=blue!45!black, thick,
+    fill=blue!4, text width=7.1cm, align=center,
+    font=\small\sffamily, inner sep=6pt
+  },
+  seed/.style={
+    rectangle, rounded corners=4pt, draw=teal!60!black, very thick,
+    fill=teal!8, text width=15.4cm, align=center,
+    font=\small\sffamily, inner sep=7pt
+  },
+  horizon/.style={
+    rectangle, rounded corners=3pt, draw=black!65, dashed, thick,
+    fill=black!4, text width=15.4cm, align=center,
+    font=\small\sffamily, inner sep=7pt
+  },
+  arr/.style={-{Stealth[length=2.4mm]}, thick, draw=teal!60!black},
+  biarr/.style={{Stealth[length=2.2mm]}-{Stealth[length=2.2mm]}, thick, draw=blue!45!black},
+  harr/.style={-{Stealth[length=2.2mm]}, thick, dashed, draw=black!60}
+]
+
+\node[seed] (seed) at (0, 0) {%
+  \textbf{Інваріантне зерно \Hone{} ($\mathcal{I}_1$--$\mathcal{I}_4$)}\\[2pt]
+  \footnotesize $\mathcal{I}_1$ Зв'язність (без <<точки>>) $\cdot$
+  $\mathcal{I}_2$ Реляційна комунікація\\
+  $\mathcal{I}_3$ Двонаправлена СОК $\cdot$
+  $\mathcal{I}_4$ Вкладена самореференція
+};
+
+\node[box] (l1) at (-4.2, -2.55) {%
+  \textbf{Шар~I. Онтолого-топологічний}\\
+  \footnotesize Дійсний холізм $\cdot$ Чорна скринька $I(\cdot)$\\
+  Природні підстави математики\\ Гедель/Тарський
+};
+
+\node[box] (l2) at (4.2, -2.55) {%
+  \textbf{Шар~II. Динаміко-фізичний}\\
+  \footnotesize \Hzero{} і джерело ентропії $\cdot$ СОК\\
+  Матеріопростірчас $\cdot$ 4D $\cdot$ Незворотність
+};
+
+\node[box] (l3) at (-4.2, -5.35) {%
+  \textbf{Шар~III. Епістемологічний}\\
+  \footnotesize Дихотомія і самореференція $\cdot$ Демаркація 1/2\\
+  Формалізація кваліа $\cdot$ \en{Bias} і Умвельт
+};
+
+\node[box] (l4) at (4.2, -5.35) {%
+  \textbf{Шар~IV. Еволюційно-когнітивний}\\
+  \footnotesize Аутопоезис $\cdot$ Абстрактні обчислювачі\\
+  Нелінійна інверсія $\cdot$ \en{Self} vs \en{Consciousness} $\cdot$ ШІ
+};
+
+\node[horizon] (out) at (0, -7.6) {%
+  \textbf{Відкритий горизонт (\en{Agenda~III}) та асимптотична межа формалізації}\\[2pt]
+  \footnotesize Відокремлені формалізаційні треки $\cdot$ Сучасні паралелі $\cdot$ Операціональні критерії перевірки
+};
+
+\draw[arr] (seed.south -| l1.north) -- (l1.north);
+\draw[arr] (seed.south -| l2.north) -- (l2.north);
+\draw[biarr] (l1.east) -- (l2.west);
+\draw[biarr] (l3.east) -- (l4.west);
+\draw[biarr] (l1.south) -- (l3.north);
+\draw[biarr] (l2.south) -- (l4.north);
+\draw[biarr, opacity=0.42] (l1.south east) -- (l4.north west);
+\draw[biarr, opacity=0.42] (l2.south west) -- (l3.north east);
+\draw[harr] (l3.south) -- (out.north -| l3.south);
+\draw[harr] (l4.south) -- (out.north -| l4.south);
+
+\end{tikzpicture}
+\caption{Центро-інваріантна архітектура праці: чотири рівноправні дисциплінарні проєкції єдиного інваріантного зерна ($\mathcal{I}_1$--$\mathcal{I}_4$) із перехресними зв'язками та виходом у відкритий горизонт дослідницької програми.}
+\label{fig:architecture}
+\end{figure}

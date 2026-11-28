@@ -1,0 +1,55 @@
+\documentclass[a4paper,11pt]{report}
+
+\input{common/preamble}
+\input{common/meta_en}
+
+\renewcommand{\OBJ}{\texorpdfstring{\textsc{OBJECT}}{OBJECT}}
+
+\title{De philosophia ab initio\\
+\large The Holistic Hypothesis \Hone{}: \\ Meta-Architecture of the Invariant Seed \\ and a New Systematic Point of Synthesis for Interdisciplinary Knowledge}
+
+\hypersetup{
+  pdftitle={De philosophia ab initio (H1, v3.0, EN)},
+  pdfauthor={V. Komarov (+ LLM spectrum)}
+}
+
+\begin{document}
+\selectlanguage{english}
+
+\hypersetup{pageanchor=false}
+\pagenumbering{roman}
+\maketitle
+
+\begin{abstract}
+\noindent \emph{De philosophia ab initio} presents the meta-level architecture of the holistic hypothesis \Hone{} (provisionally termed a General Theory of Chaos) grounded in four inseparable components of an invariant seed ($\mathcal{I}_1$--$\mathcal{I}_4$) and its four co-equal projections---ontological-topological, dynamical-physical, epistemological, and evolutionary-cognitive. The main exposition is maintained at an abstract meta-level (with didactic illustrations placed in footnotes): it establishes the ``black-box'' meta-status of the connectivity functional $I(\cdot)$, distinguishes plural localized \emph{self-awareness} from asymptotically unitary \emph{consciousness}, and delineates the asymptotic limits of internal formalization alongside the loss of local predictive utility in a hypothetical ``pure'' final theory.
+\end{abstract}
+
+\clearpage
+\hypersetup{pageanchor=true}
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\input{monograph_en/sections/00_intro_en}
+\input{monograph_en/sections/01_ontology_en}
+\input{monograph_en/sections/02_physics_en}
+\input{monograph_en/sections/03_epistemology_en}
+\input{monograph_en/sections/04_evolution_en}
+\input{monograph_en/sections/05_agenda_en}
+
+\appendix
+\renewcommand{\theHchapter}{App\arabic{chapter}}
+\chapter{Core Glossary of \Hone{}}
+\label{app:glossary}
+\input{glossary/entries_core_en}
+
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{\bibname}
+\bibliographystyle{unsrt}
+{\fontencoding{T2A}\selectfont
+\bibliography{bib/references}
+}
+
+\end{document}

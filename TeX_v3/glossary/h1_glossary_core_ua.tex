@@ -1,0 +1,36 @@
+\documentclass[a4paper,11pt]{article}
+
+\input{common/preamble}
+\input{common/meta_ua}
+
+\title{\Hone{}: Ядро словника\\
+\large Нова систематична точка збірки міждисциплінарних знань (v0.5, UA)}
+
+\hypersetup{
+  pdftitle={H1: Ядро словника (v0.5, UA)},
+  pdfauthor={В. Комаров (+ спектр LLM)}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Ядро словника холістичної гіпотези \Hone{} (версія~v0.5, синхронізована з третьою редакцією \emph{De philosophia ab initio}) фіксує 15 первинних взаємопов'язаних категорій українською мовою. Усталені терміни зберігаються, але отримують прецизійне розмежування демаркаційного та холістичного значень.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+\section*{Ядро словника \Hone{} (15 первинних категорій)}
+\addcontentsline{toc}{section}{Ядро словника \Hone{}}
+\markboth{Ядро словника (UA)}{Ядро словника (UA)}
+
+\input{glossary/entries_core_ua}
+
+\newpage
+\renewcommand{\refname}{Література}
+\markboth{Література}{Література}
+\bibliographystyle{unsrt}
+\bibliography{bib/references}
+
+\end{document}

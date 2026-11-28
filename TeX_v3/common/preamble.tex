@@ -1,0 +1,108 @@
+% ============================================================================
+% H_1 (TeX_v3) : Спільна преамбула третьої редакції
+% ============================================================================
+\usepackage[T1,T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,ukrainian]{babel}
+
+\usepackage[a4paper,margin=2.2cm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,backgrounds}
+\usepackage[expansion=false]{microtype}
+\usepackage[
+  unicode=true,
+  plainpages=false,
+  pdfpagelabels=true,
+  bookmarksnumbered=true,
+  colorlinks=true,
+  linkcolor=blue!55!black,
+  urlcolor=blue!55!black,
+  citecolor=teal!60!black
+]{hyperref}
+
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\parindent}{1em}
+\linespread{1.12}
+\emergencystretch=1.6em
+
+% Колонки з рівним лівим краєм для таблиць (усунення дірок між словами)
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\nouppercase{\leftmark}}
+\fancyhead[R]{\small\sffamily \Hone{}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Семантичні макроси проєкту {H_1}
+\newcommand{\Hone}{\texorpdfstring{\ensuremath{\{\mathcal{H}_1\}}}{\{H\_1\}}}
+\newcommand{\Hzero}{\texorpdfstring{\ensuremath{\mathcal{H}_0}}{H\_0}}
+\newcommand{\Iseed}{\texorpdfstring{\ensuremath{\mathcal{I}_1\text{--}\mathcal{I}_4}}{I\_1--I\_4}}
+\newcommand{\OBJ}{\texorpdfstring{\textsc{ОБ'ЄКТ}}{ОБ'ЄКТ}}
+\newcommand{\term}[1]{\textbf{#1}}
+\newcommand{\en}[1]{\emph{#1}}
+
+% Перехресні посилання на статті ядра словника (Додаток A / Core Glossary)
+\newcommand{\gref}[2]{\hyperref[term:ua:#1]{#2}}
+\newcommand{\grefen}[2]{\hyperref[term:en:#1]{#2}}
+
+% Оформлення словникової статті (UA) з адаптивним рівнем закладок (report vs article)
+\makeatletter
+\@ifundefined{chapter}{%
+  \newcommand{\glossaryentry}[5]{%
+    \phantomsection
+    \label{term:ua:#1}
+    \subsection*{#2 \textnormal{\small(\en{#3})}}
+    \addcontentsline{toc}{subsection}{#2}
+    \begin{description}[leftmargin=1.2em,style=nextline,itemsep=2pt,topsep=2pt]
+      \item[\textsf{Класичне вживання:}] #4
+      \item[\textsf{Значення в \Hone{}:}] #5
+    \end{description}
+    \vspace{4pt}
+  }
+  \newcommand{\glossaryentryen}[5]{%
+    \phantomsection
+    \label{term:en:#1}
+    \subsection*{#2 \textnormal{\small(\foreignlanguage{ukrainian}{#3})}}
+    \addcontentsline{toc}{subsection}{#2}
+    \begin{description}[leftmargin=1.2em,style=nextline,itemsep=2pt,topsep=2pt]
+      \item[\textsf{Classical usage:}] #4
+      \item[\textsf{Meaning in \Hone{}:}] #5
+    \end{description}
+    \vspace{4pt}
+  }
+}{%
+  \newcommand{\glossaryentry}[5]{%
+    \phantomsection
+    \label{term:ua:#1}
+    \section*{#2 \textnormal{\small(\en{#3})}}
+    \addcontentsline{toc}{section}{#2}
+    \begin{description}[leftmargin=1.2em,style=nextline,itemsep=2pt,topsep=2pt]
+      \item[\textsf{Класичне вживання:}] #4
+      \item[\textsf{Значення в \Hone{}:}] #5
+    \end{description}
+    \vspace{4pt}
+  }
+  \newcommand{\glossaryentryen}[5]{%
+    \phantomsection
+    \label{term:en:#1}
+    \section*{#2 \textnormal{\small(\foreignlanguage{ukrainian}{#3})}}
+    \addcontentsline{toc}{section}{#2}
+    \begin{description}[leftmargin=1.2em,style=nextline,itemsep=2pt,topsep=2pt]
+      \item[\textsf{Classical usage:}] #4
+      \item[\textsf{Meaning in \Hone{}:}] #5
+    \end{description}
+    \vspace{4pt}
+  }
+}
+\makeatother

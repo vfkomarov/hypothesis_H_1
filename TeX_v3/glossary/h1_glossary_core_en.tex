@@ -1,0 +1,41 @@
+\documentclass[a4paper,11pt]{article}
+
+\input{common/preamble}
+\input{common/meta_en}
+
+\renewcommand{\OBJ}{\texorpdfstring{\textsc{OBJECT}}{OBJECT}}
+
+\title{\Hone{}: Core Glossary\\
+\large A New Systematic Point of Synthesis for Interdisciplinary Knowledge (v0.5, EN)}
+
+\hypersetup{
+  pdftitle={H1: Core Glossary (v0.5, EN)},
+  pdfauthor={V. Komarov (+ LLM spectrum)}
+}
+
+\begin{document}
+\selectlanguage{english}
+\maketitle
+
+\begin{abstract}
+The Core Glossary of the holistic hypothesis \Hone{} (version~v0.5, synchronized with the third edition of \emph{De philosophia ab initio}) establishes 15 primary interconnected categories in English. Established terms are preserved while receiving a precise distinction between their demarcational and holistic meanings.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+\section*{Core Glossary of \Hone{} (15 Primary Categories)}
+\addcontentsline{toc}{section}{Core Glossary of \Hone{}}
+\markboth{Core Glossary (EN)}{Core Glossary (EN)}
+
+\input{glossary/entries_core_en}
+
+\newpage
+\renewcommand{\refname}{References}
+\markboth{References}{References}
+\bibliographystyle{unsrt}
+{\fontencoding{T2A}\selectfont
+\bibliography{bib/references}
+}
+
+\end{document}
