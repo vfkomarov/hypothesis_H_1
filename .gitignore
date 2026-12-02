@@ -2,12 +2,14 @@
 # raw archives, and local scratch files are never pushed to the remote.
 /*
 
-# Allow only repository metadata, conceptual docs, and Edition 3 (TeX_v3)
+# Allow only repository metadata, conceptual docs, tracks, and Edition 3 (TeX_v3)
 !.gitignore
 !.gitattributes
 !README.md
 !docs/
 !docs/**
+!tracks/
+!tracks/**
 !TeX_v3/
 !TeX_v3/**
 

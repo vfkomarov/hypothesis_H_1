@@ -16,13 +16,13 @@
 4. **Еволюційно-когнітивний шар** — аутопоезис і свобода волі, ієрархія абстрактних обчислювачів, нелінійна динамічна інверсія, розрізнення `self-awareness` та `consciousness`, екстрасоматичні доповнення й ШІ.
 5. **Відкритий горизонт (`Agenda III`)** — відокремлені формалізаційні треки, позиціонування в сучасному науковому ландшафті та операціональні критерії фальсифікації.
 
-> **English summary:** This repository hosts the conceptual documentation (`docs/`) and the bilingual (`UA` + `EN`) third edition of *De philosophia ab initio* (`TeX_v3/`), including both monographs, synchronized 15-category Core Glossaries (`v0.5`), TikZ architectural diagrams, and a curated 65-entry bibliography.
+> **English summary:** This repository hosts the conceptual documentation (`docs/`), localized problem-vector tracks (`tracks/`), and the bilingual (`UA` + `EN`) third edition of *De philosophia ab initio* (`TeX_v3/`), including both monographs, synchronized 15-category Core Glossaries (`v0.5`), TikZ architectural diagrams, and a curated 65-entry bibliography.
 
 ---
 
 ## Структура публічної частини репозиторію
 
-У версіонування включено лише актуальну третю редакцію (`TeX_v3/`), робочу концептуальну документацію (`docs/`) та інфраструктуру репозиторію (історичні чернетки `TeX/`, `TeX_v2/` й вихідні архіви виключені через [`.gitignore`](.gitignore)):
+У версіонування включено актуальну третю редакцію (`TeX_v3/`), робочу концептуальну документацію (`docs/`), робочу теку локалізованих проблем (`tracks/`) та інфраструктуру репозиторію (історичні чернетки `TeX/`, `TeX_v2/` й вихідні архіви виключені через [`.gitignore`](.gitignore)):
 
 ```text
 .
@@ -35,7 +35,12 @@
 │   ├── 03_GLOSSARY_CORE.md                # Ядро словника (15 первинних категорій)
 │   ├── 04_INVARIANT_SEED.md               # Прото-формалізація інваріантного зерна (I_1..I_4)
 │   ├── 05_AUDIT_2026_MATERIALS.md         # Аудит матеріалів 2026 року
-│   └── 06_FRAMEWORK_DE_PHILOSOPHIAE.md    # Архітектурний каркас праці
+│   ├── 06_FRAMEWORK_DE_PHILOSOPHIAE.md    # Архітектурний каркас праці
+│   └── 07_AUDIT_RETROSPECTIVE_2013_2020.md# Аудит серії Ретроспективи (2013–2020)
+├── tracks/                                # Робоча тека локалізованих проблем і векторів (UA)
+│   ├── 00_INDEX.md                        # Реєстр усіх 21 стартового треку та правила додавання
+│   ├── _TEMPLATE.md                       # Уніфікований шаблон зерна проблеми
+│   └── 01..21_*.md                        # Пріоритетні проблеми (01–04) та неінтегровані вузли (05–21)
 └── TeX_v3/                                # Третя редакція (v3.0, UA + EN)
     ├── README.md                          # Детальна структура та інструкція збірки TeX_v3
     ├── rebuild.bat                        # Пакетний скрипт повної збірки всіх 4 PDF (Windows)
