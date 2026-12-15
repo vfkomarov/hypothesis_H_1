@@ -2,7 +2,7 @@
 # raw archives, and local scratch files are never pushed to the remote.
 /*
 
-# Allow only repository metadata, conceptual docs, tracks, and Edition 3 (TeX_v3)
+# Allow only repository metadata, conceptual docs, tracks, Edition 3 (TeX_v3), and Edition 4 (TeX_v4)
 !.gitignore
 !.gitattributes
 !README.md
@@ -12,11 +12,16 @@
 !tracks/**
 !TeX_v3/
 !TeX_v3/**
+!TeX_v4/
+!TeX_v4/**
 
-# Keep TeX_v3/build/*.pdf tracked, while ignoring LaTeX compilation intermediates
+# Keep TeX_v3/build/*.pdf and TeX_v4/build/*.pdf tracked, while ignoring LaTeX intermediates
 !TeX_v3/build/
 TeX_v3/build/*
 !TeX_v3/build/*.pdf
+!TeX_v4/build/
+TeX_v4/build/*
+!TeX_v4/build/*.pdf
 *.aux
 *.bbl
 *.blg

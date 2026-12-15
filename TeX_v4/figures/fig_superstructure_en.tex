@@ -1,0 +1,47 @@
+% TikZ diagram: Nonlinear dynamic inversion, polarization, and self vs. consciousness (EN)
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  tier/.style={
+    rectangle, rounded corners=3pt, draw=blue!45!black, thick,
+    text width=12.4cm, align=left, font=\small\sffamily, inner sep=6pt
+  },
+  arr/.style={-{Stealth[length=2.4mm]}, very thick, draw=blue!55!black}
+]
+
+\node[tier, fill=black!5] (id) at (0, 0) {%
+  \textbf{Tier~1 (\en{id}): Somatic-Biological Base}\\
+  \footnotesize Weakly interacting heterogeneous population; predominantly genetic encoding and selection through individual life cycles.
+};
+
+\node[tier, fill=blue!6] (superego) at (0, 2.25) {%
+  \textbf{Tier~2 (\en{superego}): Distributed Collective Superstructure}\\
+  \footnotesize Pole of asymptotically \emph{unitary consciousness}; primary accumulation of extrasomatic order.
+};
+
+\node[tier, fill=teal!8] (ego) at (0, 4.55) {%
+  \textbf{Tier~3 (\emph{ego}): Inward Nonlinear Dynamic Inversion within the Node}\\
+  \footnotesize Emergence of \emph{plural localized self-awareness}; cognitive role polarization within the superstructure.
+};
+
+\node[tier, fill=orange!7, draw=orange!60!black] (extra) at (0, 6.85) {%
+  \textbf{Tier~4: Extrasomatic Extensions of the Superstructure (Culture $\to$ AI)}\\
+  \footnotesize External computational and informational carriers; invariance of relational topology alongside substrate-grounded external semantics.
+};
+
+\draw[arr] (id.north) -- node[right, font=\footnotesize\sffamily, xshift=3pt]{crossing the carrier's information limit} (superego.south);
+\draw[arr] (superego.north) -- node[right, font=\footnotesize\sffamily, xshift=3pt]{closure of the feedback loop} (ego.south);
+\draw[arr] (ego.north) -- node[right, font=\footnotesize\sffamily, xshift=3pt]{stepping beyond the individual brain} (extra.south);
+
+\begin{scope}[on background layer]
+  \node[draw=teal!45!black, dashed, rounded corners=4pt, inner sep=8pt, fit=(id)(superego)(ego)(extra)] (frame) {};
+\end{scope}
+
+\node[below=0.25cm of frame.south, text width=13.2cm, align=center, font=\footnotesize\sffamily\itshape, text=teal!50!black] {%
+  Cross-cutting bi-directional SOC polarization: subcritical stabilization wave $\longleftrightarrow$ supercritical relaxation back-wave
+};
+
+\end{tikzpicture}
+\caption{Meta-diagram of evolutionary superstructure tiers, nonlinear dynamic inversion, and the relation between unitary consciousness and plural localized self-awareness.}
+\label{fig:superstructure}
+\end{figure}

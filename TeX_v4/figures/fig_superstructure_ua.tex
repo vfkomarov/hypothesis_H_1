@@ -1,0 +1,47 @@
+% TikZ-схема: Нелінійна динамічна інверсія, поляризація та розрізнення self vs consciousness
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  tier/.style={
+    rectangle, rounded corners=3pt, draw=blue!45!black, thick,
+    text width=12.4cm, align=left, font=\small\sffamily, inner sep=6pt
+  },
+  arr/.style={-{Stealth[length=2.4mm]}, very thick, draw=blue!55!black}
+]
+
+\node[tier, fill=black!5] (id) at (0, 0) {%
+  \textbf{Рівень~1 (\en{id}): соматично-біологічна база}\\
+  \footnotesize Слабо взаємодіюча гетерогенна популяція; переважно генетичне кодування й відбір через життєві цикли особин.
+};
+
+\node[tier, fill=blue!6] (superego) at (0, 2.25) {%
+  \textbf{Рівень~2 (\en{superego}): розподілена колективна суперструктура}\\
+  \footnotesize Полюс асимптотично \emph{унітарної свідомості} (\en{consciousness}); первинне накопичення екстрасоматичного порядку.
+};
+
+\node[tier, fill=teal!8] (ego) at (0, 4.55) {%
+  \textbf{Рівень~3 (\en{ego}): нелінійна динамічна інверсія всередину вузла}\\
+  \footnotesize Народження \emph{множинної локалізованої самосвідомості} (\en{self-awareness}); когнітивна поляризація ролей усередині суперструктури.
+};
+
+\node[tier, fill=orange!7, draw=orange!60!black] (extra) at (0, 6.85) {%
+  \textbf{Рівень~4: екстрасоматичні доповнення суперструктури (культура $\to$ ШІ)}\\
+  \footnotesize Зовнішні обчислювальні й інформаційні носії; інваріантність топології зв'язків при вкоріненості семантики в зовнішньому субстраті.
+};
+
+\draw[arr] (id.north) -- node[right, font=\footnotesize\sffamily, xshift=3pt]{перехід через інформаційну межу носія} (superego.south);
+\draw[arr] (superego.north) -- node[right, font=\footnotesize\sffamily, xshift=3pt]{замикання контуру зворотного зв'язку} (ego.south);
+\draw[arr] (ego.north) -- node[right, font=\footnotesize\sffamily, xshift=3pt]{вихід за межу індивідуального мозку} (extra.south);
+
+\begin{scope}[on background layer]
+  \node[draw=teal!45!black, dashed, rounded corners=4pt, inner sep=8pt, fit=(id)(superego)(ego)(extra)] (frame) {};
+\end{scope}
+
+\node[below=0.25cm of frame.south, text width=13.2cm, align=center, font=\footnotesize\sffamily\itshape, text=teal!50!black] {%
+  Наскрізна двонаправлена СОК-поляризація: субкритична хвиля стабілізації $\longleftrightarrow$ суперкритична зворотна хвиля релаксації
+};
+
+\end{tikzpicture}
+\caption{Мета-схема рівнів еволюційної організації суперструктури, нелінійної динамічної інверсії та співвідношення унітарної свідомості (\en{consciousness}) і локалізованої самосвідомості (\en{self-awareness}).}
+\label{fig:superstructure}
+\end{figure}

@@ -1,0 +1,76 @@
+% TikZ diagram: Architecture of the center-invariant projection of the invariant seed (EN)
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  box/.style={
+    rectangle, rounded corners=3pt, draw=blue!45!black, thick,
+    fill=blue!4, text width=7.1cm, align=center,
+    font=\small\sffamily, inner sep=6pt
+  },
+  seed/.style={
+    rectangle, rounded corners=4pt, draw=teal!60!black, very thick,
+    fill=teal!8, text width=15.4cm, align=center,
+    font=\small\sffamily, inner sep=7pt
+  },
+  horizon/.style={
+    rectangle, rounded corners=3pt, draw=black!65, dashed, thick,
+    fill=black!4, text width=15.4cm, align=center,
+    font=\small\sffamily, inner sep=7pt
+  },
+  arr/.style={-{Stealth[length=2.4mm]}, thick, draw=teal!60!black},
+  biarr/.style={{Stealth[length=2.2mm]}-{Stealth[length=2.2mm]}, thick, draw=blue!45!black},
+  harr/.style={-{Stealth[length=2.2mm]}, thick, dashed, draw=black!60}
+]
+
+\node[seed] (seed) at (0, 0) {%
+  \textbf{Invariant Seed of \Hone{} ($\mathcal{I}_1$--$\mathcal{I}_4$)}\\[2pt]
+  \footnotesize $\mathcal{I}_1$ Connectivity (without ``point'') $\cdot$
+  $\mathcal{I}_2$ Relational Communication\\
+  $\mathcal{I}_3$ Bi-directional SOC $\cdot$
+  $\mathcal{I}_4$ Nested Self-Reference
+};
+
+\node[box] (l1) at (-4.2, -2.55) {%
+  \textbf{Layer~I. Ontological-Topological}\\
+  \footnotesize Actual Holism $\cdot$ Black-box $I(\cdot)$\\
+  Natural Foundations of Mathematics\\ G\"odel / Tarski
+};
+
+\node[box] (l2) at (4.2, -2.55) {%
+  \textbf{Layer~II. Dynamical-Physical}\\
+  \footnotesize \Hzero{} \& Entropy Source $\cdot$ SOC\\
+  Matterspacetime $\cdot$ 4D $\cdot$ Irreversibility
+};
+
+\node[box] (l3) at (-4.2, -5.35) {%
+  \textbf{Layer~III. Epistemological}\\
+  \footnotesize Dichotomy \& Self-Reference $\cdot$ Demarcation 1/2\\
+  Formalization of Qualia $\cdot$ Bias \& Umwelt
+};
+
+\node[box] (l4) at (4.2, -5.35) {%
+  \textbf{Layer~IV. Evolutionary-Cognitive}\\
+  \footnotesize Autopoiesis $\cdot$ Abstract Calculators\\
+  Nonlinear Inversion $\cdot$ Self vs.\ Consciousness $\cdot$ AI
+};
+
+\node[horizon] (out) at (0, -7.6) {%
+  \textbf{Open Horizon (Agenda~III) and Asymptotic Limit of Formalization}\\[2pt]
+  \footnotesize Decoupled Formalization Tracks $\cdot$ Contemporary Parallels $\cdot$ Operational Verification Criteria
+};
+
+\draw[arr] (seed.south -| l1.north) -- (l1.north);
+\draw[arr] (seed.south -| l2.north) -- (l2.north);
+\draw[biarr] (l1.east) -- (l2.west);
+\draw[biarr] (l3.east) -- (l4.west);
+\draw[biarr] (l1.south) -- (l3.north);
+\draw[biarr] (l2.south) -- (l4.north);
+\draw[biarr, opacity=0.42] (l1.south east) -- (l4.north west);
+\draw[biarr, opacity=0.42] (l2.south west) -- (l3.north east);
+\draw[harr] (l3.south) -- (out.north -| l3.south);
+\draw[harr] (l4.south) -- (out.north -| l4.south);
+
+\end{tikzpicture}
+\caption{Center-invariant architecture of the monograph: four co-equal disciplinary projections of a single invariant seed ($\mathcal{I}_1$--$\mathcal{I}_4$) with cross-layer couplings leading into the open horizon of the research program.}
+\label{fig:architecture}
+\end{figure}
