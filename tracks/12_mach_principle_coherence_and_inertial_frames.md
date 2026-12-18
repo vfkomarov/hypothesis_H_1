@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар II (Динаміко-фізичний)  
 > **Кошик для `TeX_v4`:** `C` (спеціалізований релятивістсько-космологічний трек / *Agenda III*)  
-> **Джерела архіву:** `retrospective2013_2020.html`, `retrospective2014_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`, `retrospective2018_2020.html`
+> **Джерела архіву:** `retrospective2013_2020.html`, `retrospective2014_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`, `retrospective2018_2020.html`, `evernotes/Мысли.enex` (`#050`, `#066`, `#069`, `#340`, `#381`, `#384`, `#385`, `#388`, `#515`)
 
 ---
 
@@ -23,6 +23,11 @@
   - **СТВ vs ЗТВ (`2018`):** нетотожність плоского простору-часу СТВ і викривленого простору-часу ЗТВ як наслідок наближення лінеаризації Тейлора; співвідношення ейлерівського й лагранжевого опису середовища.
 - **2013 і 2014 (`retrospective2013_2020.html`, `retrospective2014_2020.html`):**
   - Двосторонній «фронт сингулярності» скінченної протяжності замість безрозмірного горизонту подій (`2014`); гіпотеза орисфер Лобачевського (`2013`).
+- **2015–2019 (`evernotes/Мысли.enex`, `#515` лют. 2015, `#340` вер. 2016, `#381`, `#384`, `#385`, `#388` квіт. 2017, `#069` січ. 2019, `#066` лют. 2019, `#050` вер. 2019):**
+  - **Розширення тесту `COHERENT EVOLUTION` (`#515`, `#340`, `#381`, `#384`):** узгодження з парадоксами Ольберса, Фермі та Больцманівського мозку, колапсом в евклідовому просторі; полеміка з Д. Барбуром (*«End of Time»*); симпатія до універсальної інваріантності причинно-наслідкових зв'язків М. О. Козирєва.
+  - **Абстрактність ІСВ і ряд ідеалізацій (`#385`, `#388`):** неможливість постулювати ARF за межами спостережуваного Всесвіту та паралель із ланцюгом ідеалізацій (`Inertial Reference Frame / Material Point / Rigid Body / Continuous Medium / Ideal Gas / Probability Density Function`).
+  - **Позиції C. Baumgarten (`#069`, `#066`):** цитата T. Maudlin (2014) й формула *«space as real but not fundamental»* (`#069`); виведення СТВ із релятивістського EMR ($E=\sqrt{m^2c^4+p^2c^2}$) + принципу відносності та заміна *«time dilation»* на *«clock dilation»* (`#066`).
+  - **Відповідь M. Pereira (`#050`, вер. 2019):** 4 ключові проблеми гіпергеометричної моделі (обертання, спонтанність, еволюційний парадокс, зв'язність/математика) і критика «ньютонівської прірви» між постульованою матерією та порожнім метричним простором.
 
 ---
 
@@ -36,7 +41,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [02_equilibrium_phase_flow_and_relativity.md](02_equilibrium_phase_flow_and_relativity.md), [03_cfl_shannon_bh_rotation_coherent_surface.md](03_cfl_shannon_bh_rotation_coherent_surface.md), [11_lcs_stiff_system_confinement_and_chirality.md](11_lcs_stiff_system_confinement_and_chirality.md), [17_observer_non_invariance_and_statistics_of_silence.md](17_observer_non_invariance_and_statistics_of_silence.md)
+- **Суміжні треки:** [02_equilibrium_phase_flow_and_relativity.md](02_equilibrium_phase_flow_and_relativity.md), [03_cfl_shannon_bh_rotation_coherent_surface.md](03_cfl_shannon_bh_rotation_coherent_surface.md), [11_lcs_stiff_system_confinement_and_chirality.md](11_lcs_stiff_system_confinement_and_chirality.md), [17_observer_non_invariance_and_statistics_of_silence.md](17_observer_non_invariance_and_statistics_of_silence.md), [27_poynting_static_circulation_relativistic_continua_and_jerk.md](27_poynting_static_circulation_relativistic_continua_and_jerk.md), [30_attractions_as_consequence_of_cyclic_orbits_and_forces.md](30_attractions_as_consequence_of_cyclic_orbits_and_forces.md)
 - **Опорні документи:** `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар II, вузол 6)
 
 ---
@@ -44,3 +49,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2013–2018 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#069`/`#066` (Baumgarten, Maudlin, *clock dilation*), `#050` (M. Pereira), `#515`/`#340`/`#381`/`#384`/`#385`/`#388` (Ольберс, Фермі, Больцман, Козирєв, ідеалізації ІСВ); додано посилання на треки `27`, `30`.

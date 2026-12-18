@@ -32,7 +32,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [09_information_energy_equivalence_and_communication_economy.md](09_information_energy_equivalence_and_communication_economy.md), [16_hermeneutic_triad_and_anti_phenomenology.md](16_hermeneutic_triad_and_anti_phenomenology.md), [18_locus_of_ego_and_consciousness_ontogenesis.md](18_locus_of_ego_and_consciousness_ontogenesis.md), [21_ai_limits_technological_singularity_and_bio_to_phys.md](21_ai_limits_technological_singularity_and_bio_to_phys.md)
+- **Суміжні треки:** [09_information_energy_equivalence_and_communication_economy.md](09_information_energy_equivalence_and_communication_economy.md), [16_hermeneutic_triad_and_anti_phenomenology.md](16_hermeneutic_triad_and_anti_phenomenology.md), [18_locus_of_ego_and_consciousness_ontogenesis.md](18_locus_of_ego_and_consciousness_ontogenesis.md), [21_ai_limits_technological_singularity_and_bio_to_phys.md](21_ai_limits_technological_singularity_and_bio_to_phys.md), [23_free_will_dichotomy_edge_and_equilibrium.md](23_free_will_dichotomy_edge_and_equilibrium.md)
 - **Опорні документи:** `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар IV, вузол 3; реєстр термінів)
 
 ---
@@ -40,3 +40,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2014–2017 рр.
+- **2026-12-19:** Синхронізовано двостороннє посилання на новий трек `23` (за результатами аудиту Evernote).

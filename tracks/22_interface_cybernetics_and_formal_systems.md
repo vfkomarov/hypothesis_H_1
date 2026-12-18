@@ -3,7 +3,7 @@
 > **Статус:** `[integrated-v4]` (базове інтегрування у `TeX_v4` за Варіантом 1; відкриті питання для подальшої формалізації)  
 > **Шар `{H_1}`:** Наскрізний (Шари I–IV, кібернетичний вузол між Комунікацією, Семантикою та Кваліа)  
 > **Кошик для `TeX_v4`:** `A` (тріада статті №4 Ядра словника + мета-рівневі уточнення в Розділах 1.4, 3.2 та 5.2)  
-> **Джерела архіву:** `TeX_v3` (`00_intro`, `01_ontology`, `03_epistemology`, `04_evolution`), `tracks/09`, `16`, `17`, `19`
+> **Джерела архіву:** `TeX_v3` (`00_intro`, `01_ontology`, `03_epistemology`, `04_evolution`), `tracks/09`, `16`, `17`, `19`, `evernotes/Мысли.enex` (`#068`)
 
 ---
 
@@ -31,6 +31,9 @@
   - `03_epistemology_ua.tex` (Розділ 3.2): природні й формальні мови як *інтерфейси*, що лише частково передають неявне знання (*кваліа*, М. Полані).
   - `04_evolution_ua.tex` (Розділ 4.2): біологічним операційним *інтерфейсом* локалізованої самосвідомості виступає кібернетичне «ще одне чуття» зворотного зв'язку з умвельтом.
 - **Рішення інтеграції (`TeX_v4/`):** розширити статтю №4 Ядра словника у функціональну тріаду **«Комунікація, Інформація та Інтерфейс»** (Варіант 1), закріпивши гармонію між реляційною різницею (Інформація), незворотним процесом обміну (Комунікація) та режимом межового спряження (Інтерфейс).
+- **2019 (`evernotes/Мысли.enex`, `#068`, січ. 2019, програмна відповідь Velina Slavova у гілці *Can rational thought exist without language?*):**
+  - **Передісторія мови як фізичного інтерфейсу:** мозок тварин і людини від народження оперує множинами без складного формалізму; цілісний вивід мови розгортається через ланцюжок `System → Existence → Communication → Invariants (Lyapunov exponents)`.
+  - Прояви формалізму в людей і бджіл у нерозривному зв'язку із семантикою та фізичним носієм (Гедель), демаркація 1-го/2-го порядку й теорія інтерпретації Е. Бетті.
 
 ---
 
@@ -45,7 +48,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v4` та джерелами
 
-- **Суміжні треки:** [09_information_energy_equivalence_and_communication_economy.md](09_information_energy_equivalence_and_communication_economy.md), [16_hermeneutic_triad_and_anti_phenomenology.md](16_hermeneutic_triad_and_anti_phenomenology.md), [17_observer_non_invariance_and_statistics_of_silence.md](17_observer_non_invariance_and_statistics_of_silence.md), [19_neurophysics_window_function_dopamine_and_chirality.md](19_neurophysics_window_function_dopamine_and_chirality.md)
+- **Суміжні треки:** [09_information_energy_equivalence_and_communication_economy.md](09_information_energy_equivalence_and_communication_economy.md), [16_hermeneutic_triad_and_anti_phenomenology.md](16_hermeneutic_triad_and_anti_phenomenology.md), [17_observer_non_invariance_and_statistics_of_silence.md](17_observer_non_invariance_and_statistics_of_silence.md), [19_neurophysics_window_function_dopamine_and_chirality.md](19_neurophysics_window_function_dopamine_and_chirality.md), [23_free_will_dichotomy_edge_and_equilibrium.md](23_free_will_dichotomy_edge_and_equilibrium.md), [24_rings_of_bias_paradigm_atlases_and_science_bureaucracy.md](24_rings_of_bias_paradigm_atlases_and_science_bureaucracy.md), [25_padic_dynamics_causal_mappings_and_algebraic_fields.md](25_padic_dynamics_causal_mappings_and_algebraic_fields.md)
 - **Опорні розділи `TeX_v4` / `docs`:** `TeX_v4/glossary/entries_core_ua.tex` та `entries_core_en.tex` (Стаття №4), `TeX_v4/monograph_ua/sections/01_ontology_ua.tex` (1.4), `03_epistemology_ua.tex` (3.2), `05_agenda_ua.tex` (5.2), `docs/03_GLOSSARY_CORE.md` (Розділ 4).
 - **Ключова література:** W. R. Ashby (1956), *An Introduction to Cybernetics*; D. D. Hoffman, M. Singh, C. Prakash (2015), *The Interface Theory of Perception* (`10.3758/s13423-015-0890-8`); E. Betti (1955); M. Polanyi (2009); K. Friston (2013).
 
@@ -54,3 +57,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-15:** Ініціалізація треку за результатами осмислення поняття «інтерфейс» із фінальної правки *De philosophia ab initio*. Сформульовано 4 структурні властивості, виділено 3 концептуальні пастки й виконано інтеграцію у `TeX_v4/` (Варіант 1 — тріада статті №4 Ядра словника) при збереженні замороженої `TeX_v3/`.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#068` (програмна відповідь V. Slavova: домовні множини, `System → Existence → Communication → Invariants/Lyapunov`, мова бджіл, Бетті); додано посилання на треки `23`, `24`, `25`.

@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар IV (Еволюційно-когнітивний, біологія, соціум і ШІ)  
 > **Кошик для `TeX_v4`:** `B / C` (дидактичні виноски в `TeX_v4` + біофізичний трек)  
-> **Джерела архіву:** `retrospective2013_2020.html`, `retrospective2014_2020.html`, `retrospective2015_2020.html`, `retrospective2016_2020.html`
+> **Джерела архіву:** `retrospective2013_2020.html`, `retrospective2014_2020.html`, `retrospective2015_2020.html`, `retrospective2016_2020.html`, `evernotes/Мысли.enex` (`#398`, `#561`)
 
 ---
 
@@ -25,6 +25,9 @@
   - **Спіральна хіральність мозку** (від ДНК і 3D-решітки провідних шляхів Wedeen et al. 2012 до латералізації) та **полярність спектрів шизофренія vs аутизм** (`2015`).
   - **Критика BTW-моделі (`2016`):** постійна складність простої моделі Бака–Танга–Візенфельда проти бісексуального/еволюційного зростання нелінійності.
   - **«Упаковочні характеристики» рівнів матерії (`2015`)** (дефект маси → енергія зв'язку → водневі зв'язки → «зім'ятий аркуш» кори/ДНК/ЧД) та **неоднозначність нуклеотидів T/U** (`2013`).
+- **2012 і 2016 (`evernotes/Мысли.enex`, `#561` груд. 2012, `#398` груд. 2016):**
+  - **Найраніший прото-конспект еволюції мозку (`#561`, 3 груд. 2012):** диференціюючо-інтегруючий аналоговий ланцюг (`id`) → рептильний *Р-комплекс* (скінченний автомат інстинктів) → лімбічна система («примітивний квантовий комп'ютер», *Біла Королева* ймовірності, *superego*); *Червона Королева* логіки та семантично-контекстна функція правої півкулі (метафори, гумор).
+  - **Асиметрія простору/часу в обробці мозку (`#398`, 20 груд. 2016):** права півкуля відчуває простір, ліва — біг часу через послідовне проходження сигналу каскадом фільтрів по спрямованій недзеркальній орбіті (дзеркальна внутрішня розводка топологічно неможлива для загального зворотного зв'язку).
 
 ---
 
@@ -38,7 +41,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [04_preconditions_invariant_fractal_dimension.md](04_preconditions_invariant_fractal_dimension.md), [11_lcs_stiff_system_confinement_and_chirality.md](11_lcs_stiff_system_confinement_and_chirality.md), [13_stochastic_cascade_resonance_and_noise_cutoffs.md](13_stochastic_cascade_resonance_and_noise_cutoffs.md), [15_agnosticism_critical_vs_subcritical_and_taboo_bias.md](15_agnosticism_critical_vs_subcritical_and_taboo_bias.md), [18_locus_of_ego_and_consciousness_ontogenesis.md](18_locus_of_ego_and_consciousness_ontogenesis.md)
+- **Суміжні треки:** [04_preconditions_invariant_fractal_dimension.md](04_preconditions_invariant_fractal_dimension.md), [11_lcs_stiff_system_confinement_and_chirality.md](11_lcs_stiff_system_confinement_and_chirality.md), [13_stochastic_cascade_resonance_and_noise_cutoffs.md](13_stochastic_cascade_resonance_and_noise_cutoffs.md), [15_agnosticism_critical_vs_subcritical_and_taboo_bias.md](15_agnosticism_critical_vs_subcritical_and_taboo_bias.md), [18_locus_of_ego_and_consciousness_ontogenesis.md](18_locus_of_ego_and_consciousness_ontogenesis.md), [26_neurophysics_of_aesthetics_fractal_harmony_and_music_irreversibility.md](26_neurophysics_of_aesthetics_fractal_harmony_and_music_irreversibility.md)
 - **Опорні документи й література:** Fiorillo, Tobler, Schultz (`Science`, `10.1126/science.1077349`, 2003), V. J. Wedeen et al. (`Science`, `10.1126/science.1215280`, 2012), M. Costa; `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар IV, вузол 2)
 
 ---
@@ -46,3 +49,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2013–2016 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#561` (найраніша схема 2012 р.: `id` → Р-комплекс → лімбічна система / Королеви), `#398` (недзеркальна орбіта фільтрів півкуль); додано посилання на трек `26`.

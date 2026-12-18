@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар II (Динаміко-фізичний)  
 > **Кошик для `TeX_v4`:** `A / C` (мета-підсилення Розділу 2.2 `TeX_v4` + математико-фізичний трек)  
-> **Джерела архіву:** `retrospective2013_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`
+> **Джерела архіву:** `retrospective2013_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`, `evernotes/Мысли.enex` (`#068`, `#225`)
 
 ---
 
@@ -21,6 +21,9 @@
   - **Декогеренція:** втрата інваріантного щодо фазового потоку стану циклічної орбіти; **локальна змінна часу життя (*lifetime*)** визначається як протяжність збереження цієї інваріантності.
 - **2016–2017 (`retrospective2016_2020.html`, `retrospective2017_2020.html`):**
   - Пропозиція використовувати **топологічну ентропію** замість класичної термодинамічної чи шеннонівської для дисипативних структур; спостереження **неадитивності ентропії** в ієрархії масштабів / мультивсесвіті та **інваріант Нетер для термодинамічної ентропії** (S.-i. Sasa, Y. Yokokura, 2016, `PRL 116, 140601`).
+- **2017 і 2019 (`evernotes/Мысли.enex`, `#225` лист. 2017, `#068` січ. 2019):**
+  - Діалог із Marko Popovic (*Scientists in an Entropy Wonderland*, `#225`): поняття ентропії принципово різниться при розгляді детермінованої динамічної системи з обмеженим знанням спостерігача (топологічна ентропія) проти статистичного опису гіпотетично спонтанних процесів.
+  - Відповідь Velina Slavova (`#068`): «виживання» експонент Ляпунова в дисипативних процесах як фізична умова збереження когерентного порядку в комунікації — від глюонів до людської надструктури.
 
 ---
 
@@ -34,7 +37,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [02_equilibrium_phase_flow_and_relativity.md](02_equilibrium_phase_flow_and_relativity.md), [04_preconditions_invariant_fractal_dimension.md](04_preconditions_invariant_fractal_dimension.md), [09_information_energy_equivalence_and_communication_economy.md](09_information_energy_equivalence_and_communication_economy.md), [10_cyclical_orbits_automata_and_inverted_uncertainty.md](10_cyclical_orbits_automata_and_inverted_uncertainty.md)
+- **Суміжні треки:** [02_equilibrium_phase_flow_and_relativity.md](02_equilibrium_phase_flow_and_relativity.md), [04_preconditions_invariant_fractal_dimension.md](04_preconditions_invariant_fractal_dimension.md), [09_information_energy_equivalence_and_communication_economy.md](09_information_energy_equivalence_and_communication_economy.md), [10_cyclical_orbits_automata_and_inverted_uncertainty.md](10_cyclical_orbits_automata_and_inverted_uncertainty.md), [23_free_will_dichotomy_edge_and_equilibrium.md](23_free_will_dichotomy_edge_and_equilibrium.md)
 - **Опорні документи й література:** Ren–Baptista–Grebogi (`PRL 110, 184101`, 2013), Sasa–Yokokura (`PRL 116, 140601`, 2016); `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар II, вузол 1); `TeX_v3/de_philosophia_ab_initio_ua.tex` (Розділ 2.2)
 
 ---
@@ -42,3 +45,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2013–2017 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#225` (топологічна vs статистична ентропія, M. Popovic), `#068` (експоненти Ляпунова в комунікації, V. Slavova); додано посилання на трек `23`.

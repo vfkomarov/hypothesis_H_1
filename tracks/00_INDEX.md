@@ -1,6 +1,7 @@
 # Робоча тека локалізованих проблем (`tracks/`) — вектори напрямів `{H_1}`
 
-> **Призначення:** накопичення аргументації, архівних фрагментів, контрприкладів і формалізацій за окремими локалізованими проблемами («зернами»), не розмиваючи мета-рівневого каркаса зафіксованої третьої редакції [`TeX_v3/`](../TeX_v3/README.md). Напрацювання звідси формують доказову базу для активної четвертої редакції [`TeX_v4/`](../TeX_v4/README.md) та окремих спеціалізованих препринтів (*Agenda III*).
+> **Призначення:** накопичення аргументації, архівних фрагментів, контрприкладів і формалізацій за окремими локалізованими проблемами («зернами»), не розмиваючи мета-рівневого каркаса зафіксованої третьої редакції [`TeX_v3/`](../TeX_v3/README.md). Напрацювання звідси формують доказову базу для активної четвертої редакції [`TeX_v4/`](../TeX_v4/README.md) та окремих спеціалізованих препринтів (*Agenda III*).  
+> **Попередній снапшот:** стан `v0.2` (24 файли, треки `01`–`22`, коміт `e91f2a8`) збережено у [snapshots/tracks_v0.2_2026-12-19/](../snapshots/tracks_v0.2_2026-12-19/).
 
 ---
 
@@ -76,9 +77,24 @@
 
 ---
 
-## 4. Правила додавання нового треку
+## 4. Нові треки з аудиту Evernote та теоретичного розвитку (`23`–`30`)
 
-1. Скопіювати шаблон [`_TEMPLATE.md`](_TEMPLATE.md) у файл із наступним порядковим номером (`23_short_slug.md`).
+| № | Файл треку | Шар | Кошик | Статус | Ключовий вузол |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| `23` | [23_free_will_dichotomy_edge_and_equilibrium.md](23_free_will_dichotomy_edge_and_equilibrium.md) | IV / II | `A / C` | `[seed]` | Свобода волі як межовий ефект дихотомії, рівновага замість «свободи», *Lustprinzip* Фрейда, критика *Constructal Law* |
+| `24` | [24_rings_of_bias_paradigm_atlases_and_science_bureaucracy.md](24_rings_of_bias_paradigm_atlases_and_science_bureaucracy.md) | III | `A / C` | `[seed]` | «Кільця упереджень» (*rings of bias*), топологічні атласи теорій, системний *bullshit*, антицензурний принцип Поппера, бюрократія науки |
+| `25` | [25_padic_dynamics_causal_mappings_and_algebraic_fields.md](25_padic_dynamics_causal_mappings_and_algebraic_fields.md) | I | `C` | `[seed]` | $p$-адична динаміка автоматів, каузальні відображення $f: \mathbb{Z}_2 \to \mathbb{Z}_2$, поле $\mathbb{C}$ проти гіперболічних чисел (В. С. Анашин) |
+| `26` | [26_neurophysics_of_aesthetics_fractal_harmony_and_music_irreversibility.md](26_neurophysics_of_aesthetics_fractal_harmony_and_music_irreversibility.md) | IV / I | `B / C` | `[seed]` | Нейрофізика естетики, двофазний тригер *afflatus*, альфа-хвилі при $D \in [1.3, 1.5]$ ($d_s=4/3$), незворотність музики ($1/f$) |
+| `27` | [27_poynting_static_circulation_relativistic_continua_and_jerk.md](27_poynting_static_circulation_relativistic_continua_and_jerk.md) | II | `C` | `[seed]` | Статична циркуляція вектора Пойнтінга ($\nabla \cdot \mathbf{S}=0$), ривок (*jerk*), релятивістські суцільні середовища Подосенова |
+| `28` | [28_provability_logic_loeb_indifference_and_physical_objectivity.md](28_provability_logic_loeb_indifference_and_physical_objectivity.md) | III / I | `A / B` | `[seed]` | Теорема Льоба ($\Box(\Box P \to P) \to \Box P$), межі ймовірнісної/нечіткої логіки, критерій індиферентності, фізична об'єктивність |
+| `29` | [29_topological_cosmology_betti_numbers_ricci_flow_and_feigenbaum.md](29_topological_cosmology_betti_numbers_ricci_flow_and_feigenbaum.md) | I–II | `C` | `[seed]` | Персистентні числа Бетті й ЧД як топологічні «діри», потік Річчі, $\alpha = 1/(2\pi\delta^2)$ Фейгенбаума |
+| `30` | [30_attractions_as_consequence_of_cyclic_orbits_and_forces.md](30_attractions_as_consequence_of_cyclic_orbits_and_forces.md) | I–II / Наскр. | `A / C` | `[seed]` | Атракції як наслідок циклічних орбіт і радикальне переосмислення «сил» в автомодельному процесі |
+
+---
+
+## 5. Правила додавання нового треку
+
+1. Скопіювати шаблон [`_TEMPLATE.md`](_TEMPLATE.md) у файл із наступним порядковим номером (`31_short_slug.md`).
 2. Заповнити метадані, мета-постановку проблеми, відомі архівні посилання та стартовий список питань.
 3. Додати рядок у відповідну таблицю цього індексу (`00_INDEX.md`).
 4. При розширенні дискусії фіксувати дату, аргументи й літературу в розділі `5. Журнал дискусій та напрацювань`, оновлюючи статус треку.

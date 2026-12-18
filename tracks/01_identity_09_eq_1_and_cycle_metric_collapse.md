@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар I (Онтолого-топологічний і математичний)  
 > **Кошик для `TeX_v4`:** `B / C` (дидактична виноска для `TeX_v4` + спеціалізований математико-фізичний трек)  
-> **Джерела архіву:** `retrospective2014_2020.html`, `retrospective2015_2020.html`, `retrospective2017_2020.html`
+> **Джерела архіву:** `retrospective2014_2020.html`, `retrospective2015_2020.html`, `retrospective2017_2020.html`, `evernotes/Мысли.enex` (`#003`, `#048`, `#180`, `#368`, `#484`, `#504`)
 
 ---
 
@@ -22,6 +22,12 @@
 - **2014 (`retrospective2014_2020.html`, L652, L1984–1989) та 2015 (`retrospective2015_2020.html`, L3076–3104):**
   - Потенціальна нескінченність — це *процес* (ітеративне `+1`, натуральні числа, дієслово *«I do»*); актуальна — *стан* (континуум, *«I made»*). Вони переводяться одна в одну «вивертанням» через Одиницю (`0 ↔ 1 ↔ ∞`).
   - В апоріях Зенона порушення інваріантності виникає через **неприналежність асимптотичної точки (Черепахи) континууму**; водночас *«Черепаха, будучи процессом, является континуумом для Ахилла»*.
+- **2015–2017 (`evernotes/Мысли.enex`, `#504` квіт. 2015, `#484` січ. 2016, `#368` трав. 2017, `#180` груд. 2017):**
+  - **Діалог із В. С. Анашиним (`#368`):** контраст $0.(9)=1$ у $\mathbb{R}$ проти $...999=-1$ у 10-адичних числах; компактність запису $\pi$ та константи Хайтіна (алгоритм без зупинки); Континуум-гіпотеза як «перетворення потенціальної нескінченності на актуальну», що у фізичному процесі породжує неперенормовний внесок у пропагатор (сингулярність).
+  - **Крива Пеано, гармонічний ряд і ріг Гавриїла / труба Торрічеллі (`#504`, `#484`, `#180`):** фізична скінченність «фарби» (частинок) проти нескінченної геометричної площі; інтегрування коректно змінює якість і розмірність (*метри → кв. метри*), тоді як рівність Ейлера напряму ототожнює два числа з однієї множини.
+- **2019–2020 (`evernotes/Мысли.enex`, `#048` лист. 2019, `#003` лист. 2020):**
+  - **Аномалія фрактальної розмірності східчастої апроксимації кола (`#048`, R. Nana Dutchou):** периметр залишається $<4$ і зі зменшенням кроку прямує до $\pi$ аж до масштабу сходинок — «божевільне порівняння потенціальних нескінченностей».
+  - **Підсумок для Geng Ouyang (`#003`):** алгоритмічно (причинно-інваріантно) помилка Ейлера лишається фатальною.
 
 ---
 
@@ -36,7 +42,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [05_axiom_of_choice_continuum_and_renormalization.md](05_axiom_of_choice_continuum_and_renormalization.md), [06_pointless_topology_locales_and_algebra_monolith.md](06_pointless_topology_locales_and_algebra_monolith.md), [07_no_evolution_no_creation_and_holistic_meme.md](07_no_evolution_no_creation_and_holistic_meme.md), [13_stochastic_cascade_resonance_and_noise_cutoffs.md](13_stochastic_cascade_resonance_and_noise_cutoffs.md)
+- **Суміжні треки:** [05_axiom_of_choice_continuum_and_renormalization.md](05_axiom_of_choice_continuum_and_renormalization.md), [06_pointless_topology_locales_and_algebra_monolith.md](06_pointless_topology_locales_and_algebra_monolith.md), [07_no_evolution_no_creation_and_holistic_meme.md](07_no_evolution_no_creation_and_holistic_meme.md), [13_stochastic_cascade_resonance_and_noise_cutoffs.md](13_stochastic_cascade_resonance_and_noise_cutoffs.md), [25_padic_dynamics_causal_mappings_and_algebraic_fields.md](25_padic_dynamics_causal_mappings_and_algebraic_fields.md), [27_poynting_static_circulation_relativistic_continua_and_jerk.md](27_poynting_static_circulation_relativistic_continua_and_jerk.md)
 - **Опорні документи:** `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар I, вузол 1), `TeX_v3/de_philosophia_ab_initio_ua.tex` (Розділ 1.2 про «казус математики» та граничні ідеалізації)
 
 ---
@@ -44,3 +50,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація пріоритетного зерна із залученням авторських цитат 2014, 2015 і 2017 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#368` (В. С. Анашин, 10-адичні числа, константа Хайтіна), `#504`/`#484`/`#180` (Пеано, ріг Гавриїла), `#048` (аномалія східчастої апроксимації кола), `#003` (підсумок 2020 р.); додано посилання на треки `25`, `27`.

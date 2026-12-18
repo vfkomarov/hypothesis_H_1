@@ -35,7 +35,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [01_identity_09_eq_1_and_cycle_metric_collapse.md](01_identity_09_eq_1_and_cycle_metric_collapse.md), [03_cfl_shannon_bh_rotation_coherent_surface.md](03_cfl_shannon_bh_rotation_coherent_surface.md), [09_information_energy_equivalence_and_communication_economy.md](09_information_energy_equivalence_and_communication_economy.md), [19_neurophysics_window_function_dopamine_and_chirality.md](19_neurophysics_window_function_dopamine_and_chirality.md)
+- **Суміжні треки:** [01_identity_09_eq_1_and_cycle_metric_collapse.md](01_identity_09_eq_1_and_cycle_metric_collapse.md), [03_cfl_shannon_bh_rotation_coherent_surface.md](03_cfl_shannon_bh_rotation_coherent_surface.md), [09_information_energy_equivalence_and_communication_economy.md](09_information_energy_equivalence_and_communication_economy.md), [19_neurophysics_window_function_dopamine_and_chirality.md](19_neurophysics_window_function_dopamine_and_chirality.md), [26_neurophysics_of_aesthetics_fractal_harmony_and_music_irreversibility.md](26_neurophysics_of_aesthetics_fractal_harmony_and_music_irreversibility.md), [28_provability_logic_loeb_indifference_and_physical_objectivity.md](28_provability_logic_loeb_indifference_and_physical_objectivity.md)
 - **Опорні документи й література:** O'Reilly & Olaya-Castro (`10.1038/ncomms4012`, 2014), Romero et al. (`10.1038/nchem.2005`, 2014), Maria Koleva (*Boundedness and Self-Organized Semantics*); `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар II, вузол 4)
 
 ---
@@ -43,3 +43,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2014–2020 рр.
+- **2026-12-19:** Синхронізовано двосторонні посилання на нові треки `26` та `28` (за результатами аудиту Evernote).

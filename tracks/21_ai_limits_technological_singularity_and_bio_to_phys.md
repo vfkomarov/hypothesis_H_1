@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар IV (Еволюційно-когнітивний, біологія, соціум і ШІ)  
 > **Кошик для `TeX_v4`:** `B / C` (дидактичні виноски в `TeX_v4` + соціо-технологічний трек)  
-> **Джерела архіву:** `retrospective2013_2020.html`, `retrospective2014_2020.html`, `retrospective2015_2020.html`, `retrospective2017_2020.html`, `retrospective2018_2020.html`
+> **Джерела архіву:** `retrospective2013_2020.html`, `retrospective2014_2020.html`, `retrospective2015_2020.html`, `retrospective2017_2020.html`, `retrospective2018_2020.html`, `evernotes/Мысли.enex` (`#005`, `#047`)
 
 ---
 
@@ -24,6 +24,9 @@
 - **2013–2018 (`retrospective2013_2020.html` – `retrospective2018_2020.html`):**
   - Соціальні моделі: монотеїзм як соціоінформаційна атракція над межею Данбара (`2013`), Вікіпедія як максимально репрезентативний «статистичний ансамбль» (`2013`, `2018`), Big Data як «аналіз без синтезу» (`2013`), соціальні статистики **Бозе–Ейнштейна** та **Фермі–Дірака** (`2014`), академічні журнали як «інформаційний парниковий ефект» (`2015`).
   - **Інверсія вектора пізнання (`2017`, `2018`):** **`road from biology to physics`** (у дусі розширення тези Dobzhansky 1973 на всі рівні реальності, резонанс із E. J. Brändas).
+- **2019–2020 (`evernotes/Мысли.enex`, `#047` жовт. 2019, `#005` вер. 2020):**
+  - **Зв'язка `Abstract Calculator + Holism = Consciousness` (`#005`, Paul Pistea):** сучасні нейромережі є лише частковим наслідком наскрізного холістичного процесу, а не його причиною («архаїчний крок індуктивного осла»).
+  - **Штучний екстрасоматичний *bullshit* (`#047`):** проєкція внутрішніх суперечностей суспільства назовні (іронічна згадка Махаяни як інструмента оптимізації екстрасоматичної частини людського умвельту).
 
 ---
 
@@ -37,7 +40,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [07_no_evolution_no_creation_and_holistic_meme.md](07_no_evolution_no_creation_and_holistic_meme.md), [09_information_energy_equivalence_and_communication_economy.md](09_information_energy_equivalence_and_communication_economy.md), [10_cyclical_orbits_automata_and_inverted_uncertainty.md](10_cyclical_orbits_automata_and_inverted_uncertainty.md), [16_hermeneutic_triad_and_anti_phenomenology.md](16_hermeneutic_triad_and_anti_phenomenology.md), [20_mirror_law_and_sittlichkeit_autopoiesis.md](20_mirror_law_and_sittlichkeit_autopoiesis.md)
+- **Суміжні треки:** [07_no_evolution_no_creation_and_holistic_meme.md](07_no_evolution_no_creation_and_holistic_meme.md), [09_information_energy_equivalence_and_communication_economy.md](09_information_energy_equivalence_and_communication_economy.md), [10_cyclical_orbits_automata_and_inverted_uncertainty.md](10_cyclical_orbits_automata_and_inverted_uncertainty.md), [16_hermeneutic_triad_and_anti_phenomenology.md](16_hermeneutic_triad_and_anti_phenomenology.md), [20_mirror_law_and_sittlichkeit_autopoiesis.md](20_mirror_law_and_sittlichkeit_autopoiesis.md), [23_free_will_dichotomy_edge_and_equilibrium.md](23_free_will_dichotomy_edge_and_equilibrium.md), [24_rings_of_bias_paradigm_atlases_and_science_bureaucracy.md](24_rings_of_bias_paradigm_atlases_and_science_bureaucracy.md)
 - **Опорні документи й література:** T. Dobzhansky (`10.2307/4444260`, 1973), E. J. Brändas; `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар IV, вузли 4–5)
 
 ---
@@ -45,3 +48,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2013–2018 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#005` (*Abstract Calculator + Holism = Consciousness*, нейромережі як наслідок), `#047` (екстрасоматичний *bullshit* / Махаяна); додано посилання на треки `23`, `24`.

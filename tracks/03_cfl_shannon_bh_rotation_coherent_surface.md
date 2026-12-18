@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар II (Динаміко-фізичний)  
 > **Кошик для `TeX_v4`:** `C` (спеціалізований трек динамічних обмежень / *Agenda III*)  
-> **Джерела архіву:** `retrospective2013_2020.html`, `retrospective2015_2020.html`, `retrospective2016_2020.html`, `Hypothesis. Mind Map. Version 1.png`
+> **Джерела архіву:** `retrospective2013_2020.html`, `retrospective2015_2020.html`, `retrospective2016_2020.html`, `Hypothesis. Mind Map. Version 1.png`, `evernotes/Мысли.enex` (`#050`, `#051`, `#491`, `#498`, `#514`)
 
 ---
 
@@ -24,6 +24,9 @@
   > «Any circular orbit of dynamical system at least is bistable-state configuration. In coherence with 1st circular orbit the Nyquist–Shannon sampling limit for quantum interactions is there.»
 - **`Hypothesis. Mind Map. Version 1.png` (2015):**
   - Прямий граф залежностей: `Scale invariance → CFL condition & Nyquist–Shannon sampling theorem → c & Uncertainty principle → Time is singularity front`.
+- **2015–2019 (`evernotes/Мысли.enex`, `#514` лют. 2015, `#498` квіт. 2015, `#491` лист. 2015, `#051` черв. 2017, `#050` вер. 2019):**
+  - Гіпотеза про **квантовий спін частинок** як результат вібрацій і биття частот, тісно пов'язаний із механічним кутовим моментом, швидкістю світла $c$ та межею обертання чорних дір (`#491`, `#051`, `#050`, M. Pereira: *«With hypergeometry one must be consistent until the end»*).
+  - «Вивернутий» простір усередині 4D(in)/3D(out) чорної діри (колапс ↔ інфляція, фронт сингулярності ↔ *eternal now*, `#498`) і формулювання «стрибка ущільнення вакууму» (`#514`).
 
 ---
 
@@ -38,7 +41,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [02_equilibrium_phase_flow_and_relativity.md](02_equilibrium_phase_flow_and_relativity.md), [04_preconditions_invariant_fractal_dimension.md](04_preconditions_invariant_fractal_dimension.md), [10_cyclical_orbits_automata_and_inverted_uncertainty.md](10_cyclical_orbits_automata_and_inverted_uncertainty.md), [12_mach_principle_coherence_and_inertial_frames.md](12_mach_principle_coherence_and_inertial_frames.md), [13_stochastic_cascade_resonance_and_noise_cutoffs.md](13_stochastic_cascade_resonance_and_noise_cutoffs.md)
+- **Суміжні треки:** [02_equilibrium_phase_flow_and_relativity.md](02_equilibrium_phase_flow_and_relativity.md), [04_preconditions_invariant_fractal_dimension.md](04_preconditions_invariant_fractal_dimension.md), [10_cyclical_orbits_automata_and_inverted_uncertainty.md](10_cyclical_orbits_automata_and_inverted_uncertainty.md), [12_mach_principle_coherence_and_inertial_frames.md](12_mach_principle_coherence_and_inertial_frames.md), [13_stochastic_cascade_resonance_and_noise_cutoffs.md](13_stochastic_cascade_resonance_and_noise_cutoffs.md), [27_poynting_static_circulation_relativistic_continua_and_jerk.md](27_poynting_static_circulation_relativistic_continua_and_jerk.md), [29_topological_cosmology_betti_numbers_ricci_flow_and_feigenbaum.md](29_topological_cosmology_betti_numbers_ricci_flow_and_feigenbaum.md)
 - **Опорні документи:** `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар II, вузли 5–6), `Self-centered.png` (`Edge of coherent evolution`)
 
 ---
@@ -46,3 +49,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація пріоритетного зерна із фіксацією ключових цитат 2013–2016 рр. та вузлів `Mind Map v1`.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#491`, `#051`, `#050` (спіни/обертання ЧД), `#498`, `#514` (4D/3D-інверсія ЧД і стрибок ущільнення вакууму); додано посилання на треки `27`, `29`.

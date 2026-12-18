@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар III (Епістемологічний і методологічний)  
 > **Кошик для `TeX_v4`:** `B / C` (дидактичні виноски в `TeX_v4` + епістемологічно-герменевтичний трек)  
-> **Джерела архіву:** `retrospective2017_2020.html`, `retrospective2018_2020.html`
+> **Джерела архіву:** `retrospective2017_2020.html`, `retrospective2018_2020.html`, `evernotes/Мысли.enex` (`#047`, `#296`)
 
 ---
 
@@ -20,6 +20,9 @@
   - **«Професійних філософів не існує» (`2018`):** протокольний безпомилковий експерт тотожний скінченному автомату, тоді як ознакою філософії й свідомості є здатність до радикального сумніву й усвідомленої пожертви локальною оптимізацією заради цілого вищого масштабу.
   - **Методологічні інваріанти:** *«бритва Оккама ефективна як мачете, а не скальпель хірурга»*; **`invariance = neutrality`** — «об'єктивна істина» є оксюмороном, оскільки абсолютна нейтральність означає відсутність взаємодії.
   - **Феноменологія (Гуссерль) vs *ab initio*:** у міру наближення до перших принципів феноменологічні ярлики знімаються шар за шаром, лишаючи мінімальний безрозмірний семантичний залишок.
+- **2017 і 2019 (`evernotes/Мысли.enex`, `#296` черв. 2017, `#047` жовт. 2019):**
+  - **Демаркація й самореференція (`#047`, *Why is there so much bullshit?*):** демаркація не усуває глобальних суперечностей, а відтинає самореференцію на межі об'єкта; філософія — єдина систематизована галузь, що лишається віч-на-віч із самореференцією. Там само: критика «доктрини незалежних об'єктів» (у контексті цитати Б. д'Еспанья) та ідеї зрозуміти свідомість без акту самопізнання.
+  - **Парадокс «редукованих слідів» біфуркації (`#296`):** в археології/палеонтології неможливо провести чітку межу між двома сусідніми поколіннями виду, хоча біорізноманіття очевидно виявляється постфактум на скам'янілостях.
 
 ---
 
@@ -33,7 +36,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [07_no_evolution_no_creation_and_holistic_meme.md](07_no_evolution_no_creation_and_holistic_meme.md), [15_agnosticism_critical_vs_subcritical_and_taboo_bias.md](15_agnosticism_critical_vs_subcritical_and_taboo_bias.md), [17_observer_non_invariance_and_statistics_of_silence.md](17_observer_non_invariance_and_statistics_of_silence.md), [21_ai_limits_technological_singularity_and_bio_to_phys.md](21_ai_limits_technological_singularity_and_bio_to_phys.md)
+- **Суміжні треки:** [07_no_evolution_no_creation_and_holistic_meme.md](07_no_evolution_no_creation_and_holistic_meme.md), [15_agnosticism_critical_vs_subcritical_and_taboo_bias.md](15_agnosticism_critical_vs_subcritical_and_taboo_bias.md), [17_observer_non_invariance_and_statistics_of_silence.md](17_observer_non_invariance_and_statistics_of_silence.md), [21_ai_limits_technological_singularity_and_bio_to_phys.md](21_ai_limits_technological_singularity_and_bio_to_phys.md), [24_rings_of_bias_paradigm_atlases_and_science_bureaucracy.md](24_rings_of_bias_paradigm_atlases_and_science_bureaucracy.md), [28_provability_logic_loeb_indifference_and_physical_objectivity.md](28_provability_logic_loeb_indifference_and_physical_objectivity.md)
 - **Опорні документи й література:** H.-G. Gadamer (1989), *Truth and Method*; E. Betti (*Allgemeine Auslegungslehre*); M. Polanyi (*Personal Knowledge*); `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар III, вузол 3); `TeX_v3/de_philosophia_ab_initio_ua.tex` (Розділ 3.3)
 
 ---
@@ -41,3 +44,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2017–2018 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#047` (демаркація/самореференція, критика д'Еспанья), `#296` (редуковані сліди біфуркації); додано посилання на треки `24`, `28`.

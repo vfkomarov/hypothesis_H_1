@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар I–II (Топологіко-динамічний)  
 > **Кошик для `TeX_v4`:** `C` (основний препринт-напрям *Preconditions*, *Agenda III*)  
-> **Джерела архіву:** `TeX/spacetime_preconditions.tex`, `retrospective2015_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`
+> **Джерела архіву:** `TeX/spacetime_preconditions.tex`, `retrospective2015_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`, `evernotes/Мысли.enex` (`#336`, `#459`)
 
 ---
 
@@ -23,6 +23,9 @@
   - Топологічна розмірність графів і нанокластерів через індекс Вінера (O. Ori et al., 2010): $W(N) \approx N^{2 + 1/D}$, $d_W = (s-2)^{-1}$, зв'язок із поняттям *fracton*.
 - **2015 і 2017 (`retrospective2015_2020.html` L3326–3360; `retrospective2017_2020.html` L105–107, L3688–3689):**
   - Універсальний скейлінг «зім'ятого аркуша» ($D \in (2,3)$) від кори головного мозку та упаковки ДНК до внутрішньої структури чорних дір; «любопытная коллекция $4/3$» (альфа-ритм ЕЕГ поблизу фрактальної розмірності $D \in [1.3, 1.5]$, турбулентність, перколяція).
+- **2016–2017 (`evernotes/Мысли.enex`, `#459` жовт. 2016, `#336` бер. 2017):**
+  - Застереження проти механічного додавання просторових вимірів (відповідь D. Christopoulos, аналогія з петлями теорії струн): у дисипативних структурах Пригожина та органічних системах кількість змінних перевищує число реальних ступенів свободи (`#459`).
+  - Реперна добірка з універсальності (`#336`): порівняння фрактальної розмірності многовиду з розкладу ядра теплопровідності ($1.1$–$1.2$) зі значенням $1.327$ (`arXiv:1102.3764`, нулі дзета-функції Рімана та квантовий хаос).
 
 ---
 
@@ -37,7 +40,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [03_cfl_shannon_bh_rotation_coherent_surface.md](03_cfl_shannon_bh_rotation_coherent_surface.md), [06_pointless_topology_locales_and_algebra_monolith.md](06_pointless_topology_locales_and_algebra_monolith.md), [08_phase_flow_invariants_lyapunov_and_topological_entropy.md](08_phase_flow_invariants_lyapunov_and_topological_entropy.md), [11_lcs_stiff_system_confinement_and_chirality.md](11_lcs_stiff_system_confinement_and_chirality.md), [19_neurophysics_window_function_dopamine_and_chirality.md](19_neurophysics_window_function_dopamine_and_chirality.md)
+- **Суміжні треки:** [03_cfl_shannon_bh_rotation_coherent_surface.md](03_cfl_shannon_bh_rotation_coherent_surface.md), [06_pointless_topology_locales_and_algebra_monolith.md](06_pointless_topology_locales_and_algebra_monolith.md), [08_phase_flow_invariants_lyapunov_and_topological_entropy.md](08_phase_flow_invariants_lyapunov_and_topological_entropy.md), [11_lcs_stiff_system_confinement_and_chirality.md](11_lcs_stiff_system_confinement_and_chirality.md), [19_neurophysics_window_function_dopamine_and_chirality.md](19_neurophysics_window_function_dopamine_and_chirality.md), [26_neurophysics_of_aesthetics_fractal_harmony_and_music_irreversibility.md](26_neurophysics_of_aesthetics_fractal_harmony_and_music_irreversibility.md), [29_topological_cosmology_betti_numbers_ricci_flow_and_feigenbaum.md](29_topological_cosmology_betti_numbers_ricci_flow_and_feigenbaum.md)
 - **Опорні джерела:** `TeX/spacetime_preconditions.tex`, Padmanabhan (`arXiv:1206.4916`, `1408.4679`), Ori et al. (`DOI: 10.1080/08927020903483262`), `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md`
 
 ---
@@ -45,3 +48,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація пріоритетного зерна із синтезом `TeX/spacetime_preconditions.tex` та архіву 2015–2017 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#459` (Пригожин проти додаткових вимірів), `#336` (`arXiv:1102.3764`); додано посилання на треки `26`, `29`.

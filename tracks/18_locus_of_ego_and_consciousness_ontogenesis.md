@@ -35,7 +35,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [03_cfl_shannon_bh_rotation_coherent_surface.md](03_cfl_shannon_bh_rotation_coherent_surface.md), [19_neurophysics_window_function_dopamine_and_chirality.md](19_neurophysics_window_function_dopamine_and_chirality.md), [20_mirror_law_and_sittlichkeit_autopoiesis.md](20_mirror_law_and_sittlichkeit_autopoiesis.md)
+- **Суміжні треки:** [03_cfl_shannon_bh_rotation_coherent_surface.md](03_cfl_shannon_bh_rotation_coherent_surface.md), [19_neurophysics_window_function_dopamine_and_chirality.md](19_neurophysics_window_function_dopamine_and_chirality.md), [20_mirror_law_and_sittlichkeit_autopoiesis.md](20_mirror_law_and_sittlichkeit_autopoiesis.md), [23_free_will_dichotomy_edge_and_equilibrium.md](23_free_will_dichotomy_edge_and_equilibrium.md), [26_neurophysics_of_aesthetics_fractal_harmony_and_music_irreversibility.md](26_neurophysics_of_aesthetics_fractal_harmony_and_music_irreversibility.md), [30_attractions_as_consequence_of_cyclic_orbits_and_forces.md](30_attractions_as_consequence_of_cyclic_orbits_and_forces.md)
 - **Опорні документи:** `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар IV, вузол 1; реєстр термінів, стаття №13; Кошик A), `TeX_v3/de_philosophia_ab_initio_ua.tex` (Розділ 4.4), `TeX/on_various_biases.tex`
 
 ---
@@ -43,3 +43,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2015–2018 рр.
+- **2026-12-19:** Синхронізовано двосторонні посилання на нові треки `23`, `26` та `30`.

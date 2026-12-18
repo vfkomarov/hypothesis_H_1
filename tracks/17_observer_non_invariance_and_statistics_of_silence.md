@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар III (Епістемологічний і методологічний)  
 > **Кошик для `TeX_v4`:** `A / B` (мета-підсилення Розділу 3.1 `TeX_v4` + дидактичні виноски)  
-> **Джерела архіву:** `retrospective2016_2020.html`, `retrospective2018_2020.html`
+> **Джерела архіву:** `retrospective2016_2020.html`, `retrospective2018_2020.html`, `evernotes/Мысли.enex` (`#018`, `#064`, `#367`, `#448`)
 
 ---
 
@@ -21,6 +21,9 @@
   - **Неінваріантність спостерігача:** взаємодія завжди *receiver-dependent*; відсутність зміни стану приймача означає збереження спільної когерентності та відсутність акту вимірювання.
   - **«Статистика мовчання» (*Statistics of silence*):** оцінка стану когерентної спільноти внутрішнім спостерігачем через розподіл відсутності реакції, не збурюючи систему активним втручанням.
   - **Ефект другої або надмірно формальної мови:** багатокрокова фільтрація та переклад формують «сухий інваріант» зі втратою асоціативно-образного контексту.
+- **2016–2019 (`evernotes/Мысли.enex`, `#448` лист. 2016, `#367` трав. 2017, `#064` бер. 2019, `#018` вер. 2019):**
+  - **Генеза «статистики мовчання» (`#448`, `#064`, `#018`):** від формули *«Learn to listen the silence»* (відкритий моніторинг метрик як інструмент колективного інтелекту, який псується самопромоцією, `#448`) до апеляції до мовчазної більшості (~10–15 млн акаунтів RG) і парадоксу *confirmation bias* (*«здатність критичного мислення, яка реально в руках інших»*, `#018`, до J. Weisz).
+  - **Одиничне вимірювання та унікальні об'єкти (`#367`, до C. Baumgarten):** контрприклад до тези про «фізику лише повторюваних ансамблів» — достатність одного вимірювання довжини столу лінійкою та існування об'єктів дослідження в єдиному екземплярі (сама реальність).
 
 ---
 
@@ -34,7 +37,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [09_information_energy_equivalence_and_communication_economy.md](09_information_energy_equivalence_and_communication_economy.md), [10_cyclical_orbits_automata_and_inverted_uncertainty.md](10_cyclical_orbits_automata_and_inverted_uncertainty.md), [12_mach_principle_coherence_and_inertial_frames.md](12_mach_principle_coherence_and_inertial_frames.md), [16_hermeneutic_triad_and_anti_phenomenology.md](16_hermeneutic_triad_and_anti_phenomenology.md)
+- **Суміжні треки:** [09_information_energy_equivalence_and_communication_economy.md](09_information_energy_equivalence_and_communication_economy.md), [10_cyclical_orbits_automata_and_inverted_uncertainty.md](10_cyclical_orbits_automata_and_inverted_uncertainty.md), [12_mach_principle_coherence_and_inertial_frames.md](12_mach_principle_coherence_and_inertial_frames.md), [16_hermeneutic_triad_and_anti_phenomenology.md](16_hermeneutic_triad_and_anti_phenomenology.md), [24_rings_of_bias_paradigm_atlases_and_science_bureaucracy.md](24_rings_of_bias_paradigm_atlases_and_science_bureaucracy.md), [28_provability_logic_loeb_indifference_and_physical_objectivity.md](28_provability_logic_loeb_indifference_and_physical_objectivity.md)
 - **Опорні документи:** `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар III, вузол 4–5; Кошики A і B), `TeX_v3/de_philosophia_ab_initio_ua.tex` (Розділи 3.1 і 3.4)
 
 ---
@@ -42,3 +45,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2016 і 2018 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#448`/`#064`/`#018` (генеза «статистики мовчання» й *confirmation bias*), `#367` (одиничне вимірювання, C. Baumgarten); додано посилання на треки `24`, `28`.

@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар II (Динаміко-фізичний)  
 > **Кошик для `TeX_v4`:** `C` (спеціалізований обчислювально-фізичний трек / *Agenda III*)  
-> **Джерела архіву:** `retrospective2015_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`
+> **Джерела архіву:** `retrospective2015_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`, `evernotes/Мысли.enex` (`#041`, `#361`, `#363`, `#433`, `#505`)
 
 ---
 
@@ -22,6 +22,11 @@
   - Гіпотеза **«строго послідовного базового обчислення»**, що в макроскопічній проєкції породжує віртуальний паралельний час для вкладених спостерігачів.
 - **2017 (`retrospective2017_2020.html`):**
   - **Мікро- vs макро-невизначеність** (асиметрія меж зовнішнього спостерігача через $\Delta\omega\cdot T$ та внутрішнього) і **«вивернутий принцип невизначеності»**, у якому ентропія постає мірою нелокальної зв'язаності орбіти з усією системою.
+- **2015–2017 (`evernotes/Мысли.enex`, `#505` квіт. 2015, `#433` вер. 2016, `#361`, `#363` трав. 2017):**
+  - Аналогія натуральних чисел із квантовими станами, а дійсних — із суперпозицією (`#505`, G. Ouyang); $n$-вимірні простори як ступені свободи, які машина з повнотою Тьюрінга розгортає на одновимірній стрічці (`#433`, A. Sorli).
+  - Керований надкритичний хаос як універсальна стратегія виживання (*nonlinear dynamic inversion* у винищувачах vs креативні біологічні види, `#361`); детермінізм початкових умов як ідеалізм закритої системи — у реальності немає граничних умов, лише ієрархічна взаємодія відкритих систем (`#363`).
+- **2020 (`evernotes/Мысли.enex`, `#041`, лют. 2020, `Phys.org` / W. Górecki et al., `PRL` 2020):**
+  - Доведення, що стандартна частотна (фішерівська) межа Гайзенберга не є операційно осмисленою для фіксованої невідомої величини й відрізняється від коректної межі на множник $\pi$.
 
 ---
 
@@ -35,11 +40,12 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [03_cfl_shannon_bh_rotation_coherent_surface.md](03_cfl_shannon_bh_rotation_coherent_surface.md), [08_phase_flow_invariants_lyapunov_and_topological_entropy.md](08_phase_flow_invariants_lyapunov_and_topological_entropy.md), [17_observer_non_invariance_and_statistics_of_silence.md](17_observer_non_invariance_and_statistics_of_silence.md), [21_ai_limits_technological_singularity_and_bio_to_phys.md](21_ai_limits_technological_singularity_and_bio_to_phys.md)
-- **Опорні документи й література:** T. Toffoli (1977), *Computation and construction universality of reversible cellular automata* (`10.1016/S0022-0000(77)80007-X`); E. Moreva et al. (`arXiv:1310.4691`); `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар II, вузол 5)
+- **Суміжні треки:** [03_cfl_shannon_bh_rotation_coherent_surface.md](03_cfl_shannon_bh_rotation_coherent_surface.md), [08_phase_flow_invariants_lyapunov_and_topological_entropy.md](08_phase_flow_invariants_lyapunov_and_topological_entropy.md), [17_observer_non_invariance_and_statistics_of_silence.md](17_observer_non_invariance_and_statistics_of_silence.md), [21_ai_limits_technological_singularity_and_bio_to_phys.md](21_ai_limits_technological_singularity_and_bio_to_phys.md), [25_padic_dynamics_causal_mappings_and_algebraic_fields.md](25_padic_dynamics_causal_mappings_and_algebraic_fields.md), [30_attractions_as_consequence_of_cyclic_orbits_and_forces.md](30_attractions_as_consequence_of_cyclic_orbits_and_forces.md)
+- **Опорні документи й література:** T. Toffoli (1977), *Computation and construction universality of reversible cellular automata* (`10.1016/S0022-0000(77)80007-X`); E. Moreva et al. (`arXiv:1310.4691`); W. Górecki, R. Demkowicz-Dobrzański, H. Wiseman, D. Berry (`PRL`, 2020, операційна межа Гайзенберга); `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар II, вузол 5)
 
 ---
 
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2015–2017 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#041` (Górecki et al., `PRL` 2020, множник $\pi$ у межі Гайзенберга), `#361`/`#363` (надкритичний хаос і відсутність абсолютних граничних умов), `#433`, `#505`; додано посилання на треки `25`, `30`.

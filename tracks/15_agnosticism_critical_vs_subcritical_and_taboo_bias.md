@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар III (Епістемологічний і методологічний)  
 > **Кошик для `TeX_v4`:** `A / B` (мета-підсилення Розділу 3.4 `TeX_v4` + дидактичні виноски)  
-> **Джерела архіву:** `retrospective2014_2020.html`, `retrospective2017_2020.html`, `retrospective2018_2020.html`, `retrospective2019_2020.html`
+> **Джерела архіву:** `retrospective2014_2020.html`, `retrospective2017_2020.html`, `retrospective2018_2020.html`, `retrospective2019_2020.html`, `evernotes/Мысли.enex` (`#067`, `#148`, `#252`)
 
 ---
 
@@ -22,6 +22,9 @@
   - **«Неможливий вибір» (*Impossible choice*):** передбіфуркаційний стан системи, коли обидва детерміновані прогнози дають вищу вартість / ризик руйнування, ніж утримання суперпозиції незнання.
 - **2014 (`retrospective2014_2020.html`):**
   - **Життєвий цикл ідеї:** `народження → гіпотеза (пошук підтверджень) → теорія → сфальсифікована теорія (пошук спростувань)`; **зміна парадигми** = `+1` ступінь свободи (перенормування або введення нового аркуша атласа многовиду).
+- **2017–2019 (`evernotes/Мысли.enex`, `#252` жовт. 2017, `#148` бер. 2018, `#067` січ. 2019):**
+  - **Неусувність індукції (`#067`, діалог із Abdul Malek):** у будь-якій системі знань лишається мінімальний релікт аксіом/догм (термінальних простих тверджень, вкорінених у семантиці), що формує незнищенний суб'єктивний когнітивний *bias* (*«Subjective means local (i.e. limited)»*).
+  - Зняття абсолютної дихотомії *invention vs discovery* у замкненому циклі дедукції/індукції (`#148`); історичний приклад епіциклів Птолемея, які за точністю перевершували ранню схему Коперника, але не давали глибшого розуміння природи (`#252`).
 
 ---
 
@@ -35,7 +38,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [14_terminal_cap_axiom_and_faith_equals_entropy.md](14_terminal_cap_axiom_and_faith_equals_entropy.md), [16_hermeneutic_triad_and_anti_phenomenology.md](16_hermeneutic_triad_and_anti_phenomenology.md), [19_neurophysics_window_function_dopamine_and_chirality.md](19_neurophysics_window_function_dopamine_and_chirality.md)
+- **Суміжні треки:** [14_terminal_cap_axiom_and_faith_equals_entropy.md](14_terminal_cap_axiom_and_faith_equals_entropy.md), [16_hermeneutic_triad_and_anti_phenomenology.md](16_hermeneutic_triad_and_anti_phenomenology.md), [19_neurophysics_window_function_dopamine_and_chirality.md](19_neurophysics_window_function_dopamine_and_chirality.md), [24_rings_of_bias_paradigm_atlases_and_science_bureaucracy.md](24_rings_of_bias_paradigm_atlases_and_science_bureaucracy.md), [28_provability_logic_loeb_indifference_and_physical_objectivity.md](28_provability_logic_loeb_indifference_and_physical_objectivity.md)
 - **Опорні документи:** `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар III, вузли 2 і 5; Кошики A і B), `TeX_v3/de_philosophia_ab_initio_ua.tex` (Розділ 3.4)
 
 ---
@@ -43,3 +46,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2014–2019 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#067` (A. Malek, неусувність індукції й *subjective = local*), `#148` (*invention vs discovery*), `#252` (епіцикли Птолемея); додано посилання на треки `24`, `28`.

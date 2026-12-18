@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар I (Онтолого-топологічний і математичний)  
 > **Кошик для `TeX_v4`:** `C` (спеціалізований математико-фізичний трек / *Agenda III*)  
-> **Джерела архіву:** `retrospective2016_2020.html`, `retrospective2017_2020.html`, `retrospective2018_2020.html`
+> **Джерела архіву:** `retrospective2016_2020.html`, `retrospective2017_2020.html`, `retrospective2018_2020.html`, `evernotes/Мысли.enex` (`#000`, `#005`)
 
 ---
 
@@ -21,6 +21,10 @@
   - Бієкція кардиналів у CH слугує математичним аналогом перенормування (обхід сингулярності через введення додаткових ступенів свободи).
 - **2017 (`retrospective2017_2020.html`):**
   > `Self-reference contributes a non-renormalizable contribution to the propagator.`
+- **2020 (`evernotes/Мысли.enex`, `#005`, 14 вер. 2020, Paul Pistea):**
+  - Наслідки холізму для основ математики: крах ідеї форсингу, неминуча очевидність `AC`, переосмислення неіснуючих сутностей / порожнечі, Континуум-гіпотези й теореми Геделя.
+- **2022 (`evernotes/Мысли.enex`, `#000`, 22 лип. 2022, відповідь Paul Pistea на вірш *Anonymity*):**
+  > «Axiom of choice is there for everything else. Cos we are self-identified parts of a set and one can always start with oneself at any scale — it is impossible to be self-anonymous.»
 
 ---
 
@@ -34,7 +38,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [01_identity_09_eq_1_and_cycle_metric_collapse.md](01_identity_09_eq_1_and_cycle_metric_collapse.md), [06_pointless_topology_locales_and_algebra_monolith.md](06_pointless_topology_locales_and_algebra_monolith.md), [14_terminal_cap_axiom_and_faith_equals_entropy.md](14_terminal_cap_axiom_and_faith_equals_entropy.md)
+- **Суміжні треки:** [01_identity_09_eq_1_and_cycle_metric_collapse.md](01_identity_09_eq_1_and_cycle_metric_collapse.md), [06_pointless_topology_locales_and_algebra_monolith.md](06_pointless_topology_locales_and_algebra_monolith.md), [14_terminal_cap_axiom_and_faith_equals_entropy.md](14_terminal_cap_axiom_and_faith_equals_entropy.md), [25_padic_dynamics_causal_mappings_and_algebraic_fields.md](25_padic_dynamics_causal_mappings_and_algebraic_fields.md), [28_provability_logic_loeb_indifference_and_physical_objectivity.md](28_provability_logic_loeb_indifference_and_physical_objectivity.md)
 - **Опорні документи й література:** H. Herrlich (2006), *Axiom of Choice* (Springer LNM 1876); `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар I, вузол 2)
 
 ---
@@ -42,3 +46,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2016–2018 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#005` (крах форсингу при холізмі) та `#000` (неможливість самоанонімності й `AC`); додано посилання на треки `25`, `28`.

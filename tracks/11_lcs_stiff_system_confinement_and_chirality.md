@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар II (Динаміко-фізичний)  
 > **Кошик для `TeX_v4`:** `C` (спеціалізований континуально-частинковий трек / *Agenda III*)  
-> **Джерела архіву:** `retrospective2014_2020.html`, `retrospective2015_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`, `retrospective2018_2020.html`
+> **Джерела архіву:** `retrospective2014_2020.html`, `retrospective2015_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`, `retrospective2018_2020.html`, `evernotes/Мысли.enex` (`#089`, `#506`, `#508`)
 
 ---
 
@@ -23,6 +23,9 @@
 - **2015 і 2017 (`retrospective2015_2020.html`, `retrospective2017_2020.html`):**
   - **Конфайнмент (`2017`)** як тривіальна межа гіпергеометрії («м'яч без оболонки»), сформована разом із простором-часом; **глюони** — ділянки «з'їдання» мікродеталей у механізмі універсальності; **три кварки** — циклічно-аперіодична «естафета» ступенів свободи (мінімальна некомпланарна база хіральності у 3D).
   - **`Chiral inversion symmetry` (`2015`)** спряжених всесвітів як системне пояснення баріонної асиметрії.
+- **2015 і 2018 (`evernotes/Мысли.enex`, `#508` бер. 2015, `#506` квіт. 2015, `#089` лип. 2018):**
+  - Рання постановка задачі (`#506`, `#508`): коректно поєднати частинки із простором та із суцільним середовищем через механізм структур, стійких до «осипання».
+  - **Відповідь Ed Gerck (`#089`):** амплітуедр і закони збереження принципово несумісні зі спонтанністю; відмова від калібрувального опису переносників взаємодії (*gauge particles*) є кроком назад від розуміння самоорганізації (пам'яті) в дисипативних динамічних системах.
 
 ---
 
@@ -37,7 +40,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [04_preconditions_invariant_fractal_dimension.md](04_preconditions_invariant_fractal_dimension.md), [06_pointless_topology_locales_and_algebra_monolith.md](06_pointless_topology_locales_and_algebra_monolith.md), [12_mach_principle_coherence_and_inertial_frames.md](12_mach_principle_coherence_and_inertial_frames.md), [19_neurophysics_window_function_dopamine_and_chirality.md](19_neurophysics_window_function_dopamine_and_chirality.md)
+- **Суміжні треки:** [04_preconditions_invariant_fractal_dimension.md](04_preconditions_invariant_fractal_dimension.md), [06_pointless_topology_locales_and_algebra_monolith.md](06_pointless_topology_locales_and_algebra_monolith.md), [12_mach_principle_coherence_and_inertial_frames.md](12_mach_principle_coherence_and_inertial_frames.md), [19_neurophysics_window_function_dopamine_and_chirality.md](19_neurophysics_window_function_dopamine_and_chirality.md), [27_poynting_static_circulation_relativistic_continua_and_jerk.md](27_poynting_static_circulation_relativistic_continua_and_jerk.md), [29_topological_cosmology_betti_numbers_ricci_flow_and_feigenbaum.md](29_topological_cosmology_betti_numbers_ricci_flow_and_feigenbaum.md), [30_attractions_as_consequence_of_cyclic_orbits_and_forces.md](30_attractions_as_consequence_of_cyclic_orbits_and_forces.md)
 - **Опорні документи:** `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар II, вузол 3 і 6)
 
 ---
@@ -45,3 +48,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2014–2018 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#089` (амплітуедр і калібрувальні поля як ключ до дисипативної пам'яті), `#506`, `#508`; додано посилання на треки `27`, `29`, `30`.

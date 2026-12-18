@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар II (Динаміко-фізичний)  
 > **Кошик для `TeX_v4`:** `C` (спеціалізований фізичний трек / *Agenda III*)  
-> **Джерела архіву:** `retrospective2013_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`, `retrospective2018_2020.html`
+> **Джерела архіву:** `retrospective2013_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`, `retrospective2018_2020.html`, `evernotes/Мысли.enex` (`#382`, `#383`, `#407`, `#452`, `#461`)
 
 ---
 
@@ -23,6 +23,12 @@
 - **2018 (`retrospective2018_2020.html`, `{2018#31}`, L2845–2852) та 2013 (`retrospective2013_2020.html`, L1273–1275):**
   - Уявний експеримент прискорення важкого хімічного елемента до швидкості, за якої сума швидкості ядра й орбітальних швидкостей зовнішніх електронів наближається до $c$: руйнування наближення матеріальної точки та внутрішньої когерентності атома.
   - Ідея оптимального масштабу, в околі якого темп динамічних процесів є максимально вигідним для існування структури (до суттєвого сповільнення при розширенні).
+- **2016 (`evernotes/Мысли.enex`, `#452` вер. 2016, `#461` жовт. 2016):**
+  - Лінеаризація параметра часу можлива лише на межі когерентної еволюції (у зв'язку з кривизною Річчі та перерозподілом енергії між ступенями свободи); релятивістські ефекти дозволяють лише *відставати* від основного потоку когерентної еволюції.
+  - Причинно-наслідкові зв'язки у динамічній системі з часом трансформуються в топологічну «просторову» структуру пам'яті.
+- **2017 (`evernotes/Мысли.enex`, `#382`, `#383`, `#407`, квіт. 2017):**
+  - Втрата часом статусу незалежної змінної в ТВ означає автомодельність (самоподібність) структури у просторі-часі — аналогія **гітарної струни**, якій лише зовнішня відкрита система вдихає непередбачуване життя (`#383`).
+  - Для внутрішнього спостерігача сфера лишається «правильною» навіть за анізотропії граничної швидкості $c$, доки немає відгуку інших параметрів системи (`#407`, R. Nana Dutchou).
 
 ---
 
@@ -37,7 +43,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [03_cfl_shannon_bh_rotation_coherent_surface.md](03_cfl_shannon_bh_rotation_coherent_surface.md), [08_phase_flow_invariants_lyapunov_and_topological_entropy.md](08_phase_flow_invariants_lyapunov_and_topological_entropy.md), [12_mach_principle_coherence_and_inertial_frames.md](12_mach_principle_coherence_and_inertial_frames.md)
+- **Суміжні треки:** [03_cfl_shannon_bh_rotation_coherent_surface.md](03_cfl_shannon_bh_rotation_coherent_surface.md), [08_phase_flow_invariants_lyapunov_and_topological_entropy.md](08_phase_flow_invariants_lyapunov_and_topological_entropy.md), [12_mach_principle_coherence_and_inertial_frames.md](12_mach_principle_coherence_and_inertial_frames.md), [23_free_will_dichotomy_edge_and_equilibrium.md](23_free_will_dichotomy_edge_and_equilibrium.md), [27_poynting_static_circulation_relativistic_continua_and_jerk.md](27_poynting_static_circulation_relativistic_continua_and_jerk.md), [29_topological_cosmology_betti_numbers_ricci_flow_and_feigenbaum.md](29_topological_cosmology_betti_numbers_ricci_flow_and_feigenbaum.md)
 - **Опорні документи:** `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар II, вузол 6), `TeX_v3/de_philosophia_ab_initio_ua.tex` (Розділ 2 про динаміку й масштабну інваріантність)
 
 ---
@@ -45,3 +51,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація пріоритетного зерна із цитатами 2013, 2016, 2017 і 2018 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#452`, `#461`, `#382`, `#383`, `#407`; додано посилання на треки `23`, `27`, `29`.

@@ -3,7 +3,7 @@
 > **Статус:** `[seed]`  
 > **Шар `{H_1}`:** Шар I (Онтолого-топологічний і математичний)  
 > **Кошик для `TeX_v4`:** `C` (спеціалізований математико-фізичний трек / *Agenda III*)  
-> **Джерела архіву:** `retrospective2015_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`
+> **Джерела архіву:** `retrospective2015_2020.html`, `retrospective2016_2020.html`, `retrospective2017_2020.html`, `evernotes/Мысли.enex` (`#351`, `#451`)
 
 ---
 
@@ -20,6 +20,9 @@
   - Природний математичний апарат без ідеалізації нульмірної точки: **локалі й топоси** (*pointless topology*), а також концепт **`terminal manifold`**.
 - **2015 і 2017 (`retrospective2015_2020.html`, `retrospective2017_2020.html`, дискусії з A. Malek і E. Kislyakov):**
   - Прості числа як абсолютно детермінований «неживий» інваріант (*«істинно інваріантні речі не живуть; парадокс життя — прагнення того, у чому немає життя»*), чиє пізнання будь-якою обмеженою цивілізацією утворює нескінченний діалектичний процес по одному й тому самому детермінованому шляху.
+- **2016 (`evernotes/Мысли.enex`, `#351` жовт. 2016, відповідь Eliza Wajch; `#451` жовт. 2016):**
+  - Метричний простір не є фундаментальним: первинними виступають топологічні відношення величин у довільному процесі, тоді як модель «точки» є абстрактною формальною категорією (`#351`).
+  - Повсякденна надійність базової арифметики (`2+2=4`) випливає з жорсткої вкоріненості математики у топологічній структурі реальності (`#451`).
 
 ---
 
@@ -33,7 +36,7 @@
 
 ## 4. Зв'язки з іншими треками, `TeX_v3` та джерелами
 
-- **Суміжні треки:** [01_identity_09_eq_1_and_cycle_metric_collapse.md](01_identity_09_eq_1_and_cycle_metric_collapse.md), [04_preconditions_invariant_fractal_dimension.md](04_preconditions_invariant_fractal_dimension.md), [05_axiom_of_choice_continuum_and_renormalization.md](05_axiom_of_choice_continuum_and_renormalization.md), [11_lcs_stiff_system_confinement_and_chirality.md](11_lcs_stiff_system_confinement_and_chirality.md)
+- **Суміжні треки:** [01_identity_09_eq_1_and_cycle_metric_collapse.md](01_identity_09_eq_1_and_cycle_metric_collapse.md), [04_preconditions_invariant_fractal_dimension.md](04_preconditions_invariant_fractal_dimension.md), [05_axiom_of_choice_continuum_and_renormalization.md](05_axiom_of_choice_continuum_and_renormalization.md), [11_lcs_stiff_system_confinement_and_chirality.md](11_lcs_stiff_system_confinement_and_chirality.md), [25_padic_dynamics_causal_mappings_and_algebraic_fields.md](25_padic_dynamics_causal_mappings_and_algebraic_fields.md), [30_attractions_as_consequence_of_cyclic_orbits_and_forces.md](30_attractions_as_consequence_of_cyclic_orbits_and_forces.md)
 - **Опорні документи:** `docs/07_AUDIT_RETROSPECTIVE_2013_2020.md` (Шар I, вузли 3 і 5), `TeX/on_various_biases.tex` (критика поняття точки)
 
 ---
@@ -41,3 +44,4 @@
 ## 5. Журнал дискусій та напрацювань
 
 - **2026-12-02:** Ініціалізація зерна на основі аудиту архіву 2015–2017 рр.
+- **2026-12-19:** Підсилення з архіву Evernote (`evernotes/Мысли.enex`): `#351` (нефундаментальність метрики й точки, Eliza Wajch), `#451` (топологічна природа `2+2=4`); додано посилання на треки `25`, `30`.
