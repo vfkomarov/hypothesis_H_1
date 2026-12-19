@@ -1,0 +1,974 @@
+{
+  "meta": {
+    "version": "2.0-draft",
+    "date": "2026-12-19",
+    "author": "V. Komarov ⊕ LLM",
+    "title": {
+      "ua": "Гіпотеза {H_1}: Асоціативна мапа (v2)",
+      "en": "Hypothesis {H_1}: Mind Map (v2)"
+    },
+    "subtitle": {
+      "ua": "Дійсний холізм · De philosophia ab initio (TeX_v4) · Треки 01–30",
+      "en": "Actual Holism · De philosophia ab initio (TeX_v4) · Tracks 01–30"
+    },
+    "footer": {
+      "ua": "Ітерація v2.0-draft (спадкоємниця Mind Map v1, 2015) · Єдине джерело: mindmap/v2/mindmap_v2.json",
+      "en": "Iteration v2.0-draft (successor to Mind Map v1, 2015) · Single source: mindmap/v2/mindmap_v2.json"
+    }
+  },
+  "canvas": {
+    "width": 1800,
+    "height": 2160,
+    "background": "#fdfdfb"
+  },
+  "layers": {
+    "seed": {
+      "fill": "#fff4b8",
+      "stroke": "#c28e0e",
+      "text": "#2c2204",
+      "name": {
+        "ua": "Ядро — Інваріантне зерно (I₁–I₄)",
+        "en": "Seed — Invariant Core (I₁–I₄)"
+      }
+    },
+    "layer1": {
+      "fill": "#d7f3dc",
+      "stroke": "#2f7a44",
+      "text": "#12321b",
+      "name": {
+        "ua": "Шар I — Онтологія й математика",
+        "en": "Layer I — Ontology & Math"
+      }
+    },
+    "layer2": {
+      "fill": "#d6eaf8",
+      "stroke": "#2b6cb0",
+      "text": "#102a43",
+      "name": {
+        "ua": "Шар II — Динаміка й фізика",
+        "en": "Layer II — Dynamics & Physics"
+      }
+    },
+    "layer3": {
+      "fill": "#fae2d2",
+      "stroke": "#b85d27",
+      "text": "#3f1c08",
+      "name": {
+        "ua": "Шар III — Епістемологія",
+        "en": "Layer III — Epistemology"
+      }
+    },
+    "layer4": {
+      "fill": "#eadcf8",
+      "stroke": "#6b46a8",
+      "text": "#24133d",
+      "name": {
+        "ua": "Шар IV — Еволюція, розум і ШІ",
+        "en": "Layer IV — Evolution, Mind & AI"
+      }
+    },
+    "bridge": {
+      "fill": "#d4f1ec",
+      "stroke": "#1d7a72",
+      "text": "#0b3330",
+      "name": {
+        "ua": "Наскрізні — Орбіти й Інтерфейс",
+        "en": "Bridge — Orbits & Interface"
+      }
+    },
+    "dark": {
+      "fill": "#1f242d",
+      "stroke": "#0f1217",
+      "text": "#f8fafc",
+      "name": {
+        "ua": "Межа горизонту",
+        "en": "Horizon Limit"
+      }
+    }
+  },
+  "ribbons": [
+    {
+      "path_d": "M 135 460 C 55 880, 120 1380, 420 1560 C 710 1730, 1080 1830, 1360 1755 C 1610 1690, 1730 1590, 1700 1180 C 1685 950, 1665 770, 1648 615",
+      "width": 52,
+      "color": "#9aa3ae",
+      "opacity": 0.22,
+      "arrow_head": "1648,595 1618,645 1678,645"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pointless",
+      "x": 140,
+      "y": 185,
+      "r": 62,
+      "layer": "layer1",
+      "year": 2016,
+      "label": { "ua": "Безточкові\nлокалі й топоси", "en": "Pointless\nLocales & Topoi" },
+      "sub": { "ua": "terminal manifold", "en": "terminal manifold" },
+      "tracks": ["06", "25"],
+      "desc": {
+        "ua": "Відмова від нульмірної точки як фундаментального об'єкта; первинність топологічної зв'язності та алгебраїчного моноліту.",
+        "en": "Replacing zero-dimensional points with topological connectivity, locales, topoi, and the algebraic monolith."
+      }
+    },
+    {
+      "id": "inf_inv",
+      "x": 320,
+      "y": 175,
+      "r": 58,
+      "layer": "layer1",
+      "year": 2014,
+      "label": { "ua": "0 ↔ 1 ↔ ∞\n0.(9) ≠ 1", "en": "0 ↔ 1 ↔ ∞\n0.(9) ≠ 1" },
+      "tracks": ["01"],
+      "desc": {
+        "ua": "Розрізнення процесу (потенціальна нескінченність) і стану (актуальна); колапс спряженої метрики циклів при ототожненні 0.(9)=1.",
+        "en": "Distinction between process (potential infinity) and state (actual infinity); cycle-metric collapse in 0.(9)=1."
+      }
+    },
+    {
+      "id": "ac_ch",
+      "x": 505,
+      "y": 175,
+      "r": 58,
+      "layer": "layer1",
+      "year": 2017,
+      "label": { "ua": "AC ↔ Ізольована\nсистема · CH", "en": "AC ↔ Isolated\nSystem · CH" },
+      "tracks": ["05"],
+      "desc": {
+        "ua": "Еквівалентність Аксіоми вибору проблемі ізольованої системи; критика форсингу Коена та неперенормовність самореференції.",
+        "en": "Isomorphism between Axiom of Choice and isolated systems; critique of Cohen forcing and non-renormalizable self-reference."
+      }
+    },
+    {
+      "id": "scale_inv",
+      "x": 730,
+      "y": 220,
+      "r": 92,
+      "z": 0,
+      "layer": "layer1",
+      "year": 2014,
+      "label_offset": [0, 56],
+      "label": { "ua": "Масштабна\nінваріантність", "en": "Scale\nInvariance" },
+      "tracks": ["04", "11"],
+      "desc": {
+        "ua": "Фундаментальна симетрія законів організації на всьому діапазоні масштабів, що обмежує можливі розмірності простору-часу.",
+        "en": "Fundamental scale symmetry constraining effective spacetime dimensionality and critical exponents."
+      }
+    },
+    {
+      "id": "self_sim",
+      "x": 730,
+      "y": 190,
+      "r": 48,
+      "z": 1,
+      "parent": "scale_inv",
+      "layer": "layer1",
+      "year": 2014,
+      "label": { "ua": "Самоподіб-\nність", "en": "Self-\nsimilarity" },
+      "desc": {
+        "ua": "Автомодельне повторення структури взаємодій у вкладених масштабах системи.",
+        "en": "Self-similar recurrence of interaction structure across nested system scales."
+      }
+    },
+    {
+      "id": "anti_plato",
+      "x": 295,
+      "y": 335,
+      "r": 58,
+      "layer": "layer1",
+      "year": 2017,
+      "label": { "ua": "Анти-платонізм\nПоле ℂ · p-адика", "en": "Anti-Platonism\nField ℂ · p-adics" },
+      "tracks": ["06", "25"],
+      "desc": {
+        "ua": "Зняття «ілюзії Платона»: математика як інваріантна топологія реальності, алгебраїчна нерозкладність поля ℂ та 1-ліпшицева динаміка автоматів.",
+        "en": "Dissolving Plato's illusion: mathematics as physical invariants, irreducibility of field C, and p-adic automaton dynamics."
+      }
+    },
+    {
+      "id": "no_evol",
+      "x": 495,
+      "y": 325,
+      "r": 55,
+      "layer": "layer1",
+      "year": 2018,
+      "label": { "ua": "NO EVOLUTION\n= NO CREATION", "en": "NO EVOLUTION\n= NO CREATION" },
+      "tracks": ["07"],
+      "desc": {
+        "ua": "Відмова від статичних позачасових сутностей; мем і інформація як цілісні фізичні дисипативні системи.",
+        "en": "Rejection of static timeless entities; memes and information as holistic dissipative physical systems."
+      }
+    },
+    {
+      "id": "matrix_sing",
+      "x": 135,
+      "y": 455,
+      "r": 66,
+      "layer": "seed",
+      "year": 2015,
+      "stroke_width": 2.6,
+      "label": { "ua": "Матриця\nсингулярностей", "en": "Matrix of\nSingularities" },
+      "sub": { "ua": "Зерно I₁–I₄", "en": "Seed I₁–I₄" },
+      "tracks": ["03", "04"],
+      "desc": {
+        "ua": "Прото-ядро інваріантного зерна (I₁–I₄): зв'язність, відсутність абсолютної ізоляції, самоподібне розгалуження.",
+        "en": "Core invariant seed (I₁–I₄): connectivity, no absolute isolation, and scale-invariant branching."
+      }
+    },
+    {
+      "id": "copernic",
+      "x": 1145,
+      "y": 175,
+      "r": 52,
+      "layer": "layer2",
+      "year": 2013,
+      "label": { "ua": "Принцип\nКоперника", "en": "Copernican\nPrinciple" },
+      "tracks": ["12"],
+      "desc": {
+        "ua": "Відсутність привілейованого центру — принцип посередності для спостерігача й локального масштабу.",
+        "en": "Absence of a privileged center — mediocrity principle for observers and local scales."
+      }
+    },
+    {
+      "id": "mach_rel",
+      "x": 1330,
+      "y": 175,
+      "r": 56,
+      "layer": "layer2",
+      "year": 2017,
+      "label": { "ua": "Принцип Маха\nСТВ/ЗТВ · drag", "en": "Mach's Principle\nSR/GR · drag" },
+      "tracks": ["02", "12"],
+      "desc": {
+        "ua": "Інерціальна СВ як підмножина когерентних структур; уповільнення часу як системний ефект опору (drag) при відхиленні від рівноваги потоку.",
+        "en": "Inertial frames as coherent subsets; relativistic time dilation linked to systemic drag off phase-flow equilibrium."
+      }
+    },
+    {
+      "id": "hypergeom",
+      "x": 1535,
+      "y": 205,
+      "r": 60,
+      "layer": "layer2",
+      "year": 2016,
+      "label": { "ua": "Гіпергеометрія\nd_s=4/3 · D=4", "en": "Hypergeometry\nd_s=4/3 · D=4" },
+      "tracks": ["04", "11", "12"],
+      "desc": {
+        "ua": "Прекондиції 3+1-вимірності: Янг–Міллс (D=4), анзац Александера–Орбаха (d_s=4/3), дерева Кейлі (d_c=6), конфайнмент.",
+        "en": "Preconditions of 3+1D: Yang–Mills (D=4), Alexander–Orbach (d_s=4/3), Cayley trees (d_c=6), and hypergeometric confinement."
+      }
+    },
+    {
+      "id": "poynting_lcs",
+      "x": 1665,
+      "y": 365,
+      "r": 62,
+      "layer": "layer2",
+      "year": 2019,
+      "label": { "ua": "LCS · Пойнтінг\nривок (jerk)", "en": "LCS · Poynting\njerk" },
+      "tracks": ["11", "27"],
+      "desc": {
+        "ua": "Лагранжеві когерентні структури без ефіру; статична циркуляція ∇·S=0 за теоремою Нетер та роль 3-ї похідної (jerk).",
+        "en": "Lagrangian coherent structures without aether; static Poynting circulation ∇·S=0 and higher-derivative jerk dynamics."
+      }
+    },
+    {
+      "id": "multiverse",
+      "x": 1315,
+      "y": 425,
+      "r": 104,
+      "z": 0,
+      "layer": "layer2",
+      "year": 2013,
+      "label_offset": [0, 68],
+      "label": { "ua": "МУЛЬТИВСЕСВІТ", "en": "MULTIVERSE" },
+      "tracks": ["04", "12", "29"],
+      "desc": {
+        "ua": "Відкрита масштабно-інваріантна ієрархія вкладених всесвітів, що знімає парадокси замкненої космології.",
+        "en": "Open scale-invariant hierarchy of nested universes dissolving closed-cosmology paradoxes."
+      }
+    },
+    {
+      "id": "conv_4d3d",
+      "x": 1315,
+      "y": 405,
+      "r": 56,
+      "z": 1,
+      "parent": "multiverse",
+      "layer": "layer2",
+      "year": 2013,
+      "label": { "ua": "Згортка\n4D / 3D", "en": "Spacetime\n4D / 3D" },
+      "desc": {
+        "ua": "Топологічна інверсія простору-часу (колапс ↔ інфляція), потік Річчі та персистентні числа Бетті.",
+        "en": "Topological spacetime convolution (collapse ↔ inflation), Ricci flow, and persistent Betti numbers."
+      }
+    },
+    {
+      "id": "black_hole",
+      "x": 1640,
+      "y": 545,
+      "r": 50,
+      "layer": "dark",
+      "year": 2013,
+      "label": { "ua": "Чорна діра", "en": "Black Hole" },
+      "tracks": ["03", "29"],
+      "desc": {
+        "ua": "Двосторонній фронт когерентної еволюції скінченної протяжності; обертання ЧД та топологічна «діра» космічної павутини.",
+        "en": "Two-sided coherent-evolution front of finite extent; BH rotation limit and topological hole in the cosmic web."
+      }
+    },
+    {
+      "id": "open_sys",
+      "x": 1480,
+      "y": 640,
+      "r": 56,
+      "layer": "layer2",
+      "year": 2013,
+      "label": { "ua": "Відкрита\nсистема", "en": "Open\nSystem" },
+      "sub": { "ua": "білий шум на вході", "en": "white-noise input" },
+      "tracks": ["13", "14"],
+      "desc": {
+        "ua": "Будь-яка реальна підсистема відкрита: межа невідомого зовнішнього середовища виглядає як білий шум / джерело ентропії.",
+        "en": "Every real subsystem is open: the unknown external environment presents itself as white noise / entropy inflow."
+      }
+    },
+    {
+      "id": "cfl_nyquist",
+      "x": 515,
+      "y": 490,
+      "r": 64,
+      "layer": "layer2",
+      "year": 2015,
+      "label": { "ua": "Умова КФЛ +\nНайквіст–Шеннон", "en": "CFL Condition +\nNyquist–Shannon" },
+      "tracks": ["03", "10"],
+      "desc": {
+        "ua": "Границі стійкості обміну й стробоскопічного зчитування на 1-й циклічній орбіті, що формують c і дискретність.",
+        "en": "Stability and sampling limits on the 1st cyclic orbit shaping the limiting speed c and discreteness."
+      }
+    },
+    {
+      "id": "uncertainty",
+      "x": 745,
+      "y": 460,
+      "r": 64,
+      "layer": "layer2",
+      "year": 2017,
+      "label": { "ua": "Принцип\nневизначеності", "en": "Uncertainty\nPrinciple" },
+      "sub": { "ua": "«вивернутий»", "en": "inverted form" },
+      "tracks": ["10"],
+      "desc": {
+        "ua": "Асиметрія мікро- та макро-невизначеності; операційна межа Гайзенберга (множник π) та ентропія як зв'язок із цілим.",
+        "en": "Micro- vs macro-uncertainty; operational Heisenberg limit (factor π) and entropy encoding whole-system coupling."
+      }
+    },
+    {
+      "id": "time_causal",
+      "x": 985,
+      "y": 525,
+      "r": 92,
+      "z": 0,
+      "layer": "seed",
+      "year": 2013,
+      "label_offset": [0, 56],
+      "label": { "ua": "Причинно-\nнаслідковість", "en": "Causal\nRelations" },
+      "tracks": ["02", "03", "25"],
+      "desc": {
+        "ua": "Незворотні каузальні відображення (f: Z₂→Z₂) та безрозмірна міра подібності потоків.",
+        "en": "Irreversible causal mappings (f: Z₂→Z₂) and dimensionless similarity measures between flows."
+      }
+    },
+    {
+      "id": "time_front",
+      "x": 985,
+      "y": 500,
+      "r": 50,
+      "z": 1,
+      "parent": "time_causal",
+      "layer": "seed",
+      "year": 2014,
+      "label": { "ua": "Час = фронт\nсингулярності", "en": "Time =\nSingul. Front" },
+      "desc": {
+        "ua": "Локальний темп когерентної еволюції на двосторонньому фронті сингулярності.",
+        "en": "Local rate of coherent evolution along the two-sided singularity front."
+      }
+    },
+    {
+      "id": "pink_noise",
+      "x": 190,
+      "y": 765,
+      "r": 52,
+      "layer": "layer2",
+      "year": 2014,
+      "label": { "ua": "Рожевий шум\n1/f", "en": "Pink Noise\n1/f" },
+      "tracks": ["13", "26"],
+      "desc": {
+        "ua": "Універсальна спектральна пам'ять СОК — від фотосинтезу й мозку до незворотності класичної музики.",
+        "en": "Universal SOC spectral memory — from photosynthesis and brain activity to irreversibility of classical music."
+      }
+    },
+    {
+      "id": "chaos_group",
+      "x": 475,
+      "y": 825,
+      "r": 168,
+      "z": 0,
+      "layer": "layer1",
+      "year": 2013,
+      "label_offset": [0, 128],
+      "label": { "ua": "ТЕОРІЯ ХАОСУ", "en": "CHAOS THEORY" },
+      "desc": {
+        "ua": "Динамічний кластер критичності, турбулентності, резонансів та дисипативної пам'яті.",
+        "en": "Dynamical cluster of criticality, turbulence, cascade resonance, and dissipative memory."
+      }
+    },
+    {
+      "id": "soc",
+      "x": 525,
+      "y": 755,
+      "r": 64,
+      "z": 1,
+      "parent": "chaos_group",
+      "layer": "layer1",
+      "year": 2015,
+      "label": { "ua": "Самоорганізо-\nвана критичність", "en": "Self-Organized\nCriticality" },
+      "tracks": ["04", "13"],
+      "desc": {
+        "ua": "Двонаправлена СОК на межі критичності — атрактор складності, універсальності та «головки Тьюрінга».",
+        "en": "Bidirectional SOC at the critical edge — attractor of complexity, universality, and Turing-head dynamics."
+      }
+    },
+    {
+      "id": "turb_scr",
+      "x": 380,
+      "y": 835,
+      "r": 54,
+      "z": 1,
+      "parent": "chaos_group",
+      "layer": "layer1",
+      "year": 2014,
+      "label": { "ua": "Турбулентність\nі СКР", "en": "Turbulence\n& SCR" },
+      "tracks": ["13", "26"],
+      "desc": {
+        "ua": "Стохастичний каскадний резонанс як механізм синхронізації, вібронної когерентності та тунельного переходу парадигм.",
+        "en": "Stochastic cascade resonance driving synchronization, vibronic coherence, and paradigm tunneling."
+      }
+    },
+    {
+      "id": "lyapunov",
+      "x": 540,
+      "y": 880,
+      "r": 50,
+      "z": 1,
+      "parent": "chaos_group",
+      "layer": "layer1",
+      "year": 2016,
+      "label": { "ua": "Експоненти\nЛяпунова", "en": "Lyapunov\nExponents" },
+      "tracks": ["08"],
+      "desc": {
+        "ua": "Інваріанти фазового потоку як механізм дисипативної пам'яті; декогеренція та топологічна ентропія.",
+        "en": "Phase-flow invariants as dissipative memory; decoherence and topological entropy."
+      }
+    },
+    {
+      "id": "cyclic_orbits",
+      "x": 845,
+      "y": 845,
+      "r": 66,
+      "layer": "bridge",
+      "year": 2016,
+      "stroke_width": 2.6,
+      "label": { "ua": "Циклічні\nорбіти", "en": "Cyclic\nOrbits" },
+      "sub": { "ua": "первинні автомати", "en": "primary automata" },
+      "tracks": ["10", "30"],
+      "desc": {
+        "ua": "Первинна динамічна основа: кожна циклічна орбіта — бістабільний автомат, фокус «точки» й джерело метрики та атракцій («сил»).",
+        "en": "Primary dynamical basis: each cyclic orbit is a bistable automaton, the focus of a 'point', and the origin of metric and attractions ('forces')."
+      }
+    },
+    {
+      "id": "fermi_paradox",
+      "x": 1010,
+      "y": 705,
+      "r": 48,
+      "layer": "layer3",
+      "year": 2015,
+      "badge": "forbidden",
+      "label": { "ua": "Парадокс\nФермі", "en": "Fermi\nParadox" },
+      "tracks": ["12"],
+      "desc": {
+        "ua": "Знімається в тесті COHERENT EVOLUTION відкритої космології та скінченному горизонті когерентності.",
+        "en": "Dissolved by the COHERENT EVOLUTION test of open cosmology and finite coherence horizons."
+      }
+    },
+    {
+      "id": "gct_group",
+      "x": 1255,
+      "y": 840,
+      "r": 112,
+      "z": 0,
+      "layer": "layer2",
+      "year": 2013,
+      "stroke_width": 2.6,
+      "label_offset": [0, 74],
+      "label": { "ua": "ЗАГАЛЬНА\nТЕОРІЯ ХАОСУ", "en": "GENERAL CHAOS\nTHEORY" },
+      "tracks": ["02", "08"],
+      "desc": {
+        "ua": "Робочий вимір гіпотези {H_1}: універсальна еволюція нелінійних динамічних систем із когерентною пам'яттю.",
+        "en": "Working dimension of {H_1}: universal evolution of nonlinear dynamical systems with coherent memory."
+      }
+    },
+    {
+      "id": "evolving_nds",
+      "x": 1255,
+      "y": 812,
+      "r": 62,
+      "z": 1,
+      "parent": "gct_group",
+      "layer": "layer2",
+      "year": 2013,
+      "label": { "ua": "Нелінійні\nдинамічні\nсистеми", "en": "Evolving\nNonlinear\nDyn. Systems" },
+      "desc": {
+        "ua": "Еволюціонуючі нерівноважні структури, далекі від статичної рівноваги.",
+        "en": "Evolving non-equilibrium structures far from static equilibrium."
+      }
+    },
+    {
+      "id": "h0_spont",
+      "x": 1510,
+      "y": 845,
+      "r": 64,
+      "layer": "layer3",
+      "year": 2016,
+      "label": { "ua": "H₀: Спонтанність\nFAITH = ENTROPY", "en": "H₀: Spontaneity\nFAITH = ENTROPY" },
+      "sub": { "ua": "terminal cap axiom", "en": "terminal cap axiom" },
+      "tracks": ["14", "15"],
+      "desc": {
+        "ua": "Нульова гіпотеза спонтанності та аксіома-заглушка (null-address), на яку замкнена модель списує невраховану ентропію.",
+        "en": "Null hypothesis of spontaneity and terminal cap axiom (null-address) absorbing unaccounted external entropy."
+      }
+    },
+    {
+      "id": "boltzmann_brain",
+      "x": 1630,
+      "y": 1030,
+      "r": 50,
+      "layer": "layer3",
+      "year": 2015,
+      "badge": "forbidden",
+      "label": { "ua": "Мозок\nБольцмана", "en": "Boltzmann\nBrain" },
+      "tracks": ["12"],
+      "desc": {
+        "ua": "Артефакт спонтанної замкненої статистики; спростовується когерентною еволюцією в {H_1}.",
+        "en": "Artifact of spontaneous closed statistics; refuted by coherent evolution in {H_1}."
+      }
+    },
+    {
+      "id": "interface_node",
+      "x": 890,
+      "y": 1065,
+      "r": 70,
+      "layer": "bridge",
+      "year": 2026,
+      "stroke_width": 2.8,
+      "label": { "ua": "ІНТЕРФЕЙС\nІнформація · Обмін", "en": "INTERFACE\nInfo · Exchange" },
+      "sub": { "ua": "E_info ↔ E_energy", "en": "E_info ↔ E_energy" },
+      "tracks": ["09", "22"],
+      "desc": {
+        "ua": "Тріада TeX_v4: аутопоетичний режим межового спряження систем із редукцією розмірності та збереженням топологічних інваріантів.",
+        "en": "TeX_v4 triad: autopoietic boundary coupling with dimensionality reduction preserving topological invariants."
+      }
+    },
+    {
+      "id": "self_ref_godel",
+      "x": 1185,
+      "y": 1110,
+      "r": 64,
+      "layer": "layer3",
+      "year": 2016,
+      "label": { "ua": "Самореференція\nГедель ↔ Льоб", "en": "Self-Reference\nGödel ↔ Löb" },
+      "tracks": ["14", "28"],
+      "desc": {
+        "ua": "Парна дуальність Геделя й Льоба; семантика як фізичний носій за межами формалізму; межі ймовірнісної/нечіткої логіки.",
+        "en": "Gödel–Löb duality; semantics as physical substrate beyond formalism; limits of probabilistic and fuzzy logic."
+      }
+    },
+    {
+      "id": "demarcation",
+      "x": 1405,
+      "y": 1135,
+      "r": 60,
+      "layer": "layer3",
+      "year": 2019,
+      "label": { "ua": "Демаркація\n1 / 2 порядку", "en": "Demarcation\n1st / 2nd Order" },
+      "tracks": ["16", "24"],
+      "desc": {
+        "ua": "Зняття онтологічного бар'єру між дисциплінами; індиферентність як критерій науковості; інституційна ентропія науки.",
+        "en": "Removing ontological barriers between disciplines; indifference as scientific criterion; institutional entropy."
+      }
+    },
+    {
+      "id": "rings_bias",
+      "x": 1290,
+      "y": 1310,
+      "r": 62,
+      "layer": "layer3",
+      "year": 2017,
+      "label": { "ua": "Кільця упереджень\nАгностицизм", "en": "Rings of Bias\nAgnosticism" },
+      "tracks": ["15", "24"],
+      "desc": {
+        "ua": "Заміна «твердого ядра» Лакатоса на когнітивний bias: топологічний атлас переходу H₀ → H₁ та критичне vs субкритичне мислення.",
+        "en": "Replacing Lakatos' hard core with cognitive bias: topological atlas for H₀ → H₁ and critical vs subcritical thought."
+      }
+    },
+    {
+      "id": "hermeneutics",
+      "x": 1530,
+      "y": 1305,
+      "r": 64,
+      "layer": "layer3",
+      "year": 2018,
+      "label": { "ua": "Полані · Бетті\nГадамер", "en": "Polanyi · Betti\nGadamer" },
+      "sub": { "ua": "статистика мовчання", "en": "stats of silence" },
+      "tracks": ["16", "17", "28"],
+      "desc": {
+        "ua": "Герменевтична тріада, неінваріантність спостерігача (receiver-dependent), локально-топологічна об'єктивність і статистика мовчання.",
+        "en": "Hermeneutic triad, receiver-dependent observation, locally topological objectivity, and statistics of silence."
+      }
+    },
+    {
+      "id": "mind_fractal",
+      "x": 880,
+      "y": 1320,
+      "r": 60,
+      "layer": "seed",
+      "year": 2015,
+      "stroke_width": 2.6,
+      "label": { "ua": "РОЗУМ —\nЦЕ ФРАКТАЛ", "en": "MIND IS\nA FRACTAL" },
+      "tracks": ["18", "21"],
+      "desc": {
+        "ua": "Інтелект і свідомість як закономірне масштабно-інваріантне продовження самоорганізації (прогулянка Задзеркаллям).",
+        "en": "Intelligence and consciousness as scale-invariant continuations of self-organization."
+      }
+    },
+    {
+      "id": "ndi",
+      "x": 1680,
+      "y": 1480,
+      "r": 56,
+      "layer": "layer4",
+      "year": 2015,
+      "label": { "ua": "Нелінійна\nдинамічна\nінверсія", "en": "Nonlinear\nDynamic\nInversion" },
+      "tracks": ["18", "21"],
+      "desc": {
+        "ua": "Керований перехід на новий рівень організації та зворотне згортання підсистеми всередину себе.",
+        "en": "Controlled transition to a higher organizational level and inward topological inversion."
+      }
+    },
+    {
+      "id": "ac_5",
+      "x": 460,
+      "y": 1555,
+      "r": 205,
+      "z": 0,
+      "layer": "seed",
+      "year": 2013,
+      "stroke_width": 2.8,
+      "label_offset": [0, 156],
+      "label": { "ua": "АБСТРАКТНИЙ\nОБЧИСЛЮВАЧ", "en": "ABSTRACT\nCALCULATOR" },
+      "tracks": ["21"],
+      "desc": {
+        "ua": "Ієрархія носіїв обчислень і екстрасоматичних доповнень (укл. із ШІ та цивілізаційною надструктурою).",
+        "en": "Hierarchy of computational substrates and extrasomatic extensions (including AI and cultural superstructure)."
+      }
+    },
+    {
+      "id": "ac_4",
+      "x": 420,
+      "y": 1515,
+      "r": 162,
+      "z": 1,
+      "parent": "ac_5",
+      "layer": "layer4",
+      "year": 2014,
+      "label_offset": [-38, 124],
+      "label": { "ua": "Нейрофізика · Естетика", "en": "Neurophysics · Aesthetics" },
+      "tracks": ["19", "26"],
+      "desc": {
+        "ua": "Віконна функція мозку, дофамін P=0.5, хіральність, двофазний тригер afflatus та альфа-ритм при D ∈ [1.3, 1.5].",
+        "en": "Brain window function, P=0.5 dopamine, chirality, afflatus trigger, and alpha rhythm at D ∈ [1.3, 1.5]."
+      }
+    },
+    {
+      "id": "ac_3",
+      "x": 385,
+      "y": 1480,
+      "r": 122,
+      "z": 2,
+      "parent": "ac_4",
+      "layer": "layer4",
+      "year": 2013,
+      "label_offset": [-24, 92],
+      "label": { "ua": "Біологія · Мем", "en": "Biology · Meme" },
+      "tracks": ["07", "21"],
+      "desc": {
+        "ua": "Філогенетичні дерева, еволюційна пам'ять і мем як цілісна фізична система.",
+        "en": "Phylogenetic trees, evolutionary memory, and the meme as a physical system."
+      }
+    },
+    {
+      "id": "ac_2",
+      "x": 355,
+      "y": 1450,
+      "r": 84,
+      "z": 3,
+      "parent": "ac_3",
+      "layer": "layer2",
+      "year": 2013,
+      "label_offset": [-6, 62],
+      "label": { "ua": "Ядерна /\nхімічна", "en": "Nuclear /\nChemical" },
+      "desc": {
+        "ua": "Упаковочні характеристики, дефект маси та біфуркації реакцій.",
+        "en": "Packing characteristics, mass defect, and reaction bifurcations."
+      }
+    },
+    {
+      "id": "ac_1",
+      "x": 330,
+      "y": 1425,
+      "r": 48,
+      "z": 4,
+      "parent": "ac_2",
+      "layer": "layer2",
+      "year": 2013,
+      "label": { "ua": "Квантові\nвзаємодії", "en": "Quantum\nInteractions" },
+      "desc": {
+        "ua": "Нижній спостережуваний рівень ієрархії обчислювачів і каскаду комунікації.",
+        "en": "Lowest observable tier of the calculator hierarchy and communication cascade."
+      }
+    },
+    {
+      "id": "toe_limit",
+      "x": 160,
+      "y": 1885,
+      "r": 78,
+      "layer": "layer2",
+      "year": 2015,
+      "dashed": true,
+      "badge": "question",
+      "label": { "ua": "ТЕОРІЯ ВСЬОГО?\n(безаксіомна\nповна теорія)", "en": "THEORY OF\nEVERYTHING?\n(axiom-free)" },
+      "tracks": ["14", "28"],
+      "desc": {
+        "ua": "Відкрита напруга: чи можлива замкнена безаксіомна формалізація всередині відкритого універсуму (Гедель–Льоб).",
+        "en": "Open tension: is a closed axiom-free formalization possible inside an open universe (Gödel–Löb)?"
+      }
+    },
+    {
+      "id": "free_will",
+      "x": 815,
+      "y": 1565,
+      "r": 60,
+      "layer": "layer4",
+      "year": 2020,
+      "label": { "ua": "Свобода волі\nмежа дихотомії", "en": "Free Will\ndichotomy edge" },
+      "sub": { "ua": "баланс ≠ свобода", "en": "balance ≠ freedom" },
+      "tracks": ["23"],
+      "desc": {
+        "ua": "Свобода волі як межовий ефект виділення відкритої підсистеми; рівновага та Lustprinzip Фрейда замість максимізації «свободи».",
+        "en": "Free will as boundary artifact of dichotomy; balance and Freud's Lustprinzip over Constructal 'freedom'."
+      }
+    },
+    {
+      "id": "consciousness",
+      "x": 985,
+      "y": 1565,
+      "r": 60,
+      "layer": "layer4",
+      "year": 2018,
+      "label": { "ua": "Свідомість\nlocus of ego", "en": "Consciousness\nlocus of ego" },
+      "sub": { "ua": "«ще одне чуття»", "en": "another sense" },
+      "tracks": ["18"],
+      "desc": {
+        "ua": "Дистинкція self-awareness vs consciousness; масштаб локусу его та свідомість як кібернетичне «ще одне чуття».",
+        "en": "Self-awareness vs consciousness; shifting locus of ego and consciousness as a cybernetic sense."
+      }
+    },
+    {
+      "id": "bio_to_phys",
+      "x": 895,
+      "y": 1770,
+      "r": 62,
+      "layer": "layer4",
+      "year": 2018,
+      "label": { "ua": "bio → phys\nШІ · Сингулярність", "en": "bio → phys\nAI · Singularity" },
+      "tracks": ["21"],
+      "desc": {
+        "ua": "Інверсія вектора об'єднання наук (road from biology to physics); обмеження замкнених нейромереж і двоїстість Сингулярності.",
+        "en": "Inversion of unification vector (road from biology to physics); limits of closed neural nets and dual Singularity."
+      }
+    },
+    {
+      "id": "holistic_sys",
+      "x": 1355,
+      "y": 1755,
+      "r": 196,
+      "z": 0,
+      "layer": "seed",
+      "year": 2015,
+      "stroke_width": 2.8,
+      "label_offset": [0, 156],
+      "label": { "ua": "ХОЛІСТИЧНА СИСТЕМА", "en": "HOLISTIC SYSTEM" },
+      "tracks": ["07", "30"],
+      "desc": {
+        "ua": "Єдина зв'язна реальність (matterspacetime ≡ Holism), у якій сили є похідними від відношень між орбітами.",
+        "en": "Unified connected reality (matterspacetime ≡ Holism) where forces emerge from relations between orbits."
+      }
+    },
+    {
+      "id": "attractions_ring",
+      "x": 1355,
+      "y": 1725,
+      "r": 146,
+      "z": 1,
+      "parent": "holistic_sys",
+      "layer": "bridge",
+      "year": 2026,
+      "label_offset": [0, 110],
+      "label": { "ua": "Атракції ← циклічні орбіти", "en": "Attractions ← cyclic orbits" },
+      "tracks": ["30"],
+      "desc": {
+        "ua": "Радикальна інверсія треку 30: атракції («сили») на всіх рівнях — наслідок циклічних орбіт в автомодельному процесі.",
+        "en": "Track 30 radical inversion: attractions ('forces') at all scales are consequences of cyclic orbits in an automodel process."
+      }
+    },
+    {
+      "id": "grav_em",
+      "x": 1275,
+      "y": 1675,
+      "r": 56,
+      "z": 2,
+      "parent": "attractions_ring",
+      "layer": "layer2",
+      "year": 2014,
+      "label": { "ua": "Гравітація · ЕМ\nСильна · Слабка", "en": "Gravity · EM\nStrong · Weak" },
+      "tracks": ["11", "27", "30"],
+      "desc": {
+        "ua": "Фізичні взаємодії як нескомпенсованість відкритих орбіт, конфайнмент та замкнена циркуляція потоків.",
+        "en": "Physical interactions as uncompensated open-orbit residuals, confinement, and closed flux circulation."
+      }
+    },
+    {
+      "id": "chem_bio_attr",
+      "x": 1430,
+      "y": 1675,
+      "r": 54,
+      "z": 2,
+      "parent": "attractions_ring",
+      "layer": "layer4",
+      "year": 2015,
+      "label": { "ua": "Водневі зв'язки\nЕмпатія", "en": "H-bonds\nEmpathy" },
+      "tracks": ["19", "30"],
+      "desc": {
+        "ua": "Продовження того самого принципу атракції на молекулярному та біологічно-нейронному рівнях.",
+        "en": "Continuation of the same attraction principle across molecular and neuro-biological tiers."
+      }
+    },
+    {
+      "id": "sittlichkeit",
+      "x": 1355,
+      "y": 1765,
+      "r": 46,
+      "z": 2,
+      "parent": "attractions_ring",
+      "layer": "layer4",
+      "year": 2017,
+      "label": { "ua": "Mirror Law\nSittlichkeit", "en": "Mirror Law\nSittlichkeit" },
+      "tracks": ["20", "23"],
+      "desc": {
+        "ua": "Автопоетична внутрішня етичність (синфазність/протифаза) проти консервативної формальної моралі.",
+        "en": "Autopoietic inner ethics (in-phase / anti-phase Mirror Law) contrasted with rigid formal morality."
+      }
+    },
+    {
+      "id": "le_chatelier",
+      "x": 1665,
+      "y": 1765,
+      "r": 58,
+      "layer": "layer4",
+      "year": 2015,
+      "label": { "ua": "Принцип\nЛе Шательє", "en": "Le Chatelier's\nPrinciple" },
+      "tracks": ["20", "23"],
+      "desc": {
+        "ua": "Динамічна компенсація зовнішнього збурення — загальний стабілізуючий закон автопоезису.",
+        "en": "Dynamic compensation of external perturbations — general stabilizing law of autopoiesis."
+      }
+    }
+  ],
+  "edges": [
+    { "from": "pointless", "to": "anti_plato", "weight": 1.6 },
+    { "from": "pointless", "to": "inf_inv", "weight": 1.4, "dashed": true },
+    { "from": "inf_inv", "to": "ac_ch", "weight": 1.6, "both": true },
+    { "from": "ac_ch", "to": "scale_inv", "weight": 1.8 },
+    { "from": "anti_plato", "to": "matrix_sing", "weight": 2.0 },
+    { "from": "no_evol", "to": "ac_ch", "weight": 1.4, "dashed": true },
+    { "from": "no_evol", "to": "cfl_nyquist", "weight": 1.5 },
+    { "from": "scale_inv", "to": "cfl_nyquist", "weight": 1.8 },
+    { "from": "scale_inv", "to": "uncertainty", "weight": 1.6 },
+    { "from": "scale_inv", "to": "time_causal", "weight": 1.7, "bend": -18 },
+    { "from": "scale_inv", "to": "multiverse", "weight": 1.9, "bend": -22 },
+    { "from": "matrix_sing", "to": "pink_noise", "weight": 2.4 },
+    { "from": "matrix_sing", "to": "cfl_nyquist", "weight": 1.4, "dashed": true },
+    { "from": "matrix_sing", "to": "ac_5", "weight": 2.2, "bend": 330 },
+    { "from": "copernic", "to": "mach_rel", "weight": 1.6 },
+    { "from": "copernic", "to": "multiverse", "weight": 1.6 },
+    { "from": "mach_rel", "to": "hypergeom", "weight": 1.7 },
+    { "from": "mach_rel", "to": "multiverse", "weight": 1.7 },
+    { "from": "hypergeom", "to": "poynting_lcs", "weight": 1.6 },
+    { "from": "hypergeom", "to": "multiverse", "weight": 1.8 },
+    { "from": "poynting_lcs", "to": "black_hole", "weight": 1.6 },
+    { "from": "poynting_lcs", "to": "grav_em", "weight": 1.5, "dashed": true, "bend": -500 },
+    { "from": "black_hole", "to": "multiverse", "weight": 2.2 },
+    { "from": "open_sys", "to": "multiverse", "weight": 1.7 },
+    { "from": "open_sys", "to": "h0_spont", "weight": 2.0 },
+    { "from": "cfl_nyquist", "to": "uncertainty", "weight": 1.7 },
+    { "from": "cfl_nyquist", "to": "soc", "weight": 1.8 },
+    { "from": "uncertainty", "to": "time_front", "weight": 1.6 },
+    { "from": "uncertainty", "to": "cyclic_orbits", "weight": 1.6, "bend": -22 },
+    { "from": "time_causal", "to": "soc", "weight": 1.8, "bend": 20 },
+    { "from": "time_causal", "to": "fermi_paradox", "weight": 1.5, "color": "#b42318" },
+    { "from": "time_causal", "to": "gct_group", "weight": 1.9 },
+    { "from": "time_causal", "to": "cyclic_orbits", "weight": 1.8, "both": true },
+    { "from": "pink_noise", "to": "turb_scr", "weight": 1.6 },
+    { "from": "pink_noise", "to": "ac_4", "weight": 1.7, "bend": 30 },
+    { "from": "soc", "to": "lyapunov", "weight": 1.5 },
+    { "from": "soc", "to": "cyclic_orbits", "weight": 1.8 },
+    { "from": "soc", "to": "ac_3", "weight": 2.0, "bend": 160 },
+    { "from": "lyapunov", "to": "interface_node", "weight": 1.8 },
+    { "from": "cyclic_orbits", "to": "interface_node", "weight": 2.2, "both": true },
+    { "from": "cyclic_orbits", "to": "gct_group", "weight": 1.8 },
+    { "from": "cyclic_orbits", "to": "attractions_ring", "weight": 2.6, "bend": -55, "color": "#1d7a72", "label": { "ua": "породжують", "en": "generate" } },
+    { "from": "fermi_paradox", "to": "gct_group", "weight": 1.4, "dashed": true, "color": "#b42318" },
+    { "from": "gct_group", "to": "h0_spont", "weight": 2.0, "both": true, "color": "#9a3412" },
+    { "from": "h0_spont", "to": "boltzmann_brain", "weight": 1.5, "color": "#b42318" },
+    { "from": "h0_spont", "to": "self_ref_godel", "weight": 1.7 },
+    { "from": "gct_group", "to": "mind_fractal", "weight": 2.0, "bend": -18 },
+    { "from": "interface_node", "to": "self_ref_godel", "weight": 1.9, "both": true },
+    { "from": "interface_node", "to": "mind_fractal", "weight": 2.2, "both": true },
+    { "from": "interface_node", "to": "ac_4", "weight": 1.7, "bend": -15 },
+    { "from": "self_ref_godel", "to": "demarcation", "weight": 1.7 },
+    { "from": "self_ref_godel", "to": "rings_bias", "weight": 1.7 },
+    { "from": "demarcation", "to": "hermeneutics", "weight": 1.6 },
+    { "from": "rings_bias", "to": "hermeneutics", "weight": 1.6, "both": true },
+    { "from": "rings_bias", "to": "consciousness", "weight": 1.5, "dashed": true },
+    { "from": "hermeneutics", "to": "ndi", "weight": 1.6 },
+    { "from": "ndi", "to": "le_chatelier", "weight": 1.9 },
+    { "from": "ndi", "to": "consciousness", "weight": 1.6, "bend": 30 },
+    { "from": "mind_fractal", "to": "ac_4", "weight": 1.9 },
+    { "from": "mind_fractal", "to": "free_will", "weight": 1.8 },
+    { "from": "mind_fractal", "to": "consciousness", "weight": 1.9 },
+    { "from": "ac_5", "to": "toe_limit", "weight": 1.9, "dashed": true },
+    { "from": "ac_4", "to": "bio_to_phys", "weight": 1.8, "bend": 20 },
+    { "from": "free_will", "to": "bio_to_phys", "weight": 1.5 },
+    { "from": "consciousness", "to": "bio_to_phys", "weight": 1.5 },
+    { "from": "bio_to_phys", "to": "holistic_sys", "weight": 1.8 },
+    { "from": "holistic_sys", "to": "ac_5", "weight": 2.0, "bend": -40, "both": true },
+    { "from": "le_chatelier", "to": "holistic_sys", "weight": 2.0 }
+  ]
+}

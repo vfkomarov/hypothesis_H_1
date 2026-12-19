@@ -2,7 +2,7 @@
 # raw archives, and local scratch files are never pushed to the remote.
 /*
 
-# Allow only repository metadata, conceptual docs, tracks, tracks snapshots, Edition 3 (TeX_v3), and Edition 4 (TeX_v4)
+# Allow only repository metadata, conceptual docs, tracks, tracks snapshots, mindmap, Edition 3 (TeX_v3), and Edition 4 (TeX_v4)
 !.gitignore
 !.gitattributes
 !README.md
@@ -10,6 +10,8 @@
 !docs/**
 !tracks/
 !tracks/**
+!mindmap/
+!mindmap/**
 !snapshots/
 snapshots/*
 !snapshots/README.md

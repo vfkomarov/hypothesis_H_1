@@ -16,13 +16,13 @@
 4. **Еволюційно-когнітивний шар** — аутопоезис і свобода волі, ієрархія абстрактних обчислювачів, нелінійна динамічна інверсія, розрізнення `self-awareness` та `consciousness`, екстрасоматичні доповнення й ШІ.
 5. **Відкритий горизонт (`Agenda III`)** — відокремлені формалізаційні треки, позиціонування в сучасному науковому ландшафті та операціональні критерії фальсифікації.
 
-> **English summary:** This repository hosts the conceptual documentation (`docs/`), localized problem-vector tracks (`tracks/`), the frozen bilingual (`UA` + `EN`) third edition (`TeX_v3/`), and the active working fourth edition (`TeX_v4/`) of *De philosophia ab initio*, including monographs, synchronized 15-category Core Glossaries (`v0.5` / `v0.6`), TikZ architectural diagrams, and curated bibliographies.
+> **English summary:** This repository hosts the conceptual documentation (`docs/`), localized problem-vector tracks (`tracks/`), track snapshots (`snapshots/`), the declarative bilingual 2D/3D mind map (`mindmap/`, including a 6-mode 3D Graph Lab with a `2013–2026` chronological axis), the frozen bilingual (`UA` + `EN`) third edition (`TeX_v3/`), and the active working fourth edition (`TeX_v4/`) of *De philosophia ab initio*, including monographs, synchronized 15-category Core Glossaries (`v0.5` / `v0.6`), TikZ architectural diagrams, and curated bibliographies.
 
 ---
 
 ## Структура публічної частини репозиторію
 
-У версіонування включено зафіксовану третю редакцію (`TeX_v3/`), активну четверту редакцію (`TeX_v4/`), робочу концептуальну документацію (`docs/`), робочу теку локалізованих проблем (`tracks/`) та інфраструктуру репозиторію (історичні чернетки `TeX/`, `TeX_v2/` й вихідні архіви виключені через [`.gitignore`](.gitignore)):
+У версіонування включено зафіксовану третю редакцію (`TeX_v3/`), активну четверту редакцію (`TeX_v4/`), робочу концептуальну документацію (`docs/`), робочу теку локалізованих проблем (`tracks/`), снапшоти треків (`snapshots/`), декларативну мета-теку асоціативної мапи (`mindmap/`) та інфраструктуру репозиторію (історичні чернетки `TeX/`, `TeX_v2/`, локальний `evernotes/` й вихідні архіви виключені через [`.gitignore`](.gitignore)):
 
 ```text
 .
@@ -38,9 +38,18 @@
 │   ├── 06_FRAMEWORK_DE_PHILOSOPHIAE.md    # Архітектурний каркас праці
 │   └── 07_AUDIT_RETROSPECTIVE_2013_2020.md# Аудит серії Ретроспективи (2013–2020)
 ├── tracks/                                # Робоча тека локалізованих проблем і векторів (UA)
-│   ├── 00_INDEX.md                        # Реєстр усіх 22 треків та правила додавання
+│   ├── 00_INDEX.md                        # Реєстр усіх 30 треків та правила додавання
 │   ├── _TEMPLATE.md                       # Уніфікований шаблон зерна проблеми
-│   └── 01..22_*.md                        # Пріоритетні проблеми (01–04), вузли (05–21) та Інтерфейс (22)
+│   └── 01..30_*.md                        # Пріоритетні проблеми (01–04), вузли (05–21), Інтерфейс (22), Evernote і розвиток (23–30)
+├── snapshots/                             # Версіоновані снапшоти треків до масштабних ревізій
+│   ├── README.md                          # Реєстр снапшотів і примітка щодо .gitignore
+│   └── tracks_v0.2_2026-12-19/            # Точний знімок tracks/ (v0.2, треки 01–22, коміт e91f2a8)
+├── mindmap/                               # Мета-тека декларативних асоціативних карт (JSON → 2D SVG/HTML + 3D Lab)
+│   ├── README.md                          # Огляд еволюції ітерацій (v1 legacy → v2) та інструкція збірки
+│   ├── tools/
+│   │   ├── render_mindmap.py              # Нуль-залежний Python-рендерер 2D SVG + HTML і валідатор (--check)
+│   │   └── render_mindmap_3d.py           # Генератор 3D графової лабораторії (6 режимів + вісь 2013→2026, --check)
+│   └── v2/                                # Версія v2.0-draft (mindmap_v2.json із полем year, build/ 2D SVG/HTML і 3D Lab)
 ├── TeX_v3/                                # Зафіксована третя редакція (v3.0, UA + EN, опублікована)
 │   ├── README.md                          # Детальна структура та інструкція збірки TeX_v3
 │   ├── rebuild.bat                        # Пакетний скрипт повної збірки всіх 4 PDF (Windows)
@@ -58,12 +67,24 @@
 
 ---
 
-## Збірка PDF (Windows / MiKTeX або TeX Live)
+## Збірка артефактів (PDF та асоціативна карта)
 
-Для компіляції всіх чотирьох PDF (`de_philosophia_ab_initio_ua.pdf`, `de_philosophia_ab_initio_en.pdf`, `h1_glossary_core_ua.pdf`, `h1_glossary_core_en.pdf`) у теку `TeX_v3/build/`:
+Для компіляції всіх чотирьох PDF зафіксованої редакції (`TeX_v3/build/`):
 
 ```powershell
 .\TeX_v3\rebuild.bat
 ```
 
-Детальні команди ручної збірки для кожного документа див. у [TeX_v3/README.md](TeX_v3/README.md).
+Для збірки активної четвертої редакції (`TeX_v4/build/`):
+
+```powershell
+.\TeX_v4\rebuild.bat
+```
+
+Для збірки й перевірки (`--check`) двомовної 2D-карти (`UA`/`EN` SVG + HTML) та 3D графової лабораторії (`mindmap/v2/build/`):
+
+```powershell
+.\mindmap\v2\rebuild.bat
+```
+
+Детальні команди ручної збірки див. у [TeX_v3/README.md](TeX_v3/README.md), [TeX_v4/README.md](TeX_v4/README.md) та [mindmap/README.md](mindmap/README.md).

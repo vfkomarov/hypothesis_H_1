@@ -1,0 +1,579 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 2160" width="1800" height="2160" font-family="Segoe UI, Inter, DejaVu Sans, Arial, sans-serif">
+<title>Hypothesis {H_1}: Mind Map (v2)</title>
+<defs>
+<marker id="arrow-end-default" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1.4 L 9.2 5 L 0 8.6 z" fill="#2e3440"/></marker>
+<marker id="arrow-start-default" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 1.4 L 0.8 5 L 10 8.6 z" fill="#2e3440"/></marker>
+<marker id="arrow-end-b42318" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1.4 L 9.2 5 L 0 8.6 z" fill="#b42318"/></marker>
+<marker id="arrow-start-b42318" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 1.4 L 0.8 5 L 10 8.6 z" fill="#b42318"/></marker>
+<marker id="arrow-end-1d7a72" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1.4 L 9.2 5 L 0 8.6 z" fill="#1d7a72"/></marker>
+<marker id="arrow-start-1d7a72" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 1.4 L 0.8 5 L 10 8.6 z" fill="#1d7a72"/></marker>
+<marker id="arrow-end-9a3412" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 1.4 L 9.2 5 L 0 8.6 z" fill="#9a3412"/></marker>
+<marker id="arrow-start-9a3412" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 1.4 L 0.8 5 L 10 8.6 z" fill="#9a3412"/></marker>
+<filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#1f2937" flood-opacity="0.10"/></filter>
+</defs>
+<rect x="0" y="0" width="1800" height="2160" fill="#fdfdfb"/>
+<g class="mm-header">
+<text x="900.0" y="44" text-anchor="middle" font-size="31" font-weight="700" font-style="italic" fill="#182230">Hypothesis {H_1}: Mind Map (v2)</text>
+<text x="900.0" y="72" text-anchor="middle" font-size="14.5" fill="#4b5563">Actual Holism · De philosophia ab initio (TeX_v4) · Tracks 01–30</text>
+<line x1="60" y1="88" x2="1740" y2="88" stroke="#d5d9df" stroke-width="1"/>
+</g>
+<g class="mm-ribbons">
+<path id="ribbon-0" d="M 135 460 C 55 880, 120 1380, 420 1560 C 710 1730, 1080 1830, 1360 1755 C 1610 1690, 1730 1590, 1700 1180 C 1685 950, 1665 770, 1648 615" fill="none" stroke="#9aa3ae" stroke-width="52.0" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/>
+<polygon points="1648,595 1618,645 1678,645" fill="#9aa3ae" opacity="0.34"/>
+</g>
+<g class="mm-nodes">
+<g class="mm-node" data-id="ac_5" data-layer="seed">
+<title>ABSTRACT CALCULATOR | Tracks: 21 | Hierarchy of computational substrates and extrasomatic extensions (including AI and cultural superstructure).</title>
+<circle cx="460.0" cy="1555.0" r="205.0" fill="#fff4b8" stroke="#c28e0e" stroke-width="2.8"/>
+<text x="460.0" y="1702.2" text-anchor="middle" dominant-baseline="central" font-size="15.0" font-weight="700" font-style="normal" fill="#2c2204" letter-spacing="0.4" class="node-label"><tspan x="460.0" dy="0.0">ABSTRACT</tspan><tspan x="460.0" dy="17.7">CALCULATOR</tspan></text>
+<text x="460.0" y="1738.6" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-weight="600" fill="#2c2204" opacity="0.72" class="node-tracks">[21]</text>
+</g>
+<g class="mm-node" data-id="holistic_sys" data-layer="seed">
+<title>HOLISTIC SYSTEM | Tracks: 07, 30 | Unified connected reality (matterspacetime ≡ Holism) where forces emerge from relations between orbits.</title>
+<circle cx="1355.0" cy="1755.0" r="196.0" fill="#fff4b8" stroke="#c28e0e" stroke-width="2.8"/>
+<text x="1355.0" y="1911.0" text-anchor="middle" dominant-baseline="central" font-size="15.0" font-weight="700" font-style="normal" fill="#2c2204" letter-spacing="0.4" class="node-label"><tspan x="1355.0" dy="0.0">HOLISTIC SYSTEM</tspan></text>
+<text x="1355.0" y="1929.3" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-weight="600" fill="#2c2204" opacity="0.72" class="node-tracks">[07, 30]</text>
+</g>
+<g class="mm-node" data-id="chaos_group" data-layer="layer1">
+<title>CHAOS THEORY | Dynamical cluster of criticality, turbulence, cascade resonance, and dissipative memory.</title>
+<circle cx="475.0" cy="825.0" r="168.0" fill="#d7f3dc" stroke="#2f7a44" stroke-width="1.8"/>
+<text x="475.0" y="953.0" text-anchor="middle" dominant-baseline="central" font-size="15.0" font-weight="700" font-style="normal" fill="#12321b" letter-spacing="0.4" class="node-label"><tspan x="475.0" dy="0.0">CHAOS THEORY</tspan></text>
+</g>
+<g class="mm-node" data-id="gct_group" data-layer="layer2">
+<title>GENERAL CHAOS THEORY | Tracks: 02, 08 | Working dimension of {H_1}: universal evolution of nonlinear dynamical systems with coherent memory.</title>
+<circle cx="1255.0" cy="840.0" r="112.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="2.6"/>
+<text x="1255.0" y="907.7" text-anchor="middle" dominant-baseline="central" font-size="10.6" font-weight="700" font-style="normal" fill="#102a43" letter-spacing="0.4" class="node-label"><tspan x="1255.0" dy="0.0">GENERAL CHAOS</tspan><tspan x="1255.0" dy="12.5">THEORY</tspan></text>
+<text x="1255.0" y="936.1" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-weight="600" fill="#102a43" opacity="0.72" class="node-tracks">[02, 08]</text>
+</g>
+<g class="mm-node" data-id="multiverse" data-layer="layer2">
+<title>MULTIVERSE | Tracks: 04, 12, 29 | Open scale-invariant hierarchy of nested universes dissolving closed-cosmology paradoxes.</title>
+<circle cx="1315.0" cy="425.0" r="104.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="1315.0" y="493.0" text-anchor="middle" dominant-baseline="central" font-size="10.5" font-weight="700" font-style="normal" fill="#102a43" letter-spacing="0.4" class="node-label"><tspan x="1315.0" dy="0.0">MULTIVERSE</tspan></text>
+<text x="1315.0" y="508.5" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-weight="600" fill="#102a43" opacity="0.72" class="node-tracks">[04, 12, 29]</text>
+</g>
+<g class="mm-node" data-id="scale_inv" data-layer="layer1">
+<title>Scale Invariance | Tracks: 04, 11 | Fundamental scale symmetry constraining effective spacetime dimensionality and critical exponents.</title>
+<circle cx="730.0" cy="220.0" r="92.0" fill="#d7f3dc" stroke="#2f7a44" stroke-width="1.8"/>
+<text x="730.0" y="269.8" text-anchor="middle" dominant-baseline="central" font-size="10.5" font-weight="700" font-style="normal" fill="#12321b" letter-spacing="0.4" class="node-label"><tspan x="730.0" dy="0.0">Scale</tspan><tspan x="730.0" dy="12.4">Invariance</tspan></text>
+<text x="730.0" y="298.0" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-weight="600" fill="#12321b" opacity="0.72" class="node-tracks">[04, 11]</text>
+</g>
+<g class="mm-node" data-id="time_causal" data-layer="seed">
+<title>Causal Relations | Tracks: 02, 03, 25 | Irreversible causal mappings (f: Z₂→Z₂) and dimensionless similarity measures between flows.</title>
+<circle cx="985.0" cy="525.0" r="92.0" fill="#fff4b8" stroke="#c28e0e" stroke-width="1.8"/>
+<text x="985.0" y="574.8" text-anchor="middle" dominant-baseline="central" font-size="10.5" font-weight="700" font-style="normal" fill="#2c2204" letter-spacing="0.4" class="node-label"><tspan x="985.0" dy="0.0">Causal</tspan><tspan x="985.0" dy="12.4">Relations</tspan></text>
+<text x="985.0" y="603.0" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-weight="600" fill="#2c2204" opacity="0.72" class="node-tracks">[02, 03, 25]</text>
+</g>
+<g class="mm-node" data-id="toe_limit" data-layer="layer2">
+<title>THEORY OF EVERYTHING? (axiom-free) | Tracks: 14, 28 | Open tension: is a closed axiom-free formalization possible inside an open universe (Gödel–Löb)?</title>
+<circle cx="160.0" cy="1885.0" r="78.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8" stroke-dasharray="6,4"/>
+<text x="160.0" y="1860.6" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#102a43" class="node-label"><tspan x="160.0" dy="0.0">THEORY OF</tspan><tspan x="160.0" dy="18.9">EVERYTHING?</tspan><tspan x="160.0" dy="18.9">(axiom-free)</tspan></text>
+<text x="160.0" y="1915.3" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#102a43" opacity="0.68" class="node-tracks">[14, 28]</text>
+</g>
+<g class="mm-node" data-id="interface_node" data-layer="bridge">
+<title>INTERFACE Info · Exchange | E_info ↔ E_energy | Tracks: 09, 22 | TeX_v4 triad: autopoietic boundary coupling with dimensionality reduction preserving topological invariants.</title>
+<circle cx="890.0" cy="1065.0" r="70.0" fill="#d4f1ec" stroke="#1d7a72" stroke-width="2.8"/>
+<text x="890.0" y="1047.1" text-anchor="middle" dominant-baseline="central" font-size="14.3" font-weight="600" font-style="normal" fill="#0b3330" class="node-label"><tspan x="890.0" dy="0.0">INTERFACE</tspan><tspan x="890.0" dy="16.9">Info · Exchange</tspan></text>
+<text x="890.0" y="1079.9" text-anchor="middle" dominant-baseline="central" font-size="10.8" fill="#0b3330" opacity="0.80" class="node-sub">E_info ↔ E_energy</text>
+<text x="890.0" y="1091.4" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#0b3330" opacity="0.68" class="node-tracks">[09, 22]</text>
+</g>
+<g class="mm-node" data-id="matrix_sing" data-layer="seed">
+<title>Matrix of Singularities | Seed I₁–I₄ | Tracks: 03, 04 | Core invariant seed (I₁–I₄): connectivity, no absolute isolation, and scale-invariant branching.</title>
+<circle cx="135.0" cy="455.0" r="66.0" fill="#fff4b8" stroke="#c28e0e" stroke-width="2.6"/>
+<text x="135.0" y="436.3" text-anchor="middle" dominant-baseline="central" font-size="15.6" font-weight="700" font-style="normal" fill="#2c2204" class="node-label"><tspan x="135.0" dy="0.0">Matrix of</tspan><tspan x="135.0" dy="18.4">Singularities</tspan></text>
+<text x="135.0" y="471.4" text-anchor="middle" dominant-baseline="central" font-size="10.8" fill="#2c2204" opacity="0.80" class="node-sub">Seed I₁–I₄</text>
+<text x="135.0" y="482.9" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#2c2204" opacity="0.68" class="node-tracks">[03, 04]</text>
+</g>
+<g class="mm-node" data-id="cyclic_orbits" data-layer="bridge">
+<title>Cyclic Orbits | primary automata | Tracks: 10, 30 | Primary dynamical basis: each cyclic orbit is a bistable automaton, the focus of a &#x27;point&#x27;, and the origin of metric and attractions (&#x27;forces&#x27;).</title>
+<circle cx="845.0" cy="845.0" r="66.0" fill="#d4f1ec" stroke="#1d7a72" stroke-width="2.6"/>
+<text x="845.0" y="826.1" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#0b3330" class="node-label"><tspan x="845.0" dy="0.0">Cyclic</tspan><tspan x="845.0" dy="18.9">Orbits</tspan></text>
+<text x="845.0" y="861.9" text-anchor="middle" dominant-baseline="central" font-size="10.8" fill="#0b3330" opacity="0.80" class="node-sub">primary automata</text>
+<text x="845.0" y="873.4" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#0b3330" opacity="0.68" class="node-tracks">[10, 30]</text>
+</g>
+<g class="mm-node" data-id="cfl_nyquist" data-layer="layer2">
+<title>CFL Condition + Nyquist–Shannon | Tracks: 03, 10 | Stability and sampling limits on the 1st cyclic orbit shaping the limiting speed c and discreteness.</title>
+<circle cx="515.0" cy="490.0" r="64.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="515.0" y="476.8" text-anchor="middle" dominant-baseline="central" font-size="13.1" font-weight="600" font-style="normal" fill="#102a43" class="node-label"><tspan x="515.0" dy="0.0">CFL Condition +</tspan><tspan x="515.0" dy="15.5">Nyquist–Shannon</tspan></text>
+<text x="515.0" y="507.5" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#102a43" opacity="0.68" class="node-tracks">[03, 10]</text>
+</g>
+<g class="mm-node" data-id="uncertainty" data-layer="layer2">
+<title>Uncertainty Principle | inverted form | Tracks: 10 | Micro- vs macro-uncertainty; operational Heisenberg limit (factor π) and entropy encoding whole-system coupling.</title>
+<circle cx="745.0" cy="460.0" r="64.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="745.0" y="441.1" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#102a43" class="node-label"><tspan x="745.0" dy="0.0">Uncertainty</tspan><tspan x="745.0" dy="18.9">Principle</tspan></text>
+<text x="745.0" y="476.9" text-anchor="middle" dominant-baseline="central" font-size="10.8" fill="#102a43" opacity="0.80" class="node-sub">inverted form</text>
+<text x="745.0" y="488.4" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#102a43" opacity="0.68" class="node-tracks">[10]</text>
+</g>
+<g class="mm-node" data-id="h0_spont" data-layer="layer3">
+<title>H₀: Spontaneity FAITH = ENTROPY | terminal cap axiom | Tracks: 14, 15 | Null hypothesis of spontaneity and terminal cap axiom (null-address) absorbing unaccounted external entropy.</title>
+<circle cx="1510.0" cy="845.0" r="64.0" fill="#fae2d2" stroke="#b85d27" stroke-width="1.8"/>
+<text x="1510.0" y="827.8" text-anchor="middle" dominant-baseline="central" font-size="13.1" font-weight="600" font-style="normal" fill="#3f1c08" class="node-label"><tspan x="1510.0" dy="0.0">H₀: Spontaneity</tspan><tspan x="1510.0" dy="15.5">FAITH = ENTROPY</tspan></text>
+<text x="1510.0" y="858.5" text-anchor="middle" dominant-baseline="central" font-size="10.8" fill="#3f1c08" opacity="0.80" class="node-sub">terminal cap axiom</text>
+<text x="1510.0" y="870.0" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#3f1c08" opacity="0.68" class="node-tracks">[14, 15]</text>
+</g>
+<g class="mm-node" data-id="self_ref_godel" data-layer="layer3">
+<title>Self-Reference Gödel ↔ Löb | Tracks: 14, 28 | Gödel–Löb duality; semantics as physical substrate beyond formalism; limits of probabilistic and fuzzy logic.</title>
+<circle cx="1185.0" cy="1110.0" r="64.0" fill="#fae2d2" stroke="#b85d27" stroke-width="1.8"/>
+<text x="1185.0" y="1096.2" text-anchor="middle" dominant-baseline="central" font-size="14.1" font-weight="600" font-style="normal" fill="#3f1c08" class="node-label"><tspan x="1185.0" dy="0.0">Self-Reference</tspan><tspan x="1185.0" dy="16.6">Gödel ↔ Löb</tspan></text>
+<text x="1185.0" y="1128.6" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#3f1c08" opacity="0.68" class="node-tracks">[14, 28]</text>
+</g>
+<g class="mm-node" data-id="hermeneutics" data-layer="layer3">
+<title>Polanyi · Betti Gadamer | stats of silence | Tracks: 16, 17, 28 | Hermeneutic triad, receiver-dependent observation, locally topological objectivity, and statistics of silence.</title>
+<circle cx="1530.0" cy="1305.0" r="64.0" fill="#fae2d2" stroke="#b85d27" stroke-width="1.8"/>
+<text x="1530.0" y="1287.8" text-anchor="middle" dominant-baseline="central" font-size="13.1" font-weight="600" font-style="normal" fill="#3f1c08" class="node-label"><tspan x="1530.0" dy="0.0">Polanyi · Betti</tspan><tspan x="1530.0" dy="15.5">Gadamer</tspan></text>
+<text x="1530.0" y="1318.5" text-anchor="middle" dominant-baseline="central" font-size="10.8" fill="#3f1c08" opacity="0.80" class="node-sub">stats of silence</text>
+<text x="1530.0" y="1330.0" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#3f1c08" opacity="0.68" class="node-tracks">[16, 17, 28]</text>
+</g>
+<g class="mm-node" data-id="pointless" data-layer="layer1">
+<title>Pointless Locales &amp; Topoi | terminal manifold | Tracks: 06, 25 | Replacing zero-dimensional points with topological connectivity, locales, topoi, and the algebraic monolith.</title>
+<circle cx="140.0" cy="185.0" r="62.0" fill="#d7f3dc" stroke="#2f7a44" stroke-width="1.8"/>
+<text x="140.0" y="168.0" text-anchor="middle" dominant-baseline="central" font-size="12.7" font-weight="600" font-style="normal" fill="#12321b" class="node-label"><tspan x="140.0" dy="0.0">Pointless</tspan><tspan x="140.0" dy="15.0">Locales &amp; Topoi</tspan></text>
+<text x="140.0" y="198.0" text-anchor="middle" dominant-baseline="central" font-size="10.8" fill="#12321b" opacity="0.80" class="node-sub">terminal manifold</text>
+<text x="140.0" y="209.5" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#12321b" opacity="0.68" class="node-tracks">[06, 25]</text>
+</g>
+<g class="mm-node" data-id="poynting_lcs" data-layer="layer2">
+<title>LCS · Poynting jerk | Tracks: 11, 27 | Lagrangian coherent structures without aether; static Poynting circulation ∇·S=0 and higher-derivative jerk dynamics.</title>
+<circle cx="1665.0" cy="365.0" r="62.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="1665.0" y="351.5" text-anchor="middle" dominant-baseline="central" font-size="13.6" font-weight="600" font-style="normal" fill="#102a43" class="node-label"><tspan x="1665.0" dy="0.0">LCS · Poynting</tspan><tspan x="1665.0" dy="16.0">jerk</tspan></text>
+<text x="1665.0" y="383.0" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#102a43" opacity="0.68" class="node-tracks">[11, 27]</text>
+</g>
+<g class="mm-node" data-id="rings_bias" data-layer="layer3">
+<title>Rings of Bias Agnosticism | Tracks: 15, 24 | Replacing Lakatos&#x27; hard core with cognitive bias: topological atlas for H₀ → H₁ and critical vs subcritical thought.</title>
+<circle cx="1290.0" cy="1310.0" r="62.0" fill="#fae2d2" stroke="#b85d27" stroke-width="1.8"/>
+<text x="1290.0" y="1295.8" text-anchor="middle" dominant-baseline="central" font-size="14.7" font-weight="600" font-style="normal" fill="#3f1c08" class="node-label"><tspan x="1290.0" dy="0.0">Rings of Bias</tspan><tspan x="1290.0" dy="17.3">Agnosticism</tspan></text>
+<text x="1290.0" y="1329.3" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#3f1c08" opacity="0.68" class="node-tracks">[15, 24]</text>
+</g>
+<g class="mm-node" data-id="bio_to_phys" data-layer="layer4">
+<title>bio → phys AI · Singularity | Tracks: 21 | Inversion of unification vector (road from biology to physics); limits of closed neural nets and dual Singularity.</title>
+<circle cx="895.0" cy="1770.0" r="62.0" fill="#eadcf8" stroke="#6b46a8" stroke-width="1.8"/>
+<text x="895.0" y="1757.5" text-anchor="middle" dominant-baseline="central" font-size="11.9" font-weight="600" font-style="normal" fill="#24133d" class="node-label"><tspan x="895.0" dy="0.0">bio → phys</tspan><tspan x="895.0" dy="14.0">AI · Singularity</tspan></text>
+<text x="895.0" y="1786.0" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#24133d" opacity="0.68" class="node-tracks">[21]</text>
+</g>
+<g class="mm-node" data-id="hypergeom" data-layer="layer2">
+<title>Hypergeometry d_s=4/3 · D=4 | Tracks: 04, 11, 12 | Preconditions of 3+1D: Yang–Mills (D=4), Alexander–Orbach (d_s=4/3), Cayley trees (d_c=6), and hypergeometric confinement.</title>
+<circle cx="1535.0" cy="205.0" r="60.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="1535.0" y="191.1" text-anchor="middle" dominant-baseline="central" font-size="14.2" font-weight="600" font-style="normal" fill="#102a43" class="node-label"><tspan x="1535.0" dy="0.0">Hypergeometry</tspan><tspan x="1535.0" dy="16.8">d_s=4/3 · D=4</tspan></text>
+<text x="1535.0" y="223.8" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#102a43" opacity="0.68" class="node-tracks">[04, 11, 12]</text>
+</g>
+<g class="mm-node" data-id="demarcation" data-layer="layer3">
+<title>Demarcation 1st / 2nd Order | Tracks: 16, 24 | Removing ontological barriers between disciplines; indifference as scientific criterion; institutional entropy.</title>
+<circle cx="1405.0" cy="1135.0" r="60.0" fill="#fae2d2" stroke="#b85d27" stroke-width="1.8"/>
+<text x="1405.0" y="1122.2" text-anchor="middle" dominant-baseline="central" font-size="12.3" font-weight="600" font-style="normal" fill="#3f1c08" class="node-label"><tspan x="1405.0" dy="0.0">Demarcation</tspan><tspan x="1405.0" dy="14.5">1st / 2nd Order</tspan></text>
+<text x="1405.0" y="1151.5" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#3f1c08" opacity="0.68" class="node-tracks">[16, 24]</text>
+</g>
+<g class="mm-node" data-id="mind_fractal" data-layer="seed">
+<title>MIND IS A FRACTAL | Tracks: 18, 21 | Intelligence and consciousness as scale-invariant continuations of self-organization.</title>
+<circle cx="880.0" cy="1320.0" r="60.0" fill="#fff4b8" stroke="#c28e0e" stroke-width="2.6"/>
+<text x="880.0" y="1305.1" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="700" font-style="normal" fill="#2c2204" class="node-label"><tspan x="880.0" dy="0.0">MIND IS</tspan><tspan x="880.0" dy="18.9">A FRACTAL</tspan></text>
+<text x="880.0" y="1340.9" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#2c2204" opacity="0.68" class="node-tracks">[18, 21]</text>
+</g>
+<g class="mm-node" data-id="free_will" data-layer="layer4">
+<title>Free Will dichotomy edge | balance ≠ freedom | Tracks: 23 | Free will as boundary artifact of dichotomy; balance and Freud&#x27;s Lustprinzip over Constructal &#x27;freedom&#x27;.</title>
+<circle cx="815.0" cy="1565.0" r="60.0" fill="#eadcf8" stroke="#6b46a8" stroke-width="1.8"/>
+<text x="815.0" y="1547.7" text-anchor="middle" dominant-baseline="central" font-size="13.2" font-weight="600" font-style="normal" fill="#24133d" class="node-label"><tspan x="815.0" dy="0.0">Free Will</tspan><tspan x="815.0" dy="15.6">dichotomy edge</tspan></text>
+<text x="815.0" y="1578.6" text-anchor="middle" dominant-baseline="central" font-size="10.8" fill="#24133d" opacity="0.80" class="node-sub">balance ≠ freedom</text>
+<text x="815.0" y="1590.1" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#24133d" opacity="0.68" class="node-tracks">[23]</text>
+</g>
+<g class="mm-node" data-id="consciousness" data-layer="layer4">
+<title>Consciousness locus of ego | another sense | Tracks: 18 | Self-awareness vs consciousness; shifting locus of ego and consciousness as a cybernetic sense.</title>
+<circle cx="985.0" cy="1565.0" r="60.0" fill="#eadcf8" stroke="#6b46a8" stroke-width="1.8"/>
+<text x="985.0" y="1547.1" text-anchor="middle" dominant-baseline="central" font-size="14.2" font-weight="600" font-style="normal" fill="#24133d" class="node-label"><tspan x="985.0" dy="0.0">Consciousness</tspan><tspan x="985.0" dy="16.8">locus of ego</tspan></text>
+<text x="985.0" y="1579.8" text-anchor="middle" dominant-baseline="central" font-size="10.8" fill="#24133d" opacity="0.80" class="node-sub">another sense</text>
+<text x="985.0" y="1591.3" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#24133d" opacity="0.68" class="node-tracks">[18]</text>
+</g>
+<g class="mm-node" data-id="inf_inv" data-layer="layer1">
+<title>0 ↔ 1 ↔ ∞ 0.(9) ≠ 1 | Tracks: 01 | Distinction between process (potential infinity) and state (actual infinity); cycle-metric collapse in 0.(9)=1.</title>
+<circle cx="320.0" cy="175.0" r="58.0" fill="#d7f3dc" stroke="#2f7a44" stroke-width="1.8"/>
+<text x="320.0" y="160.1" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#12321b" class="node-label"><tspan x="320.0" dy="0.0">0 ↔ 1 ↔ ∞</tspan><tspan x="320.0" dy="18.9">0.(9) ≠ 1</tspan></text>
+<text x="320.0" y="195.9" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#12321b" opacity="0.68" class="node-tracks">[01]</text>
+</g>
+<g class="mm-node" data-id="ac_ch" data-layer="layer1">
+<title>AC ↔ Isolated System · CH | Tracks: 05 | Isomorphism between Axiom of Choice and isolated systems; critique of Cohen forcing and non-renormalizable self-reference.</title>
+<circle cx="505.0" cy="175.0" r="58.0" fill="#d7f3dc" stroke="#2f7a44" stroke-width="1.8"/>
+<text x="505.0" y="161.4" text-anchor="middle" dominant-baseline="central" font-size="13.7" font-weight="600" font-style="normal" fill="#12321b" class="node-label"><tspan x="505.0" dy="0.0">AC ↔ Isolated</tspan><tspan x="505.0" dy="16.2">System · CH</tspan></text>
+<text x="505.0" y="193.2" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#12321b" opacity="0.68" class="node-tracks">[05]</text>
+</g>
+<g class="mm-node" data-id="anti_plato" data-layer="layer1">
+<title>Anti-Platonism Field ℂ · p-adics | Tracks: 06, 25 | Dissolving Plato&#x27;s illusion: mathematics as physical invariants, irreducibility of field C, and p-adic automaton dynamics.</title>
+<circle cx="295.0" cy="335.0" r="58.0" fill="#d7f3dc" stroke="#2f7a44" stroke-width="1.8"/>
+<text x="295.0" y="323.3" text-anchor="middle" dominant-baseline="central" font-size="10.5" font-weight="600" font-style="normal" fill="#12321b" class="node-label"><tspan x="295.0" dy="0.0">Anti-Platonism</tspan><tspan x="295.0" dy="12.4">Field ℂ · p-adics</tspan></text>
+<text x="295.0" y="349.4" text-anchor="middle" dominant-baseline="central" font-size="8.5" font-weight="600" fill="#12321b" opacity="0.68" class="node-tracks">[06, 25]</text>
+</g>
+<g class="mm-node" data-id="le_chatelier" data-layer="layer4">
+<title>Le Chatelier&#x27;s Principle | Tracks: 20, 23 | Dynamic compensation of external perturbations — general stabilizing law of autopoiesis.</title>
+<circle cx="1665.0" cy="1765.0" r="58.0" fill="#eadcf8" stroke="#6b46a8" stroke-width="1.8"/>
+<text x="1665.0" y="1752.0" text-anchor="middle" dominant-baseline="central" font-size="12.7" font-weight="600" font-style="normal" fill="#24133d" class="node-label"><tspan x="1665.0" dy="0.0">Le Chatelier&#x27;s</tspan><tspan x="1665.0" dy="15.0">Principle</tspan></text>
+<text x="1665.0" y="1782.0" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#24133d" opacity="0.68" class="node-tracks">[20, 23]</text>
+</g>
+<g class="mm-node" data-id="mach_rel" data-layer="layer2">
+<title>Mach&#x27;s Principle SR/GR · drag | Tracks: 02, 12 | Inertial frames as coherent subsets; relativistic time dilation linked to systemic drag off phase-flow equilibrium.</title>
+<circle cx="1330.0" cy="175.0" r="56.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="1330.0" y="163.1" text-anchor="middle" dominant-baseline="central" font-size="10.8" font-weight="600" font-style="normal" fill="#102a43" class="node-label"><tspan x="1330.0" dy="0.0">Mach&#x27;s Principle</tspan><tspan x="1330.0" dy="12.7">SR/GR · drag</tspan></text>
+<text x="1330.0" y="189.7" text-anchor="middle" dominant-baseline="central" font-size="8.8" font-weight="600" fill="#102a43" opacity="0.68" class="node-tracks">[02, 12]</text>
+</g>
+<g class="mm-node" data-id="open_sys" data-layer="layer2">
+<title>Open System | white-noise input | Tracks: 13, 14 | Every real subsystem is open: the unknown external environment presents itself as white noise / entropy inflow.</title>
+<circle cx="1480.0" cy="640.0" r="56.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="1480.0" y="621.1" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#102a43" class="node-label"><tspan x="1480.0" dy="0.0">Open</tspan><tspan x="1480.0" dy="18.9">System</tspan></text>
+<text x="1480.0" y="656.9" text-anchor="middle" dominant-baseline="central" font-size="10.8" fill="#102a43" opacity="0.80" class="node-sub">white-noise input</text>
+<text x="1480.0" y="668.4" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#102a43" opacity="0.68" class="node-tracks">[13, 14]</text>
+</g>
+<g class="mm-node" data-id="ndi" data-layer="layer4">
+<title>Nonlinear Dynamic Inversion | Tracks: 18, 21 | Controlled transition to a higher organizational level and inward topological inversion.</title>
+<circle cx="1680.0" cy="1480.0" r="56.0" fill="#eadcf8" stroke="#6b46a8" stroke-width="1.8"/>
+<text x="1680.0" y="1455.6" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#24133d" class="node-label"><tspan x="1680.0" dy="0.0">Nonlinear</tspan><tspan x="1680.0" dy="18.9">Dynamic</tspan><tspan x="1680.0" dy="18.9">Inversion</tspan></text>
+<text x="1680.0" y="1510.3" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#24133d" opacity="0.68" class="node-tracks">[18, 21]</text>
+</g>
+<g class="mm-node" data-id="no_evol" data-layer="layer1">
+<title>NO EVOLUTION = NO CREATION | Tracks: 07 | Rejection of static timeless entities; memes and information as holistic dissipative physical systems.</title>
+<circle cx="495.0" cy="325.0" r="55.0" fill="#d7f3dc" stroke="#2f7a44" stroke-width="1.8"/>
+<text x="495.0" y="311.8" text-anchor="middle" dominant-baseline="central" font-size="13.0" font-weight="600" font-style="normal" fill="#12321b" class="node-label"><tspan x="495.0" dy="0.0">NO EVOLUTION</tspan><tspan x="495.0" dy="15.3">= NO CREATION</tspan></text>
+<text x="495.0" y="342.3" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#12321b" opacity="0.68" class="node-tracks">[07]</text>
+</g>
+<g class="mm-node" data-id="copernic" data-layer="layer2">
+<title>Copernican Principle | Tracks: 12 | Absence of a privileged center — mediocrity principle for observers and local scales.</title>
+<circle cx="1145.0" cy="175.0" r="52.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="1145.0" y="160.1" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#102a43" class="node-label"><tspan x="1145.0" dy="0.0">Copernican</tspan><tspan x="1145.0" dy="18.9">Principle</tspan></text>
+<text x="1145.0" y="195.9" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#102a43" opacity="0.68" class="node-tracks">[12]</text>
+</g>
+<g class="mm-node" data-id="pink_noise" data-layer="layer2">
+<title>Pink Noise 1/f | Tracks: 13, 26 | Universal SOC spectral memory — from photosynthesis and brain activity to irreversibility of classical music.</title>
+<circle cx="190.0" cy="765.0" r="52.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="190.0" y="750.1" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#102a43" class="node-label"><tspan x="190.0" dy="0.0">Pink Noise</tspan><tspan x="190.0" dy="18.9">1/f</tspan></text>
+<text x="190.0" y="785.9" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#102a43" opacity="0.68" class="node-tracks">[13, 26]</text>
+</g>
+<g class="mm-node" data-id="black_hole" data-layer="dark">
+<title>Black Hole | Tracks: 03, 29 | Two-sided coherent-evolution front of finite extent; BH rotation limit and topological hole in the cosmic web.</title>
+<circle cx="1640.0" cy="545.0" r="50.0" fill="#1f242d" stroke="#0f1217" stroke-width="1.8"/>
+<text x="1640.0" y="539.5" text-anchor="middle" dominant-baseline="central" font-size="15.4" font-weight="700" font-style="normal" fill="#f8fafc" class="node-label"><tspan x="1640.0" dy="0.0">Black Hole</tspan></text>
+<text x="1640.0" y="556.1" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#f8fafc" opacity="0.68" class="node-tracks">[03, 29]</text>
+</g>
+<g class="mm-node" data-id="boltzmann_brain" data-layer="layer3">
+<title>Boltzmann Brain | Tracks: 12 | Artifact of spontaneous closed statistics; refuted by coherent evolution in {H_1}.</title>
+<circle cx="1630.0" cy="1030.0" r="50.0" fill="#fae2d2" stroke="#b85d27" stroke-width="1.8"/>
+<text x="1630.0" y="1015.1" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#3f1c08" class="node-label"><tspan x="1630.0" dy="0.0">Boltzmann</tspan><tspan x="1630.0" dy="18.9">Brain</tspan></text>
+<text x="1630.0" y="1050.9" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#3f1c08" opacity="0.68" class="node-tracks">[12]</text>
+</g>
+<g class="mm-node" data-id="fermi_paradox" data-layer="layer3">
+<title>Fermi Paradox | Tracks: 12 | Dissolved by the COHERENT EVOLUTION test of open cosmology and finite coherence horizons.</title>
+<circle cx="1010.0" cy="705.0" r="48.0" fill="#fae2d2" stroke="#b85d27" stroke-width="1.8"/>
+<text x="1010.0" y="690.1" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#3f1c08" class="node-label"><tspan x="1010.0" dy="0.0">Fermi</tspan><tspan x="1010.0" dy="18.9">Paradox</tspan></text>
+<text x="1010.0" y="725.9" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#3f1c08" opacity="0.68" class="node-tracks">[12]</text>
+</g>
+<g class="mm-node" data-id="ac_4" data-layer="layer4">
+<title>Neurophysics · Aesthetics | Tracks: 19, 26 | Brain window function, P=0.5 dopamine, chirality, afflatus trigger, and alpha rhythm at D ∈ [1.3, 1.5].</title>
+<circle cx="420.0" cy="1515.0" r="162.0" fill="#eadcf8" stroke="#6b46a8" stroke-width="1.8"/>
+<text x="382.0" y="1639.0" text-anchor="middle" dominant-baseline="central" font-size="15.0" font-weight="700" font-style="normal" fill="#24133d" letter-spacing="0.4" class="node-label"><tspan x="382.0" dy="0.0">Neurophysics · Aesthetics</tspan></text>
+<text x="382.0" y="1657.3" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-weight="600" fill="#24133d" opacity="0.72" class="node-tracks">[19, 26]</text>
+</g>
+<g class="mm-node" data-id="attractions_ring" data-layer="bridge">
+<title>Attractions ← cyclic orbits | Tracks: 30 | Track 30 radical inversion: attractions (&#x27;forces&#x27;) at all scales are consequences of cyclic orbits in an automodel process.</title>
+<circle cx="1355.0" cy="1725.0" r="146.0" fill="#d4f1ec" stroke="#1d7a72" stroke-width="1.8"/>
+<text x="1355.0" y="1835.0" text-anchor="middle" dominant-baseline="central" font-size="13.9" font-weight="700" font-style="normal" fill="#0b3330" letter-spacing="0.4" class="node-label"><tspan x="1355.0" dy="0.0">Attractions ← cyclic orbits</tspan></text>
+<text x="1355.0" y="1852.6" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-weight="600" fill="#0b3330" opacity="0.72" class="node-tracks">[30]</text>
+</g>
+<g class="mm-node" data-id="soc" data-layer="layer1">
+<title>Self-Organized Criticality | Tracks: 04, 13 | Bidirectional SOC at the critical edge — attractor of complexity, universality, and Turing-head dynamics.</title>
+<circle cx="525.0" cy="755.0" r="64.0" fill="#d7f3dc" stroke="#2f7a44" stroke-width="1.8" filter="url(#soft-shadow)"/>
+<text x="525.0" y="741.2" text-anchor="middle" dominant-baseline="central" font-size="14.1" font-weight="600" font-style="normal" fill="#12321b" class="node-label"><tspan x="525.0" dy="0.0">Self-Organized</tspan><tspan x="525.0" dy="16.6">Criticality</tspan></text>
+<text x="525.0" y="773.6" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#12321b" opacity="0.68" class="node-tracks">[04, 13]</text>
+</g>
+<g class="mm-node" data-id="evolving_nds" data-layer="layer2">
+<title>Evolving Nonlinear Dyn. Systems | Evolving non-equilibrium structures far from static equilibrium.</title>
+<circle cx="1255.0" cy="812.0" r="62.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8" filter="url(#soft-shadow)"/>
+<text x="1255.0" y="793.2" text-anchor="middle" dominant-baseline="central" font-size="15.9" font-weight="600" font-style="normal" fill="#102a43" class="node-label"><tspan x="1255.0" dy="0.0">Evolving</tspan><tspan x="1255.0" dy="18.8">Nonlinear</tspan><tspan x="1255.0" dy="18.8">Dyn. Systems</tspan></text>
+</g>
+<g class="mm-node" data-id="conv_4d3d" data-layer="layer2">
+<title>Spacetime 4D / 3D | Topological spacetime convolution (collapse ↔ inflation), Ricci flow, and persistent Betti numbers.</title>
+<circle cx="1315.0" cy="405.0" r="56.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8" filter="url(#soft-shadow)"/>
+<text x="1315.0" y="395.6" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#102a43" class="node-label"><tspan x="1315.0" dy="0.0">Spacetime</tspan><tspan x="1315.0" dy="18.9">4D / 3D</tspan></text>
+</g>
+<g class="mm-node" data-id="turb_scr" data-layer="layer1">
+<title>Turbulence &amp; SCR | Tracks: 13, 26 | Stochastic cascade resonance driving synchronization, vibronic coherence, and paradigm tunneling.</title>
+<circle cx="380.0" cy="835.0" r="54.0" fill="#d7f3dc" stroke="#2f7a44" stroke-width="1.8" filter="url(#soft-shadow)"/>
+<text x="380.0" y="820.1" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#12321b" class="node-label"><tspan x="380.0" dy="0.0">Turbulence</tspan><tspan x="380.0" dy="18.9">&amp; SCR</tspan></text>
+<text x="380.0" y="855.9" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#12321b" opacity="0.68" class="node-tracks">[13, 26]</text>
+</g>
+<g class="mm-node" data-id="time_front" data-layer="seed">
+<title>Time = Singul. Front | Local rate of coherent evolution along the two-sided singularity front.</title>
+<circle cx="985.0" cy="500.0" r="50.0" fill="#fff4b8" stroke="#c28e0e" stroke-width="1.8" filter="url(#soft-shadow)"/>
+<text x="985.0" y="493.0" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="700" font-style="normal" fill="#2c2204" class="node-label"><tspan x="985.0" dy="0.0">Time =</tspan><tspan x="985.0" dy="13.9">Singul. Front</tspan></text>
+</g>
+<g class="mm-node" data-id="lyapunov" data-layer="layer1">
+<title>Lyapunov Exponents | Tracks: 08 | Phase-flow invariants as dissipative memory; decoherence and topological entropy.</title>
+<circle cx="540.0" cy="880.0" r="50.0" fill="#d7f3dc" stroke="#2f7a44" stroke-width="1.8" filter="url(#soft-shadow)"/>
+<text x="540.0" y="865.1" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#12321b" class="node-label"><tspan x="540.0" dy="0.0">Lyapunov</tspan><tspan x="540.0" dy="18.9">Exponents</tspan></text>
+<text x="540.0" y="900.9" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#12321b" opacity="0.68" class="node-tracks">[08]</text>
+</g>
+<g class="mm-node" data-id="self_sim" data-layer="layer1">
+<title>Self- similarity | Self-similar recurrence of interaction structure across nested system scales.</title>
+<circle cx="730.0" cy="190.0" r="48.0" fill="#d7f3dc" stroke="#2f7a44" stroke-width="1.8" filter="url(#soft-shadow)"/>
+<text x="730.0" y="181.3" text-anchor="middle" dominant-baseline="central" font-size="14.8" font-weight="600" font-style="normal" fill="#12321b" class="node-label"><tspan x="730.0" dy="0.0">Self-</tspan><tspan x="730.0" dy="17.5">similarity</tspan></text>
+</g>
+<g class="mm-node" data-id="ac_3" data-layer="layer4">
+<title>Biology · Meme | Tracks: 07, 21 | Phylogenetic trees, evolutionary memory, and the meme as a physical system.</title>
+<circle cx="385.0" cy="1480.0" r="122.0" fill="#eadcf8" stroke="#6b46a8" stroke-width="1.8"/>
+<text x="361.0" y="1572.0" text-anchor="middle" dominant-baseline="central" font-size="11.6" font-weight="700" font-style="normal" fill="#24133d" letter-spacing="0.4" class="node-label"><tspan x="361.0" dy="0.0">Biology · Meme</tspan></text>
+<text x="361.0" y="1588.2" text-anchor="middle" dominant-baseline="central" font-size="9.5" font-weight="600" fill="#24133d" opacity="0.72" class="node-tracks">[07, 21]</text>
+</g>
+<g class="mm-node" data-id="grav_em" data-layer="layer2">
+<title>Gravity · EM Strong · Weak | Tracks: 11, 27, 30 | Physical interactions as uncompensated open-orbit residuals, confinement, and closed flux circulation.</title>
+<circle cx="1275.0" cy="1675.0" r="56.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8" filter="url(#soft-shadow)"/>
+<text x="1275.0" y="1661.7" text-anchor="middle" dominant-baseline="central" font-size="13.2" font-weight="600" font-style="normal" fill="#102a43" class="node-label"><tspan x="1275.0" dy="0.0">Gravity · EM</tspan><tspan x="1275.0" dy="15.6">Strong · Weak</tspan></text>
+<text x="1275.0" y="1692.6" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#102a43" opacity="0.68" class="node-tracks">[11, 27, 30]</text>
+</g>
+<g class="mm-node" data-id="chem_bio_attr" data-layer="layer4">
+<title>H-bonds Empathy | Tracks: 19, 30 | Continuation of the same attraction principle across molecular and neuro-biological tiers.</title>
+<circle cx="1430.0" cy="1675.0" r="54.0" fill="#eadcf8" stroke="#6b46a8" stroke-width="1.8" filter="url(#soft-shadow)"/>
+<text x="1430.0" y="1660.1" text-anchor="middle" dominant-baseline="central" font-size="16.0" font-weight="600" font-style="normal" fill="#24133d" class="node-label"><tspan x="1430.0" dy="0.0">H-bonds</tspan><tspan x="1430.0" dy="18.9">Empathy</tspan></text>
+<text x="1430.0" y="1695.9" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#24133d" opacity="0.68" class="node-tracks">[19, 30]</text>
+</g>
+<g class="mm-node" data-id="sittlichkeit" data-layer="layer4">
+<title>Mirror Law Sittlichkeit | Tracks: 20, 23 | Autopoietic inner ethics (in-phase / anti-phase Mirror Law) contrasted with rigid formal morality.</title>
+<circle cx="1355.0" cy="1765.0" r="46.0" fill="#eadcf8" stroke="#6b46a8" stroke-width="1.8" filter="url(#soft-shadow)"/>
+<text x="1355.0" y="1752.5" text-anchor="middle" dominant-baseline="central" font-size="11.8" font-weight="600" font-style="normal" fill="#24133d" class="node-label"><tspan x="1355.0" dy="0.0">Mirror Law</tspan><tspan x="1355.0" dy="13.9">Sittlichkeit</tspan></text>
+<text x="1355.0" y="1780.9" text-anchor="middle" dominant-baseline="central" font-size="9.8" font-weight="600" fill="#24133d" opacity="0.68" class="node-tracks">[20, 23]</text>
+</g>
+<g class="mm-node" data-id="ac_2" data-layer="layer2">
+<title>Nuclear / Chemical | Packing characteristics, mass defect, and reaction bifurcations.</title>
+<circle cx="355.0" cy="1450.0" r="84.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="349.0" y="1505.8" text-anchor="middle" dominant-baseline="central" font-size="10.5" font-weight="700" font-style="normal" fill="#102a43" letter-spacing="0.4" class="node-label"><tspan x="349.0" dy="0.0">Nuclear /</tspan><tspan x="349.0" dy="12.4">Chemical</tspan></text>
+</g>
+<g class="mm-node" data-id="ac_1" data-layer="layer2">
+<title>Quantum Interactions | Lowest observable tier of the calculator hierarchy and communication cascade.</title>
+<circle cx="330.0" cy="1425.0" r="48.0" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8" filter="url(#soft-shadow)"/>
+<text x="330.0" y="1417.7" text-anchor="middle" dominant-baseline="central" font-size="12.3" font-weight="600" font-style="normal" fill="#102a43" class="node-label"><tspan x="330.0" dy="0.0">Quantum</tspan><tspan x="330.0" dy="14.5">Interactions</tspan></text>
+</g>
+</g>
+<g class="mm-edges">
+<g class="mm-edge" data-from="pointless" data-to="anti_plato" data-idx="0">
+<path d="M 186.0 229.5 Q 217.5 260.0 250.4 291.9" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="pointless" data-to="inf_inv" data-idx="1">
+<path d="M 203.9 181.4 Q 230.0 180.0 258.1 178.4" fill="none" stroke="#2e3440" stroke-width="1.40" stroke-linecap="round" opacity="0.80" stroke-dasharray="5,4" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="inf_inv" data-to="ac_ch" data-idx="2">
+<path d="M 380.0 175.0 Q 412.5 175.0 443.0 175.0" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-start="url(#arrow-start-default)" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="ac_ch" data-to="scale_inv" data-idx="3">
+<path d="M 563.8 186.8 Q 617.5 197.5 635.9 201.2" fill="none" stroke="#2e3440" stroke-width="1.80" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="anti_plato" data-to="matrix_sing" data-idx="4">
+<path d="M 247.0 371.0 Q 215.0 395.0 191.0 413.0" fill="none" stroke="#2e3440" stroke-width="2.00" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="no_evol" data-to="ac_ch" data-idx="5">
+<path d="M 498.8 268.1 Q 500.0 250.0 500.9 236.9" fill="none" stroke="#2e3440" stroke-width="1.40" stroke-linecap="round" opacity="0.80" stroke-dasharray="5,4" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="no_evol" data-to="cfl_nyquist" data-idx="6">
+<path d="M 501.9 381.6 Q 505.0 407.5 506.8 422.5" fill="none" stroke="#2e3440" stroke-width="1.50" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="scale_inv" data-to="cfl_nyquist" data-idx="7">
+<path d="M 671.4 293.5 Q 622.5 355.0 557.4 436.8" fill="none" stroke="#2e3440" stroke-width="1.80" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="scale_inv" data-to="uncertainty" data-idx="8">
+<path d="M 735.9 313.8 Q 737.5 340.0 740.8 392.1" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="scale_inv" data-to="time_causal" data-idx="9">
+<path d="M 796.6 286.4 Q 871.3 361.0 930.3 446.1" fill="none" stroke="#2e3440" stroke-width="1.70" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="scale_inv" data-to="multiverse" data-idx="10">
+<path d="M 820.7 244.7 Q 1029.8 301.7 1215.9 382.2" fill="none" stroke="#2e3440" stroke-width="1.90" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="matrix_sing" data-to="pink_noise" data-idx="11">
+<path d="M 146.9 522.0 Q 162.5 610.0 180.2 709.9" fill="none" stroke="#2e3440" stroke-width="2.40" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="matrix_sing" data-to="cfl_nyquist" data-idx="12">
+<path d="M 202.7 461.2 Q 325.0 472.5 447.3 483.8" fill="none" stroke="#2e3440" stroke-width="1.40" stroke-linecap="round" opacity="0.80" stroke-dasharray="5,4" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="matrix_sing" data-to="ac_5" data-idx="13">
+<path d="M 119.2 521.1 Q -19.0 1098.5 308.7 1410.8" fill="none" stroke="#2e3440" stroke-width="2.20" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="copernic" data-to="mach_rel" data-idx="14">
+<path d="M 1199.0 175.0 Q 1237.5 175.0 1270.0 175.0" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="copernic" data-to="multiverse" data-idx="15">
+<path d="M 1175.4 219.7 Q 1230.0 300.0 1254.3 335.7" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="mach_rel" data-to="hypergeom" data-idx="16">
+<path d="M 1387.4 183.4 Q 1432.5 190.0 1471.7 195.7" fill="none" stroke="#2e3440" stroke-width="1.70" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="mach_rel" data-to="multiverse" data-idx="17">
+<path d="M 1326.5 232.9 Q 1322.5 300.0 1321.5 317.2" fill="none" stroke="#2e3440" stroke-width="1.70" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="hypergeom" data-to="poynting_lcs" data-idx="18">
+<path d="M 1574.1 253.1 Q 1600.0 285.0 1623.4 313.8" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="hypergeom" data-to="multiverse" data-idx="19">
+<path d="M 1491.2 248.8 Q 1425.0 315.0 1391.4 348.6" fill="none" stroke="#2e3440" stroke-width="1.80" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="poynting_lcs" data-to="black_hole" data-idx="20">
+<path d="M 1656.2 428.4 Q 1652.5 455.0 1647.4 491.5" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="poynting_lcs" data-to="grav_em" data-idx="21">
+<path d="M 1686.5 425.3 Q 1949.2 1162.7 1322.8 1638.7" fill="none" stroke="#2e3440" stroke-width="1.50" stroke-linecap="round" opacity="0.80" stroke-dasharray="5,4" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="black_hole" data-to="multiverse" data-idx="22">
+<path d="M 1591.2 527.0 Q 1477.5 485.0 1416.3 462.4" fill="none" stroke="#2e3440" stroke-width="2.20" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="open_sys" data-to="multiverse" data-idx="23">
+<path d="M 1444.7 594.0 Q 1397.5 532.5 1380.8 510.7" fill="none" stroke="#2e3440" stroke-width="1.70" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="open_sys" data-to="h0_spont" data-idx="24">
+<path d="M 1488.4 697.4 Q 1495.0 742.5 1500.2 777.7" fill="none" stroke="#2e3440" stroke-width="2.00" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="cfl_nyquist" data-to="uncertainty" data-idx="25">
+<path d="M 580.4 481.5 Q 630.0 475.0 677.6 468.8" fill="none" stroke="#2e3440" stroke-width="1.70" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="cfl_nyquist" data-to="soc" data-idx="26">
+<path d="M 517.5 556.0 Q 520.0 622.5 522.4 687.0" fill="none" stroke="#2e3440" stroke-width="1.80" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="uncertainty" data-to="time_front" data-idx="27">
+<path d="M 810.1 470.9 Q 865.0 480.0 931.7 491.1" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="uncertainty" data-to="cyclic_orbits" data-idx="28">
+<path d="M 768.5 521.7 Q 816.3 647.0 835.0 775.7" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="time_causal" data-to="soc" data-idx="29">
+<path d="M 897.9 560.4 Q 746.1 622.1 583.3 720.0" fill="none" stroke="#2e3440" stroke-width="1.80" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="time_causal" data-to="fermi_paradox" data-idx="30">
+<path d="M 997.9 618.1 Q 997.5 615.0 1002.8 653.5" fill="none" stroke="#b42318" stroke-width="1.50" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-b42318)"/>
+</g>
+<g class="mm-edge" data-from="time_causal" data-to="gct_group" data-idx="31">
+<path d="M 1046.2 596.4 Q 1120.0 682.5 1179.5 751.9" fill="none" stroke="#2e3440" stroke-width="1.90" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="time_causal" data-to="cyclic_orbits" data-idx="32">
+<path d="M 947.3 611.1 Q 915.0 685.0 873.1 780.9" fill="none" stroke="#2e3440" stroke-width="1.80" stroke-linecap="round" opacity="0.80" marker-start="url(#arrow-start-default)" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="pink_noise" data-to="turb_scr" data-idx="33">
+<path d="M 240.7 783.7 Q 285.0 800.0 325.6 814.9" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="pink_noise" data-to="ac_4" data-idx="34">
+<path d="M 201.8 817.7 Q 276.3 1148.8 359.4 1360.5" fill="none" stroke="#2e3440" stroke-width="1.70" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="soc" data-to="lyapunov" data-idx="35">
+<path d="M 532.9 820.5 Q 532.5 817.5 533.6 826.4" fill="none" stroke="#2e3440" stroke-width="1.50" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="soc" data-to="cyclic_orbits" data-idx="36">
+<path d="M 588.5 772.9 Q 685.0 800.0 777.6 826.0" fill="none" stroke="#2e3440" stroke-width="1.80" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="soc" data-to="ac_3" data-idx="37">
+<path d="M 487.8 809.5 Q 297.9 1087.2 357.7 1357.0" fill="none" stroke="#2e3440" stroke-width="2.00" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="lyapunov" data-to="interface_node" data-idx="38">
+<path d="M 586.0 904.3 Q 715.0 972.5 824.6 1030.4" fill="none" stroke="#2e3440" stroke-width="1.80" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="cyclic_orbits" data-to="interface_node" data-idx="39">
+<path d="M 858.6 911.6 Q 867.5 955.0 875.2 992.5" fill="none" stroke="#2e3440" stroke-width="2.20" stroke-linecap="round" opacity="0.80" marker-start="url(#arrow-start-default)" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="cyclic_orbits" data-to="gct_group" data-idx="40">
+<path d="M 913.0 844.2 Q 1050.0 842.5 1139.0 841.4" fill="none" stroke="#2e3440" stroke-width="1.80" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="cyclic_orbits" data-to="attractions_ring" data-idx="41">
+<path d="M 885.2 899.8 Q 1147.6 1257.4 1294.2 1587.9" fill="none" stroke="#1d7a72" stroke-width="2.60" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-1d7a72)"/>
+<rect x="1089.8" y="1242.6" width="57.6" height="15" rx="4" fill="#fdfdfb" opacity="0.88"/><text x="1118.6" y="1250.6" text-anchor="middle" dominant-baseline="central" font-size="9.2" font-weight="600" fill="#1d7a72">generate</text>
+</g>
+<g class="mm-edge" data-from="fermi_paradox" data-to="gct_group" data-idx="42">
+<path d="M 1053.8 729.1 Q 1132.5 772.5 1153.4 784.0" fill="none" stroke="#b42318" stroke-width="1.40" stroke-linecap="round" opacity="0.80" stroke-dasharray="5,4" marker-end="url(#arrow-end-b42318)"/>
+</g>
+<g class="mm-edge" data-from="gct_group" data-to="h0_spont" data-idx="43">
+<path d="M 1369.0 842.2 Q 1382.5 842.5 1442.0 843.7" fill="none" stroke="#9a3412" stroke-width="2.00" stroke-linecap="round" opacity="0.80" marker-start="url(#arrow-start-9a3412)" marker-end="url(#arrow-end-9a3412)"/>
+</g>
+<g class="mm-edge" data-from="h0_spont" data-to="boltzmann_brain" data-idx="44">
+<path d="M 1545.9 900.4 Q 1570.0 937.5 1600.6 984.7" fill="none" stroke="#b42318" stroke-width="1.50" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-b42318)"/>
+</g>
+<g class="mm-edge" data-from="h0_spont" data-to="self_ref_godel" data-idx="45">
+<path d="M 1458.8 886.7 Q 1347.5 977.5 1237.7 1067.0" fill="none" stroke="#2e3440" stroke-width="1.70" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="gct_group" data-to="mind_fractal" data-idx="46">
+<path d="M 1190.2 933.8 Q 1081.7 1091.1 922.3 1272.0" fill="none" stroke="#2e3440" stroke-width="2.00" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="interface_node" data-to="self_ref_godel" data-idx="47">
+<path d="M 961.2 1075.9 Q 1037.5 1087.5 1117.8 1099.7" fill="none" stroke="#2e3440" stroke-width="1.90" stroke-linecap="round" opacity="0.80" marker-start="url(#arrow-start-default)" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="interface_node" data-to="mind_fractal" data-idx="48">
+<path d="M 887.2 1136.9 Q 885.0 1192.5 882.5 1256.0" fill="none" stroke="#2e3440" stroke-width="2.20" stroke-linecap="round" opacity="0.80" marker-start="url(#arrow-start-default)" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="interface_node" data-to="ac_4" data-idx="49">
+<path d="M 840.3 1117.1 Q 665.4 1300.8 545.1 1405.8" fill="none" stroke="#2e3440" stroke-width="1.70" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="self_ref_godel" data-to="demarcation" data-idx="50">
+<path d="M 1250.6 1117.5 Q 1295.0 1122.5 1341.4 1127.8" fill="none" stroke="#2e3440" stroke-width="1.70" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="self_ref_godel" data-to="rings_bias" data-idx="51">
+<path d="M 1215.7 1168.4 Q 1237.5 1210.0 1259.3 1251.6" fill="none" stroke="#2e3440" stroke-width="1.70" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="demarcation" data-to="hermeneutics" data-idx="52">
+<path d="M 1441.7 1185.0 Q 1467.5 1220.0 1489.7 1250.2" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="rings_bias" data-to="hermeneutics" data-idx="53">
+<path d="M 1354.0 1308.7 Q 1410.0 1307.5 1462.0 1306.4" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-start="url(#arrow-start-default)" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="rings_bias" data-to="consciousness" data-idx="54">
+<path d="M 1240.9 1351.1 Q 1137.5 1437.5 1034.1 1523.9" fill="none" stroke="#2e3440" stroke-width="1.50" stroke-linecap="round" opacity="0.80" stroke-dasharray="5,4" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="hermeneutics" data-to="ndi" data-idx="55">
+<path d="M 1573.0 1355.1 Q 1605.0 1392.5 1641.0 1434.4" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="ndi" data-to="le_chatelier" data-idx="56">
+<path d="M 1677.0 1537.9 Q 1672.5 1622.5 1668.3 1703.1" fill="none" stroke="#2e3440" stroke-width="1.90" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="ndi" data-to="consciousness" data-idx="57">
+<path d="M 1622.0 1482.1 Q 1328.9 1492.7 1047.6 1551.8" fill="none" stroke="#2e3440" stroke-width="1.60" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="mind_fractal" data-to="ac_4" data-idx="58">
+<path d="M 822.9 1344.2 Q 650.0 1417.5 572.8 1450.2" fill="none" stroke="#2e3440" stroke-width="1.90" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="mind_fractal" data-to="free_will" data-idx="59">
+<path d="M 864.1 1379.9 Q 847.5 1442.5 831.4 1503.1" fill="none" stroke="#2e3440" stroke-width="1.80" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="mind_fractal" data-to="consciousness" data-idx="60">
+<path d="M 904.4 1377.0 Q 932.5 1442.5 959.8 1506.2" fill="none" stroke="#2e3440" stroke-width="1.90" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="ac_5" data-to="toe_limit" data-idx="61">
+<path d="M 320.8 1708.2 Q 310.0 1720.0 215.2 1824.3" fill="none" stroke="#2e3440" stroke-width="1.90" stroke-linecap="round" opacity="0.80" stroke-dasharray="5,4" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="ac_4" data-to="bio_to_phys" data-idx="62">
+<path d="M 558.4 1603.0 Q 648.0 1660.1 834.7 1743.2" fill="none" stroke="#2e3440" stroke-width="1.80" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="free_will" data-to="bio_to_phys" data-idx="63">
+<path d="M 837.5 1622.8 Q 855.0 1667.5 871.0 1708.5" fill="none" stroke="#2e3440" stroke-width="1.50" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="consciousness" data-to="bio_to_phys" data-idx="64">
+<path d="M 960.1 1621.8 Q 940.0 1667.5 921.5 1709.6" fill="none" stroke="#2e3440" stroke-width="1.50" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="bio_to_phys" data-to="holistic_sys" data-idx="65">
+<path d="M 959.0 1767.9 Q 1125.0 1762.5 1155.1 1761.5" fill="none" stroke="#2e3440" stroke-width="1.80" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="holistic_sys" data-to="ac_5" data-idx="66">
+<path d="M 1158.7 1728.8 Q 898.8 1694.0 659.2 1618.1" fill="none" stroke="#2e3440" stroke-width="2.00" stroke-linecap="round" opacity="0.80" marker-start="url(#arrow-start-default)" marker-end="url(#arrow-end-default)"/>
+</g>
+<g class="mm-edge" data-from="le_chatelier" data-to="holistic_sys" data-idx="67">
+<path d="M 1605.0 1763.1 Q 1510.0 1760.0 1554.9 1761.4" fill="none" stroke="#2e3440" stroke-width="2.00" stroke-linecap="round" opacity="0.80" marker-end="url(#arrow-end-default)"/>
+</g>
+</g>
+<g class="mm-badges">
+<g class="mm-badge-wrap" data-id="toe_limit" data-layer="layer2"><g class="node-badge badge-question" pointer-events="none"><text x="116.3" y="1942.7" text-anchor="middle" dominant-baseline="central" font-size="58.0" font-weight="800" fill="#eab308" stroke="#92400e" stroke-width="1.2">?</text></g></g>
+<g class="mm-badge-wrap" data-id="boltzmann_brain" data-layer="layer3"><g class="node-badge badge-forbidden" pointer-events="none"><circle cx="1630.0" cy="1030.0" r="47.0" fill="none" stroke="#d92d20" stroke-width="3.6" opacity="0.80"/><line x1="1596.8" y1="996.8" x2="1663.2" y2="1063.2" stroke="#d92d20" stroke-width="3.6" stroke-linecap="round" opacity="0.72"/></g></g>
+<g class="mm-badge-wrap" data-id="fermi_paradox" data-layer="layer3"><g class="node-badge badge-forbidden" pointer-events="none"><circle cx="1010.0" cy="705.0" r="45.0" fill="none" stroke="#d92d20" stroke-width="3.6" opacity="0.80"/><line x1="978.2" y1="673.2" x2="1041.8" y2="736.8" stroke="#d92d20" stroke-width="3.6" stroke-linecap="round" opacity="0.72"/></g></g>
+</g>
+<g class="mm-legend">
+<line x1="60" y1="2042" x2="1740" y2="2042" stroke="#d5d9df" stroke-width="1"/>
+<circle cx="89.0" cy="2068.0" r="9" fill="#fff4b8" stroke="#c28e0e" stroke-width="1.8"/>
+<text x="104.0" y="2068.0" text-anchor="start" dominant-baseline="central" font-size="11.5" font-weight="600" fill="#2c333f">Seed — Invariant Core (I₁–I₄)</text>
+<circle cx="326.1" cy="2068.0" r="9" fill="#d7f3dc" stroke="#2f7a44" stroke-width="1.8"/>
+<text x="341.1" y="2068.0" text-anchor="start" dominant-baseline="central" font-size="11.5" font-weight="600" fill="#2c333f">Layer I — Ontology &amp; Math</text>
+<circle cx="563.3" cy="2068.0" r="9" fill="#d6eaf8" stroke="#2b6cb0" stroke-width="1.8"/>
+<text x="578.3" y="2068.0" text-anchor="start" dominant-baseline="central" font-size="11.5" font-weight="600" fill="#2c333f">Layer II — Dynamics &amp; Physics</text>
+<circle cx="800.4" cy="2068.0" r="9" fill="#fae2d2" stroke="#b85d27" stroke-width="1.8"/>
+<text x="815.4" y="2068.0" text-anchor="start" dominant-baseline="central" font-size="11.5" font-weight="600" fill="#2c333f">Layer III — Epistemology</text>
+<circle cx="1037.6" cy="2068.0" r="9" fill="#eadcf8" stroke="#6b46a8" stroke-width="1.8"/>
+<text x="1052.6" y="2068.0" text-anchor="start" dominant-baseline="central" font-size="11.5" font-weight="600" fill="#2c333f">Layer IV — Evolution, Mind &amp; AI</text>
+<circle cx="1274.7" cy="2068.0" r="9" fill="#d4f1ec" stroke="#1d7a72" stroke-width="1.8"/>
+<text x="1289.7" y="2068.0" text-anchor="start" dominant-baseline="central" font-size="11.5" font-weight="600" fill="#2c333f">Bridge — Orbits &amp; Interface</text>
+<circle cx="1511.9" cy="2068.0" r="9" fill="#1f242d" stroke="#0f1217" stroke-width="1.8"/>
+<text x="1526.9" y="2068.0" text-anchor="start" dominant-baseline="central" font-size="11.5" font-weight="600" fill="#2c333f">Horizon Limit</text>
+</g>
+<text x="1744" y="2128" text-anchor="end" font-size="11.5" fill="#4b5563">Iteration v2.0-draft (successor to Mind Map v1, 2015) · Single source: mindmap/v2/mindmap_v2.json</text>
+<text x="56" y="2128" text-anchor="start" font-size="11" fill="#6b7280">Node → [NN]: linked to tracks/NN_*.md · v2.0-draft (2026-12-19)</text>
+</svg>
